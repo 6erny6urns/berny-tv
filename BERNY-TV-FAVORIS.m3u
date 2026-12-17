@@ -21,10 +21,12 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_info/live.livx/playlist.
 https://live.france24.com/hls/live/2037179/F24_FR_HI_HLS/master_5000.m3u8
 #EXTINF:-1 tvg-id="TV5MondeFranceBelgiumSwitzerlandMonaco.fr@SD" tvg-name="TV5MONDE France-Europe — Francophonie" tvg-logo="https://i.imgur.com/WmRbudc.png" group-title="00A Favoris - Français" x-fluxora-category="10 Télévision - Français" x-fluxora-location="Francophonie",TV5MONDE France-Europe — Francophonie
 https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/tv5_monde_fbs/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="EuronewsFrench.fr@SD" tvg-name="Euronews Français — Europe" tvg-logo="https://i.imgur.com/8t9mdg9.png" group-title="00A Favoris - Français" x-fluxora-category="03 Actualités - Français" x-fluxora-location="Europe",Euronews Français — Europe
-https://2f6c5bf4.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9FdXJvbmV3c0ZyYW5jYWlzX0hMUw/playlist.m3u8
+#EXTINF:-1 tvg-id="RMCDecouverte.fr@SD" tvg-name="RMC Découverte — France" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/b/b3/RMC_D%C3%A9couverte_logo_2017.svg/960px-RMC_D%C3%A9couverte_logo_2017.svg.png" group-title="00A Favoris - Français" x-fluxora-category="10 Télévision - Français" x-fluxora-location="France",RMC Découverte — France
+https://d16zzycxcd0m0r.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-hixvx5kymecr9/RMC_Decouverte_FR.m3u8
 #EXTINF:-1 tvg-id="RMCStory.fr@SD" tvg-name="RMC Story — France" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/4/43/Logo_RMC_Story_2025.png/960px-Logo_RMC_Story_2025.png" group-title="00A Favoris - Français" x-fluxora-category="10 Télévision - Français" x-fluxora-location="France",RMC Story — France
 https://d15aro46bnpfm8.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-fqkqiax1078up/RMC_Story_FR.m3u8
+#EXTINF:-1 tvg-id="RMCLife.fr@SD" tvg-name="RMC Life — France" tvg-logo="https://img1.dc2.oqee.net/channel_pictures/3606/w512" group-title="00A Favoris - Français" x-fluxora-category="10 Télévision - Français" x-fluxora-location="France",RMC Life — France
+https://d3dcdjv6dx07iz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-eaaww2dyp3iih/RMC_Life_FR.m3u8
 #EXTINF:-1 tvg-id="TVMonaco.mc@SD" tvg-name="TV Monaco — Monaco" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/TVMonaco_2023.svg/960px-TVMonaco_2023.svg.png" group-title="00A Favoris - Français" x-fluxora-category="03 Actualités - Français" x-fluxora-location="Monaco",TV Monaco — Monaco
 https://production-fast-mcrtv.content.okast.tv/channels/2116dc08-1959-465d-857f-3619daefb66b/b702b2b9-aebd-436c-be69-2118f56f3d86/master.m3u8
 #EXTINF:-1 tvg-id="AfricanewsFrench.fr@SD" tvg-name="Africanews Français — Afrique" tvg-logo="https://i.imgur.com/5UxU4zc.png" group-title="00A Favoris - Français" x-fluxora-category="03 Actualités - Français" x-fluxora-location="Afrique",Africanews Français — Afrique
@@ -47,12 +49,8 @@ https://tvf-tv5ch.otteravision.com/tvf/tv5ch/tv5ch.m3u8
 https://5098a8b860504a3690fd2e7c0a18d68f.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-817-FR-SONYONEHITSACTION-LG_FR/playlist.m3u8
 #EXTINF:-1 tvg-id="SonyOneHitsComedie.fr@HD" tvg-name="Sony One Comédie — France" tvg-logo="https://i.imgur.com/8sHuxxS.png" group-title="00A Favoris - Français" x-fluxora-category="13 Cinéma - Français" x-fluxora-location="France",Sony One Comédie — France
 https://7aa9671895264ec9a384dfed1b992171.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-818-FR-SONYONEHITSCOMDIE-LG_FR/playlist.m3u8
-#EXTINF:-1 tvg-id="SonyOneFavoris.fr@HD" tvg-name="Sony One Favoris — France" tvg-logo="https://i.imgur.com/RO4AM4b.png" group-title="00A Favoris - Français" x-fluxora-category="13 Cinéma - Français" x-fluxora-location="France",Sony One Favoris — France
-https://49d735318d6b4c30a24a7997ea594e1b.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-820-FR-SONYONEFAVORIS-LG_FR/playlist.m3u8
 #EXTINF:-1 tvg-id="CBCNewsNetwork.ca@SD" tvg-name="CBC News (flux Roku) — Canada" tvg-logo="https://i.imgur.com/SjTdhvJ.png" group-title="00B Favorites - English" x-fluxora-category="02 Canada - English" x-fluxora-location="Canada",CBC News (flux Roku) — Canada
 https://aka-live1050.delivery.roku.com/0c24a9ef-e9c3-485c-bf68-3f1ae5ef3e85/t2-origin/out/v1/live.m3u8
-#EXTINF:-1 tvg-id="CityNewsToronto.ca@SD" tvg-name="CityNews Toronto — Toronto · Canada" tvg-logo="https://m.media-amazon.com/images/I/51Icdznow+L.png" group-title="00B Favorites - English" x-fluxora-category="02 Canada - English" x-fluxora-location="Toronto, Canada",CityNews Toronto — Toronto · Canada
-https://citynewsregional.akamaized.net/hls/live/1024052/Regional_Live_7/master.m3u8
 #EXTINF:-1 tvg-id="CityNewsVancouver.ca@SD" tvg-name="CityNews Vancouver — Vancouver · Canada" tvg-logo="https://m.media-amazon.com/images/I/51Icdznow+L.png" group-title="00B Favorites - English" x-fluxora-category="02 Canada - English" x-fluxora-location="Vancouver, Canada",CityNews Vancouver — Vancouver · Canada
 https://citynewsregional.akamaized.net/hls/live/1024054/Regional_Live_9/master.m3u8
 #EXTINF:-1 tvg-id="CityNewsCalgary.ca@SD" tvg-name="CityNews Calgary — Calgary · Canada" tvg-logo="https://m.media-amazon.com/images/I/51Icdznow+L.png" group-title="00B Favorites - English" x-fluxora-category="02 Canada - English" x-fluxora-location="Calgary, Canada",CityNews Calgary — Calgary · Canada
@@ -99,12 +97,12 @@ https://all3media-midsomer-1-us.roku.wurl.tv/playlist.m3u8
 https://amc-twdfanexperience-1-us.vizio.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="DUST.us@SD" tvg-name="DUST Science Fiction — United States" tvg-logo="https://i.imgur.com/FxYhME9.png" group-title="00B Favorites - English" x-fluxora-category="14 Movies - English" x-fluxora-location="United States",DUST Science Fiction — United States
 https://dqi7ayt2o24fn.cloudfront.net/playlist.m3u8
+#EXTINF:-1 tvg-id="ShoutFactoryTV.us@SD" tvg-name="Shout! Factory TV — United States" tvg-logo="https://i.imgur.com/AgoGr6y.png" group-title="00B Favorites - English" x-fluxora-category="14 Movies - English" x-fluxora-location="United States",Shout! Factory TV — United States
+https://d1s1wrpgemt9re.cloudfront.net/Shout_TV.m3u8
 #EXTINF:-1 tvg-id="CNNenEspanol.us@SD" tvg-name="CNN en Español (FAST) — Estados Unidos" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Logo_de_CNN_en_Espa%C3%B1ol_%282010-2015%29.svg/960px-Logo_de_CNN_en_Espa%C3%B1ol_%282010-2015%29.svg.png" group-title="00C Favoritos - Español" x-fluxora-category="05 Español - Noticias y cultura" x-fluxora-location="Estados Unidos",CNN en Español (FAST) — Estados Unidos
 https://amg00803-cnnfast-amg00803c3-lg-es-5477.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="France24.fr@Spanish" tvg-name="France 24 Español — París · Francia" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_FRANCE_24/images/LOGO_HD/image.png" group-title="00C Favoritos - Español" x-fluxora-category="05 Español - Noticias y cultura" x-fluxora-location="París, Francia",France 24 Español — París · Francia
 https://live.france24.com/hls/live/2037220-b/F24_ES_HI_HLS/master_5000.m3u8
-#EXTINF:-1 tvg-id="DW.de@Espanol" tvg-name="DW Español — Alemania" tvg-logo="https://i.imgur.com/8MRNFb9.png" group-title="00C Favoritos - Español" x-fluxora-category="05 Español - Noticias y cultura" x-fluxora-location="Alemania",DW Español — Alemania
-https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/master.m3u8
 #EXTINF:-1 tvg-id="24Horas.es@SD" tvg-name="RTVE Canal 24 Horas — Madrid · España" tvg-logo="https://i.ibb.co/21sXZ3GT/24h.png" group-title="00C Favoritos - Español" x-fluxora-category="05 Español - Noticias y cultura" x-fluxora-location="Madrid, España",RTVE Canal 24 Horas — Madrid · España
 https://rtvelivestream.rtve.es/rtvesec/24h/24h_main_dvr.m3u8
 #EXTINF:-1 tvg-id="TVEInternacionalAmerica.es@HD" tvg-name="TVE Internacional América — España / América" tvg-logo="https://i.ibb.co/RpKLCMvp/tve.png" group-title="00C Favoritos - Español" x-fluxora-category="05 Español - Noticias y cultura" x-fluxora-location="España / América",TVE Internacional América — España / América
@@ -149,3 +147,5 @@ https://5e50264bd6766.streamlock.net/canal442/videocanal442/playlist.m3u8
 https://congresodirecto.akamaized.net/hls/live/2037973/canalparlamento/master.m3u8
 #EXTINF:-1 tvg-id="Clan.es@SD" tvg-name="Clan — España" tvg-logo="https://i.ibb.co/vv3FC2Nv/clan.png" group-title="00C Favoritos - Español" x-fluxora-category="09 Jeunesse" x-fluxora-location="España",Clan — España
 https://lge-lgla2.otteravision.com/lge/lgcla/lgcla.m3u8
+#EXTINF:-1 tvg-id="TelevisionCanaria.es@SD" tvg-name="Televisión Canaria — Canarias · España" tvg-logo="https://rtvc.es/archivos/2020/03/logo-mobilretina.png" group-title="00C Favoritos - Español" x-fluxora-category="11 Televisión - Español" x-fluxora-location="Canarias, España",Televisión Canaria — Canarias · España
+https://rtvclive.flumotion.cloud/rtvc1live/smil:channel1PRG.smil/playlist.m3u8
