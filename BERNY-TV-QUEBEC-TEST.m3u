@@ -1,4 +1,4 @@
-#EXTM3U
+#EXTM3U x-tvg-url="https://epg.kanya.io/us/guide.xml"
 #EXTINF:-1 tvg-id="IciRadioCanadaTele.ca@CBFTDT" tvg-name="ICI Radio-Canada Montréal" tvg-logo="https://i.imgur.com/pFCJGj4.png" group-title="01 Québec - Montréal",ICI Radio-Canada Montréal
 https://rcavlive-dai.akamaized.net/hls/live/696614/cancbftprem/master.m3u8
 #EXTINF:-1 tvg-id="TVA.ca@CFTMDT" tvg-name="TVA Montréal" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/TVA_logo_2020.svg/960px-TVA_logo_2020.svg.png" group-title="01 Québec - Montréal",TVA Montréal

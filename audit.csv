@@ -1,370 +1,407 @@
-﻿Chaîne,Groupe,Statut,Détail,ID,Échecs consécutifs,Origine
-ICI Radio-Canada Montréal,01 Québec - Montréal,Confirmé localement,Lecture confirmée par utilisateur 2026-12-17,IciRadioCanadaTele.ca@CBFTDT,0,Sélection
-TVA Montréal,01 Québec - Montréal,À tester au Canada,Région Canada; validation locale requise,TVA.ca@CFTMDT,0,Sélection
-CBC Montréal,01 Québec - Montréal,À tester au Canada,Région Canada; validation locale requise,CBCTelevision.ca@CBMTDT,0,Sélection
-ICI Radio-Canada Québec,01 Québec - Montréal,À tester au Canada,Région Canada; validation locale requise,IciRadioCanadaTele.ca@CBVTDT,0,Sélection
-Savoir média,01 Québec - Montréal,OK,640x360,Savoirmedia.ca@CFTUDT,0,Sélection
-CityNews Toronto,02 Canada - English,OK,1280x720,CityNewsToronto.ca@SD,0,Sélection
-CityNews Vancouver,02 Canada - English,OK,1280x720,CityNewsVancouver.ca@SD,0,Sélection
-CityNews Calgary,02 Canada - English,OK,1280x720,CityNewsCalgary.ca@SD,0,Sélection
-CPAC English,02 Canada - English,Échec,Pas de vidéo décodable,CPACEnglish.ca@SD,1,Sélection
-CBC News (flux Roku),02 Canada - English,OK,384x216,CBCNewsNetwork.ca@SD,0,Sélection
-CGTN Français,03 Actualités - Français,OK,1920x1080,CGTNFrench.cn@SD,0,Sélection
-franceinfo,03 Actualités - Français,OK,1280x720,Franceinfo.fr@SD,0,Sélection
-Euronews Français,03 Actualités - Français,OK,428x240,EuronewsFrench.fr@SD,0,Sélection
-LCP,03 Actualités - Français,Échec,Pas de vidéo décodable,LCP.fr@SD,1,Sélection
-TV Monaco,03 Actualités - Français,OK,1920x1080,TVMonaco.mc@SD,0,Sélection
-France 24 Français,03 Actualités - Français,OK,1920x1080,France24.fr@French,0,Sélection
-Africanews Français,03 Actualités - Français,OK,428x240,AfricanewsFrench.fr@SD,0,Sélection
-BFM TV,03 Actualités - Français,OK,960x540,BFMTV.fr@SD,0,Sélection
-BFM 2,03 Actualités - Français,OK,1920x1080,BFM2.fr@HD,0,Sélection
-RTS Info Suisse,03 Actualités - Français,Échec,Pas de vidéo décodable,RTSInfo.ch@SD,1,Sélection
-Medi 1 TV Afrique,03 Actualités - Français,Panne temporaire,Ancien flux conservé : 1/2 échecs,Medi1TVAfrique.ma@SD,1,Sélection
-Medi 1 TV Maghreb,03 Actualités - Français,OK,426x240,Medi1TVMaghreb.ma@SD,0,Sélection
-Canal 9 Suisse,03 Actualités - Français,Échec,Pas de vidéo décodable,Canal9.ch@SD,1,Sélection
-BX1 Bruxelles,03 Actualités - Français,Échec,Délai dépassé,BX1.be@SD,1,Sélection
-Matélé Belgique,03 Actualités - Français,OK,1920x1080,Matele.be@SD,0,Sélection
-Télé MB Belgique,03 Actualités - Français,Échec,Pas de vidéo décodable,TeleMB.be@SD,1,Sélection
-RTB Burkina Faso,03 Actualités - Français,Échec,Pas de vidéo décodable,RTB.bf@SD,1,Sélection
-DW English,04 News - English,Échec,Pas de vidéo décodable,DW.de@English,1,Sélection
-ABC News Live 1,04 News - English,OK,1920x1080,ABCNewsLive1.us@SD,0,Sélection
-CBS News New York,04 News - English,Échec,Pas de vidéo décodable,CBSNewsNewYork.us@SD,1,Sélection
-CBS News Boston,04 News - English,Échec,Pas de vidéo décodable,CBSNewsBoston.us@SD,1,Sélection
-NBC News NOW,04 News - English,OK,768x432,NBCNewsNOW.us@SD,0,Sélection
-Bloomberg Originals,04 News - English,OK,1280x720,BloombergOriginals.us@US,0,Sélection
-CGTN English,04 News - English,OK,640x360,CGTN.cn@SD,0,Sélection
-Arirang,04 News - English,OK,640x360,ArirangUN.kr@SD,0,Sélection
-France 24 English,04 News - English,OK,1280x720,France24.fr@English,0,Sélection
-Al Jazeera English,04 News - English,OK,1920x1080,AlJazeera.qa@English,0,Sélection
-Africanews English,04 News - English,OK,428x240,AfricanewsEnglish.fr@SD,0,Sélection
-NHK World Japan,04 News - English,Panne temporaire,Ancien flux conservé : 1/2 échecs,NHKWorldJapan.jp@SD,1,Sélection
-ABC News Australia,04 News - English,OK,1280x720,ABCNews.au@Sydney,0,Sélection
-Scripps News,04 News - English,OK,384x216,ScrippsNews.us@SD,0,Sélection
-CNN Headlines,04 News - English,Échec,Pas de vidéo décodable,CNNHeadlines.us@SD,1,Sélection
-CNN News 18 India,04 News - English,OK,320x180,CNNNews18.in@SD,0,Sélection
-India Today,04 News - English,OK,384x216,IndiaToday.in@SD,0,Sélection
-NDTV 24x7,04 News - English,OK,640x360,NDTV.in@SD,0,Sélection
-NDTV Profit,04 News - English,OK,1920x1080,NDTVProfit.in@SD,0,Sélection
-GB News,04 News - English,Échec,Pas de vidéo décodable,GBNews.uk@SD,1,Sélection
-United Nations Web TV,04 News - English,OK,1920x1080,UNWebTV.us@SD,0,Sélection
-Newsmax 2,04 News - English,OK,640x360,Newsmax2.us@SD,0,Sélection
-TeleSUR English,04 News - English,OK,1920x1080,Telesur.ve@EnglishHD,0,Sélection
-Abante TV,04 News - English,Échec,Pas de vidéo décodable,AbanteTV.ph@HD,1,Découverte FAST
-AccuWeather NOW,04 News - English,Échec,Pas de vidéo décodable,AccuWeatherNOW.us@SD,1,Découverte FAST
-Bloomberg TV +,04 News - English,OK,3840x2160,BloombergTV.us@Plus,0,Découverte FAST
-CNBC UK,04 News - English,OK,640x360,CNBCUK.uk@SD,0,Découverte FAST
-DeFiance Media,04 News - English,OK,720x404,DeFianceMedia.pr@SD,0,Découverte FAST
-Fox Weather KTVU,04 News - English,Échec,Pas de vidéo décodable,FoxWeather.us@KTVU,1,Découverte FAST
-News12 New York,04 News - English,OK,384x216,News12NewYork.us@SD,0,Découverte FAST
-News9Live,04 News - English,OK,1920x1080,News9Live.in@SD,0,Découverte FAST
-NewsWorld,04 News - English,Échec,Pas de vidéo décodable,NewsWorld.hk@FAST,1,Découverte FAST
-NTD TV English,04 News - English,Échec,Pas de vidéo décodable,NTDTVEnglish.us@USA,1,Découverte FAST
-OAN Plus,04 News - English,OK,720x404,OANPlus.us@SD,0,Découverte FAST
-Republic TV,04 News - English,Échec,Pas de vidéo décodable,RepublicTV.in@SD,1,Découverte FAST
-Reuters TV,04 News - English,Échec,Pas de vidéo décodable,ReutersTV.us@SD,1,Découverte FAST
-Salem News Channel,04 News - English,Échec,Pas de vidéo décodable,SalemNewsChannel.us@SD,1,Découverte FAST
-The First TV,04 News - English,OK,426x240,TheFirstTV.us@SD,0,Découverte FAST
-The Young Turks,04 News - English,OK,426x240,TheYoungTurks.us@SD,0,Découverte FAST
-Trailers UK,04 News - English,Échec,Pas de vidéo décodable,Trailers.es@UK,1,Découverte FAST
-USA TODAY,04 News - English,Échec,Pas de vidéo décodable,USATODAY.us@SD,1,Découverte FAST
-WeatherSpy (Australia),04 News - English,OK,640x360,WeatherSpy.au@SD,0,Découverte FAST
-WFTS-TV 32.1,04 News - English,OK,768x432,WFTSTV321.us@HD,0,Découverte FAST
-France 24 Español,05 Español - Noticias y cultura,OK,1920x1080,France24.fr@Spanish,0,Sélection
-DW Español,05 Español - Noticias y cultura,OK,480x270,DW.de@Espanol,0,Sélection
-RTVE Canal 24 Horas,05 Español - Noticias y cultura,OK,1280x720,24Horas.es@SD,0,Sélection
-TVE Internacional América,05 Español - Noticias y cultura,OK,1920x1080,TVEInternacionalAmerica.es@HD,0,Sélection
-Canal 26 Argentina,05 Español - Noticias y cultura,OK,1920x1080,Canal26.ar@SD,0,Sélection
-CGTN Español,05 Español - Noticias y cultura,OK,1920x1080,CGTNSpanish.cn@SD,0,Sélection
-Canal Once México,05 Español - Noticias y cultura,OK,1920x1080,CanalOnce.mx@HD,0,Sélection
-Canal 22 México,05 Español - Noticias y cultura,OK,1920x1080,Canal22Nacional.mx@SD,0,Sélection
-T13 Chile,05 Español - Noticias y cultura,OK,1280x720,T13EnVivo.cl@SD,0,Sélection
-Canal Parlamento España,05 Español - Noticias y cultura,OK,640x360,CanalParlamento.es@SD,0,Sélection
-CNN en Español (FAST),05 Español - Noticias y cultura,OK,640x360,CNNenEspanol.us@SD,0,Sélection
-Telemundo Al Día,05 Español - Noticias y cultura,Échec,Pas de vidéo décodable,TelemundoAlDia.us@HD,1,Sélection
-ADN40 México,05 Español - Noticias y cultura,OK,854x480,ADN40.mx@SD,0,Sélection
-Imagen TV México,05 Español - Noticias y cultura,OK,1280x720,ImagenTV.mx@SD,0,Sélection
-teleSUR Español,05 Español - Noticias y cultura,OK,1920x1080,Telesur.ve@HD,0,Sélection
-Canal Sur Noticias,05 Español - Noticias y cultura,OK,1280x720,CanalSurNoticias.es@SD,0,Sélection
-Estrella News,05 Español - Noticias y cultura,OK,768x432,EstrellaNews.us@SD,0,Découverte FAST
-WeatherSpy (Mexico),05 Español - Noticias y cultura,OK,640x360,WeatherSpy.mx@SD,0,Découverte FAST
-CGTN Documentary,06 Documentaires - Culture,OK,640x360,CGTNDocumentary.cn@SD,0,Sélection
-WildEarth,06 Documentaires - Culture,OK,640x360,WildEarth.za@SD,0,Sélection
-Nature Time Français,06 Documentaires - Culture,OK,640x360,NatureTime.ca@France,0,Sélection
-INWILD,06 Documentaires - Culture,Échec,Pas de vidéo décodable,INWILD.nl@SD,1,Sélection
-TV5MONDE Chefs,06 Documentaires - Culture,OK,1920x1080,TV5MONDEChefs.fr@SD,0,Sélection
-Total Crime,06 Documentaires - Culture,Échec,Pas de vidéo décodable,TotalCrime.ca@CA,1,Sélection
-Autentic History,06 Documentaires - Culture,OK,640x360,AutenticHistory.de@SD,0,Sélection
-Autentic Travel,06 Documentaires - Culture,OK,640x360,AutenticTravel.de@SD,0,Sélection
-Documentary+,06 Documentaires - Culture,OK,1920x1080,DocumentaryPlus.us@US,0,Sélection
-PBS Nature,06 Documentaires - Culture,OK,640x360,PBSNature.us@SD,0,Sélection
-PBS Travel,06 Documentaires - Culture,OK,640x360,PBSTravel.us@SD,0,Sélection
-CNA Originals,06 Documentaires - Culture,OK,640x360,CNAOriginals.sg@SD,0,Sélection
-CNN Originals,06 Documentaires - Culture,Échec,Pas de vidéo décodable,CNNOriginals.us@SD,1,Sélection
-Space Science Now,06 Documentaires - Culture,Échec,Pas de vidéo décodable,SpaceScienceNow.us@SD,1,Sélection
-Space Live,06 Documentaires - Culture,OK,1920x1080,SpaceLivepoweredbysen.uk@SD,0,Sélection
-WaterBear,06 Documentaires - Culture,Échec,Pas de vidéo décodable,WaterBear.ch@SD,1,Sélection
-Nature Time Español,06 Documentaires - Culture,Échec,Pas de vidéo décodable,NatureTime.ca@ES,1,Sélection
-Mythbusters,06 Documentaires - Culture,Échec,Pas de vidéo décodable,Mythbusters.us@UK,1,Sélection
-BBC Earth US,06 Documentaires - Culture,Échec,Pas de vidéo décodable,BBCEarth.uk@US,1,Découverte FAST
-BritBox Mysteries,06 Documentaires - Culture,Échec,Pas de vidéo décodable,BritBoxMysteries.us@SD,1,Découverte FAST
-Court TV,06 Documentaires - Culture,Échec,Pas de vidéo décodable,CourtTV.us@SD,1,Découverte FAST
-Crime 360,06 Documentaires - Culture,OK,384x216,Crime360.us@SD,0,Découverte FAST
-Curiosity NOW EN,06 Documentaires - Culture,OK,1920x1080,CuriosityNOW.de@EN,0,Découverte FAST
-Fox Soul,06 Documentaires - Culture,OK,720x404,FoxSoul.us@SD,0,Découverte FAST
-History Hit,06 Documentaires - Culture,OK,426x240,HistoryHit.uk@SD,0,Découverte FAST
-Into Crime,06 Documentaires - Culture,OK,1920x1080,IntoCrime.fr@SD,0,Découverte FAST
-InWonder,06 Documentaires - Culture,Échec,Pas de vidéo décodable,InWonder.nl@SD,1,Découverte FAST
-Love Pets,06 Documentaires - Culture,Échec,Pas de vidéo décodable,LovePets.ca@US,1,Découverte FAST
-Love The Planet,06 Documentaires - Culture,Échec,Pas de vidéo décodable,LoveThePlanet.es@EN,1,Découverte FAST
-MagellanTV Now,06 Documentaires - Culture,Échec,Pas de vidéo décodable,MagellanTVNow.us@SD,1,Découverte FAST
-Reelz Famous & Infamous,06 Documentaires - Culture,OK,1920x1080,ReelzFamousInfamous.us@HD,0,Découverte FAST
-wedotv Big Stories,06 Documentaires - Culture,Échec,Pas de vidéo décodable,wedotvBigStories.ch@INT,1,Découverte FAST
-Wonder,06 Documentaires - Culture,OK,426x240,Wonder.uk@SD,0,Découverte FAST
-Qello Concerts,07 Musique - Concerts,OK,640x360,QelloConcertsbyStingray.ca@SD,0,Sélection
-Stingray Classic Rock,07 Musique - Concerts,OK,768x432,StingrayClassicRock.ca@SD,0,Sélection
-Stingray DJAZZ,07 Musique - Concerts,OK,640x360,StingrayDJAZZ.ca@SD,0,Sélection
-Stingray Classica,07 Musique - Concerts,OK,640x360,StingrayClassica.ca@SD,0,Sélection
-Stingray Smooth Jazz,07 Musique - Concerts,OK,768x432,StingraySmoothJazz.ca@SD,0,Sélection
-Stingray Rock Alternative,07 Musique - Concerts,OK,768x432,StingrayRockAlternative.ca@SD,0,Sélection
-Stingray Romance Latino,07 Musique - Concerts,OK,768x432,StingrayRomanceLatino.ca@SD,0,Sélection
-Stingray Latin Pop,07 Musique - Concerts,OK,768x432,StingrayTodaysLatinPop.ca@SD,0,Sélection
-Stingray 80s,07 Musique - Concerts,OK,768x432,StingrayEverything80s.ca@SD,0,Sélection
-Stingray 70s,07 Musique - Concerts,OK,768x432,StingrayFlashback70s.ca@SD,0,Sélection
-Stingray Movie Music,07 Musique - Concerts,OK,640x360,MovieMusicbyStingray.ca@HD,0,Sélection
-Stingray Karaoke,07 Musique - Concerts,OK,640x360,StingrayKaraoke.ca@SD,0,Sélection
-Vevo Retro Rock,07 Musique - Concerts,Échec,Délai dépassé,VevoRetroRock.us@SD,1,Sélection
-Vevo 70s,07 Musique - Concerts,Échec,Délai dépassé,Vevo70s.us@SD,1,Sélection
-Vevo 80s,07 Musique - Concerts,Échec,Délai dépassé,Vevo80s.us@SD,1,Sélection
-Vevo 90s,07 Musique - Concerts,Échec,Délai dépassé,Vevo90s.us@SD,1,Sélection
-Vevo 2000s,07 Musique - Concerts,Échec,Délai dépassé,Vevo2K.us@SD,1,Sélection
-Vevo R&B,07 Musique - Concerts,Échec,Délai dépassé,VevoRB.us@SD,1,Sélection
-Vevo Hip Hop,07 Musique - Concerts,Échec,Délai dépassé,VevoHipHop.us@SD,1,Sélection
-Vevo Latino,07 Musique - Concerts,OK,640x360,VevoLatino.us@SD,0,Sélection
-Vevo Pop France,07 Musique - Concerts,Échec,Pas de vidéo décodable,VevoPop.us@SD,1,Sélection
-Clubbing TV France,07 Musique - Concerts,Échec,Pas de vidéo décodable,ClubbingTV.us@France,1,Sélection
-Trace Urban,07 Musique - Concerts,OK,640x360,TraceUrban.fr@SD,0,Sélection
-California Music Channel,07 Musique - Concerts,OK,640x360,CaliforniaMusicChannel.us@SD,0,Découverte FAST
-Now 70s,07 Musique - Concerts,OK,640x360,Now70s.uk@SD,0,Découverte FAST
-Now 80s,07 Musique - Concerts,OK,640x360,Now80s.uk@SD,0,Découverte FAST
-Now 90s00s,07 Musique - Concerts,Échec,Pas de vidéo décodable,Now90s00s.uk@Poland,1,Découverte FAST
-NOW Rock,07 Musique - Concerts,OK,640x360,NOWRock.uk@SD,0,Découverte FAST
-Qwest TV,07 Musique - Concerts,Échec,Pas de vidéo décodable,QwestTV.fr@SD,1,Découverte FAST
-Qwest TV Jazz & Beyond,07 Musique - Concerts,Échec,Pas de vidéo décodable,QwestTVJazzBeyond.fr@SD,1,Découverte FAST
-Stingray Easy Listening,07 Musique - Concerts,OK,768x432,StingrayEasyListening.ca@SD,0,Découverte FAST
-Stingray Hit List,07 Musique - Concerts,OK,768x432,StingrayHitList.ca@SD,0,Découverte FAST
-Stingray Holiday Hits,07 Musique - Concerts,OK,768x432,StingrayHolidayHits.ca@SD,0,Découverte FAST
-Stingray Hot Country,07 Musique - Concerts,OK,768x432,StingrayHotCountry.ca@SD,0,Découverte FAST
-Stingray Jukebox Oldies,07 Musique - Concerts,OK,768x432,StingrayJukeboxOldies.ca@SD,0,Découverte FAST
-Stingray Naturescape,07 Musique - Concerts,OK,640x360,StingrayNaturescape.ca@SD,0,Découverte FAST
-Stingray Nothin' But 90s,07 Musique - Concerts,OK,768x432,StingrayNothinBut90s.ca@SD,0,Découverte FAST
-Stingray Soul Storm,07 Musique - Concerts,OK,768x432,StingraySoulStorm.ca@SD,0,Découverte FAST
-Stingray The Spa,07 Musique - Concerts,OK,768x432,StingrayTheSpa.ca@SD,0,Découverte FAST
-Stingray Today's K-Pop,07 Musique - Concerts,OK,768x432,StingrayTodaysKPop.ca@SD,0,Découverte FAST
-The Country Network,07 Musique - Concerts,OK,1920x1080,TheCountryNetwork.us@SD,0,Découverte FAST
-FIFA+,08 Sports,OK,640x360,FIFAPlus.uk@UnitedStates,0,Sélection
-FIFA+ Français,08 Sports,OK,640x360,FIFAPlus.uk@French,0,Sélection
-Red Bull TV,08 Sports,OK,1280x720,RedBullTV.at@US,0,Sélection
-FIFA+ Español,08 Sports,OK,384x216,FIFAPlus.uk@HispanicAmerica,0,Sélection
-FIFA+ Women,08 Sports,OK,640x360,FIFAPlusWomen.uk@English,0,Sélection
-Red Bull TV Español,08 Sports,OK,1920x1080,RedBullTV.at@ES,0,Sélection
-FUEL TV,08 Sports,OK,426x240,FUELTV.pt@US,0,Sélection
-Outside TV,08 Sports,OK,426x240,OutsideTV.us@SD,0,Sélection
-SportsGrid,08 Sports,OK,720x404,SportsGrid.us@SD,0,Sélection
-Billiard TV,08 Sports,OK,1280x720,BilliardTV.us@SD,0,Sélection
-Motorvision,08 Sports,OK,1920x1080,Motorvision.de@SD,0,Sélection
-ACC Digital Network,08 Sports,OK,426x240,ACCDigitalNetwork.us@SD,0,Découverte FAST
-ACL Cornhole TV,08 Sports,OK,1280x720,ACLCornholeTV.us@SD,0,Découverte FAST
-beIN SPORTS XTRA,08 Sports,OK,1024x576,beINSPORTSXTRA.us@SD,0,Découverte FAST
-Eurovision Sport,08 Sports,Échec,Pas de vidéo décodable,EurovisionSport.uk@Europe,1,Découverte FAST
-FloHockey,08 Sports,OK,426x240,FloHockey.us@HD,0,Découverte FAST
-FloRacing,08 Sports,Échec,Pas de vidéo décodable,FloRacing.us@HD,1,Découverte FAST
-Glory Kickboxing Poland,08 Sports,OK,640x360,GloryKickboxing.us@Poland,0,Découverte FAST
-InTrouble,08 Sports,OK,640x360,InTrouble.nl@SD,0,Découverte FAST
-ITV Deportes,08 Sports,OK,1280x720,ITVDeportes.mx@SD,0,Découverte FAST
-NHL Network,08 Sports,OK,1920x1080,NHLNetwork.us@SD,0,Découverte FAST
-Pac-12 Insider,08 Sports,OK,426x240,Pac12Insider.us@SD,0,Découverte FAST
-Premier Sports,08 Sports,Échec,Pas de vidéo décodable,PremierSports.ph@SD,1,Découverte FAST
-Premier Sports 2,08 Sports,Échec,Pas de vidéo décodable,PremierSports2.ph@SD,1,Découverte FAST
-RACER International,08 Sports,Échec,Pas de vidéo décodable,RACERInternational.pl@FAST,1,Découverte FAST
-Racer Network,08 Sports,Échec,Pas de vidéo décodable,RacerNetwork.us@SD,1,Découverte FAST
-Racer Select,08 Sports,OK,848x480,RacerSelect.us@SD,0,Découverte FAST
-Strongman Champions League,08 Sports,OK,640x360,StrongmanChampionsLeague.uk@SD,0,Découverte FAST
-Strongman UK,08 Sports,OK,640x360,Strongman.us@UK,0,Découverte FAST
-Swerve Combat,08 Sports,OK,1920x1080,SwerveCombat.us@SD,0,Découverte FAST
-talkSPORT,08 Sports,OK,960x540,talkSPORT.uk@SD,0,Découverte FAST
-Tennis Channel,08 Sports,Échec,Pas de vidéo décodable,TennisChannel.us@SD,1,Découverte FAST
-Trace Sport Stars,08 Sports,OK,640x360,TraceSportStars.fr@HD,0,Découverte FAST
-TyC Sports,08 Sports,Échec,Pas de vidéo décodable,TyCSports.ar@SD,1,Découverte FAST
-World Poker Tour UK,08 Sports,Échec,Pas de vidéo décodable,WorldPokerTour.us@UK,1,Découverte FAST
-Kidoodle TV,09 Jeunesse,Échec,Délai dépassé,KidoodleTV.ca@SD,1,Sélection
-PBS Kids,09 Jeunesse,OK,1280x720,PBSKids.us@SD,0,Sélection
-Baby Shark TV,09 Jeunesse,OK,640x360,BabySharkTV.us@SD,0,Découverte FAST
-Clan,09 Jeunesse,OK,1280x720,Clan.es@SD,0,Découverte FAST
-Dove Channel,09 Jeunesse,OK,1920x1080,DoveChannel.us@SD,0,Découverte FAST
-Estrella Games,09 Jeunesse,Échec,Pas de vidéo décodable,EstrellaGames.us@SD,1,Découverte FAST
-Gong,09 Jeunesse,OK,1920x1080,Gong.fr@SD,0,Découverte FAST
-Kartoon Channel!,09 Jeunesse,OK,640x360,KartoonChannel.us@SD,0,Découverte FAST
-Moonbug Kids,09 Jeunesse,OK,426x240,MoonbugKids.uk@SD,0,Découverte FAST
-Mr Bean Animated FR,09 Jeunesse,Échec,Pas de vidéo décodable,MrBeanAnimated.uk@FR,1,Découverte FAST
-Mr Bean Live Action,09 Jeunesse,OK,640x360,MrBeanLiveAction.uk@SD,0,Découverte FAST
-Ninja Kidz TV,09 Jeunesse,OK,640x360,NinjaKidzTV.us@SD,0,Découverte FAST
-Ryan and Friends,09 Jeunesse,OK,640x360,RyanandFriends.us@SD,0,Découverte FAST
-Super Simple Songs,09 Jeunesse,OK,640x360,SuperSimpleSongs.us@SD,0,Découverte FAST
-The Pet Collective Australia,09 Jeunesse,OK,640x360,ThePetCollective.us@Australia,0,Découverte FAST
-Tiny Pop,09 Jeunesse,Échec,Pas de vidéo décodable,TinyPop.uk@SD,1,Découverte FAST
-ToonGoggles,09 Jeunesse,Échec,Pas de vidéo décodable,ToonGoggles.us@SD,1,Découverte FAST
-Yu-Gi-Oh!,09 Jeunesse,Échec,Pas de vidéo décodable,YuGiOh.us@SD,1,Découverte FAST
-ZooMoo,09 Jeunesse,OK,640x360,ZooMoo.sg@SD,0,Découverte FAST
-France 2,10 Télévision - Français,OK,960x540,France2.fr@SD,0,Sélection
-France 3,10 Télévision - Français,OK,1280x720,France3.fr@National,0,Sélection
-France 4,10 Télévision - Français,OK,960x540,France4.fr@SD,0,Sélection
-France 5,10 Télévision - Français,OK,960x540,France5.fr@SD,0,Sélection
-TV5MONDE France-Europe,10 Télévision - Français,OK,960x540,TV5MondeFranceBelgiumSwitzerlandMonaco.fr@SD,0,Sélection
-RMC Découverte,10 Télévision - Français,OK,1920x1080,RMCDecouverte.fr@SD,0,Sélection
-RMC Story,10 Télévision - Français,OK,1920x1080,RMCStory.fr@SD,0,Sélection
-RMC Life,10 Télévision - Français,OK,1920x1080,RMCLife.fr@SD,0,Sélection
-LCI,10 Télévision - Français,OK,960x540,LCI.fr@SD,0,Sélection
-TVR Bretagne,10 Télévision - Français,Échec,Pas de vidéo décodable,TVR.fr@SD,1,Sélection
-TV78,10 Télévision - Français,Échec,Pas de vidéo décodable,TV78.fr@SD,1,Sélection
-Zee One French,10 Télévision - Français,OK,640x360,ZeeOne.uk@French,0,Découverte FAST
-Telemadrid Internacional,11 Televisión - Español,OK,640x360,TelemadridINT.es@SD,0,Sélection
-Canal Sur Andalucía,11 Televisión - Español,OK,1920x1080,CanalSurAndalucia.es@SD,0,Sélection
-Canal Extremadura,11 Televisión - Español,OK,1280x720,CanalExtremadura.es@SD,0,Sélection
-Televisión Canaria,11 Televisión - Español,OK,1920x1080,TelevisionCanaria.es@SD,0,Sélection
-RTVE La 2,11 Televisión - Español,Échec,Délai dépassé,La2.es@SD,1,Sélection
-Canal 44 México,11 Televisión - Español,OK,1280x720,Canal44.mx@SD,0,Sélection
-Color Visión Dominicana,11 Televisión - Español,OK,1920x1080,ColorVision.do@SD,0,Sélection
-Telemicro Dominicana,11 Televisión - Español,OK,1920x1080,Telemicro.do@HD,0,Sélection
-TeleAntillas Dominicana,11 Televisión - Español,Échec,Pas de vidéo décodable,TeleAntillas.do@SD,1,Sélection
-RCN Novelas,11 Televisión - Español,OK,1920x1080,RCNNovelas.co@SD,0,Sélection
-AMC en Espanol,11 Televisión - Español,OK,640x360,AMCenEspanol.us@SD,0,Découverte FAST
-Estrella TV,11 Televisión - Español,OK,768x432,EstrellaTV.us@SD,0,Découverte FAST
-BBC Food,12 Cuisine - Voyages,OK,1920x1080,BBCFood.us@SD,0,Sélection
-Bon Appétit,12 Cuisine - Voyages,OK,640x360,bonappetit.us@SD,0,Sélection
-Tastemade,12 Cuisine - Voyages,Échec,Pas de vidéo décodable,Tastemade.us@US,1,Sélection
-Tastemade en Español,12 Cuisine - Voyages,Échec,Pas de vidéo décodable,TastemadeenEspanol.us@SD,1,Sélection
-Tastemade Travel,12 Cuisine - Voyages,OK,640x360,TastemadeTravel.us@SD,0,Sélection
-Antiques Road Trip,12 Cuisine - Voyages,OK,640x360,AntiquesRoadTrip.us@SD,0,Découverte FAST
-Aspire TV Life,12 Cuisine - Voyages,Échec,Délai dépassé,AspireTVLife.us@SD,1,Découverte FAST
-DroneTV,12 Cuisine - Voyages,OK,640x360,DroneTV.us@SD,0,Découverte FAST
-Horse & Country TV,12 Cuisine - Voyages,OK,512x288,HorseCountryTV.uk@SD,0,Découverte FAST
-INFAST,12 Cuisine - Voyages,Échec,Pas de vidéo décodable,INFAST.nl@SD,1,Découverte FAST
-INTRAVEL,12 Cuisine - Voyages,OK,640x360,INTRAVEL.nl@Philippines,0,Découverte FAST
-Love Nature,12 Cuisine - Voyages,Échec,Pas de vidéo décodable,LoveNature.ca@SD,1,Découverte FAST
-NDTV Good Times,12 Cuisine - Voyages,Échec,Pas de vidéo décodable,NDTVGoodTimes.in@SD,1,Découverte FAST
-Revry,12 Cuisine - Voyages,OK,1280x720,Revry.us@SD,0,Découverte FAST
-Revry Queer,12 Cuisine - Voyages,OK,1280x720,RevryQueer.us@SD,0,Découverte FAST
-So... Real UK,12 Cuisine - Voyages,OK,640x360,SoReal.us@UK,0,Découverte FAST
-The Design Network,12 Cuisine - Voyages,OK,426x240,TheDesignNetwork.us@SD,0,Découverte FAST
-Waypoint TV,12 Cuisine - Voyages,OK,426x240,WaypointTV.us@SD,0,Découverte FAST
-Ciné Nanar,13 Cinéma - Français,OK,1920x1080,CineNanar.fr@SD,0,Sélection
-Ciné Western,13 Cinéma - Français,Échec,Pas de vidéo décodable,CineWestern.fr@SD,1,Sélection
-Sony One Blacklist,13 Cinéma - Français,OK,1920x1080,SonyOneBlacklist.fr@HD,0,Sélection
-Sony One Favoris,13 Cinéma - Français,OK,1920x1080,SonyOneFavoris.fr@HD,0,Sélection
-Sony One Action,13 Cinéma - Français,OK,1920x1080,SonyOneHitsAction.fr@HD,0,Sélection
-Sony One Comédie,13 Cinéma - Français,OK,1920x1080,SonyOneHitsComedie.fr@HD,0,Sélection
-Emotion L,13 Cinéma - Français,Échec,Pas de vidéo décodable,EmotionL.fr@SD,1,Découverte FAST
-ScreamIN,13 Cinéma - Français,Échec,Pas de vidéo décodable,ScreamIN.fr@SD,1,Découverte FAST
-DUST Science Fiction,14 Movies - English,OK,1920x1080,DUST.us@SD,0,Sélection
-Gravitas Movies,14 Movies - English,OK,640x360,GravitasMovies.us@SD,0,Sélection
-Hallmark Movies & More,14 Movies - English,Échec,Pas de vidéo décodable,HallmarkMoviesMore.us@SD,1,Sélection
-Maverick Black Cinema,14 Movies - English,OK,640x360,MaverickBlackCinema.us@SD,0,Sélection
-MovieSphere,14 Movies - English,OK,1920x1080,MovieSphere.us@US,0,Sélection
-Shout! Factory TV,14 Movies - English,OK,640x360,ShoutFactoryTV.us@SD,0,Sélection
-The Asylum,14 Movies - English,OK,1920x1080,TheAsylum.us@US,0,Sélection
-24 Hour Free Movies,14 Movies - English,OK,1280x720,24HourFreeMovies.us@SD,0,Sélection
-Ebony TV by Lionsgate,14 Movies - English,Échec,Pas de vidéo décodable,EbonyTVbyLionsgate.us@SD,1,Sélection
-OuterSphere,14 Movies - English,OK,640x360,OuterSphere.us@SD,0,Sélection
-Scares by Shudder,14 Movies - English,OK,384x216,ScaresbyShudder.us@SD,0,Sélection
-Wu Tang Collection,14 Movies - English,Échec,Pas de vidéo décodable,WuTangCollection.us@SD,1,Sélection
-AMC Thrillers,14 Movies - English,OK,640x360,AMCThrillers.us@SD,0,Découverte FAST
-ARTFLIX Movie Classics,14 Movies - English,OK,640x360,ARTFLIXMovieClassics.us@SD,0,Découverte FAST
-GREAT! movies,14 Movies - English,Échec,Pas de vidéo décodable,GREATmovies.uk@UK,1,Découverte FAST
-GREAT! romance,14 Movies - English,Échec,Pas de vidéo décodable,GREATromance.uk@UK,1,Découverte FAST
-Grjngo Western Movies,14 Movies - English,OK,640x360,GrjngoWesternMovies.de@SD,0,Découverte FAST
-KCM,14 Movies - English,Échec,Pas de vidéo décodable,KCM.sg@SD,1,Découverte FAST
-Made In Hollywood,14 Movies - English,OK,640x360,MadeInHollywood.us@SD,0,Découverte FAST
-MovieSphere Gold WFXT,14 Movies - English,Échec,Pas de vidéo décodable,MovieSphereGold.us@WFXT,1,Découverte FAST
-MyTime Movie Network (United Kingdom),14 Movies - English,OK,640x360,MyTimeMovieNetwork.uk@SD,0,Découverte FAST
-MyTime Movie Network East,14 Movies - English,OK,640x360,MyTimeMovieNetworkEast.us@SD,0,Découverte FAST
-Nolly Africa,14 Movies - English,Échec,Pas de vidéo décodable,NollyAfrica.uk@SD,1,Découverte FAST
-BBC Drama Español,15 Cine - Español,OK,640x360,BBCDrama.uk@Spain,0,Sélection
-Cine Romántico,15 Cine - Español,Échec,Pas de vidéo décodable,CineRomantico.us@SD,1,Sélection
-Cine Friki,15 Cine - Español,OK,640x360,CineFriki.es@SD,0,Sélection
-Cine Western Español,15 Cine - Español,OK,640x360,CineWestern.es@SD,0,Sélection
-MyTime Movie Network (Mexico),15 Cine - Español,OK,640x360,MyTimeMovieNetwork.mx@SD,0,Découverte FAST
-MyTime Movie Network (Spain),15 Cine - Español,OK,640x360,MyTimeMovieNetwork.es@SD,0,Découverte FAST
-Popcorn Central,15 Cine - Español,OK,1920x1080,PopcornCentral.mx@SD,0,Découverte FAST
-Runtime Espanol,15 Cine - Español,OK,1280x720,RuntimeEspanol.us@SD,0,Découverte FAST
-Fréquence Novelas,16 Séries - Français,Échec,Pas de vidéo décodable,FrequenceNovelas.fr@SD,1,Sélection
-Cold Case Files,17 Series - English,Échec,Pas de vidéo décodable,ColdCaseFiles.us@SD,1,Sélection
-Unsolved Mysteries,17 Series - English,Échec,Pas de vidéo décodable,UnsolvedMysteries.us@US,1,Sélection
-All Reality by WE tv,17 Series - English,OK,640x360,AllRealitybyWEtv.us@SD,0,Découverte FAST
-All Weddings WE tv,17 Series - English,OK,640x360,AllWeddingsWEtv.us@SD,0,Découverte FAST
-Anger Management Channel,17 Series - English,Échec,Pas de vidéo décodable,AngerManagementChannel.us@SD,1,Découverte FAST
-Antiques Roadshow UK,17 Series - English,OK,640x360,AntiquesRoadshowUK.us@SD,0,Découverte FAST
-Are We There Yet?,17 Series - English,Échec,Pas de vidéo décodable,AreWeThereYet.us@SD,1,Découverte FAST
-Choppertown,17 Series - English,OK,1280x720,Choppertown.us@SD,0,Découverte FAST
-Deal or No Deal,17 Series - English,Échec,Pas de vidéo décodable,DealorNoDeal.us@SD,1,Découverte FAST
-Doctor Who Classic,17 Series - English,OK,640x360,DoctorWhoClassic.us@US,0,Découverte FAST
-Dog the Bounty Hunter UK,17 Series - English,Échec,Pas de vidéo décodable,DogtheBountyHunter.us@UK,1,Découverte FAST
-Don't Tell The Bride,17 Series - English,OK,640x360,DontTellTheBride.uk@SD,0,Découverte FAST
-Duck Dynasty,17 Series - English,OK,426x240,DuckDynasty.us@UK,0,Découverte FAST
-Fear Factor,17 Series - English,Échec,Pas de vidéo décodable,FearFactor.us@US,1,Découverte FAST
-Ghost Hunters,17 Series - English,OK,640x360,GhostHunters.us@UK,0,Découverte FAST
-HauntTV,17 Series - English,Échec,Pas de vidéo décodable,HauntTV.ca@SD,1,Découverte FAST
-Hell's Kitchen,17 Series - English,OK,426x240,HellsKitchen.us@UK,0,Découverte FAST
-Home.Made.Nation,17 Series - English,OK,384x216,HomeMadeNation.us@SD,0,Découverte FAST
-Homes Under Hammer,17 Series - English,OK,640x360,HomesUnderHammer.us@UK,0,Découverte FAST
-Impossible Quiz Show,17 Series - English,OK,640x360,ImpossibleQuizShow.us@SD,0,Découverte FAST
-Inside Crime,17 Series - English,OK,640x360,InsideCrime.us@UK,0,Découverte FAST
-Johnny Carson TV,17 Series - English,Échec,Pas de vidéo décodable,JohnnyCarsonTV.us@SD,1,Découverte FAST
-Judge Nosey,17 Series - English,Échec,Pas de vidéo décodable,JudgeNosey.us@US,1,Découverte FAST
-McLeod's Daughters,17 Series - English,Échec,Pas de vidéo décodable,McLeodsDaughters.us@UK,1,Découverte FAST
-Midsomer Murders,17 Series - English,OK,640x360,MidsomerMurders.us@SD,0,Découverte FAST
-Most Haunted,17 Series - English,OK,426x240,MostHaunted.uk@UK,0,Découverte FAST
-MST3K,17 Series - English,OK,426x240,MST3K.us@US,0,Découverte FAST
-Nosey,17 Series - English,OK,640x360,Nosey.us@US,0,Découverte FAST
-On Patrol: Live,17 Series - English,OK,1920x1080,OnPatrolLive.us@HD,0,Découverte FAST
-PBS Antiques Roadshow,17 Series - English,OK,426x240,PBSAntiquesRoadshow.us@SD,0,Découverte FAST
-RetroCrush,17 Series - English,OK,1920x1080,RetroCrush.us@SD,0,Découverte FAST
-Survivor,17 Series - English,Échec,Pas de vidéo décodable,Survivor.us@SD,1,Découverte FAST
-The Archive,17 Series - English,OK,1920x1080,TheArchive.us@SD,0,Découverte FAST
-The Carol Burnett Show,17 Series - English,Échec,Pas de vidéo décodable,TheCarolBurnettShow.us@SD,1,Découverte FAST
-The Chat Show Channel,17 Series - English,Échec,Pas de vidéo décodable,TheChatShowChannel.uk@SD,1,Découverte FAST
-The Walking Dead Universe,17 Series - English,OK,640x360,TheWalkingDeadUniverse.us@SD,0,Découverte FAST
-This Old House,17 Series - English,OK,640x360,ThisOldHouse.us@SD,0,Découverte FAST
-Tiny House Nation,17 Series - English,OK,384x216,TinyHouseNation.us@SD,0,Découverte FAST
-True Crime,17 Series - English,OK,384x216,TrueCrime.uk@SD,0,Découverte FAST
-Sony Canal Novelas,18 Series - Español,Échec,Pas de vidéo décodable,SonyCanalNovelas.us@SD,1,Sélection
-Todo Novelas,18 Series - Español,OK,640x360,TodoNovelas.es@SD,0,Sélection
-Absolute Reality by WE TV,19 Entertainment - English,OK,640x360,AbsoluteRealitybyWETV.us@SD,0,Découverte FAST
-AfroLandTV,19 Entertainment - English,OK,1920x1080,AfroLandTV.us@SD,0,Découverte FAST
-AFV,19 Entertainment - English,OK,1920x1080,AFV.us@SD,0,Découverte FAST
-ALLBLK Gems,19 Entertainment - English,OK,640x360,ALLBLKGems.us@SD,0,Découverte FAST
-AsianCrush,19 Entertainment - English,OK,1920x1080,AsianCrush.us@SD,0,Découverte FAST
-Bark TV,19 Entertainment - English,OK,1280x720,BarkTV.us@SD,0,Découverte FAST
-Best of Dr Phil,19 Entertainment - English,OK,384x216,BestofDrPhil.us@SD,0,Découverte FAST
-Bounce XL,19 Entertainment - English,Échec,Pas de vidéo décodable,BounceXL.us@SD,1,Découverte FAST
-Circle,19 Entertainment - English,OK,426x240,Circle.us@SD,0,Découverte FAST
-Dry Bar Comedy+,19 Entertainment - English,OK,640x360,DryBarComedyPlus.us@SD,0,Découverte FAST
-Electric Now,19 Entertainment - English,Échec,Pas de vidéo décodable,ElectricNow.us@SD,1,Découverte FAST
-FailArmy Poland,19 Entertainment - English,OK,1280x720,FailArmy.us@Poland,0,Découverte FAST
-Game Show Central,19 Entertainment - English,OK,384x216,GameShowCentral.us@SD,0,Découverte FAST
-Grit Xtra,19 Entertainment - English,Échec,Pas de vidéo décodable,GritXtra.us@SD,1,Découverte FAST
-Hi-YAH!,19 Entertainment - English,OK,1920x1080,HiYAH.us@SD,0,Découverte FAST
-ION Plus,19 Entertainment - English,Échec,Pas de vidéo décodable,IONPlus.us@East,1,Découverte FAST
-Lone Star Poland,19 Entertainment - English,OK,640x360,LoneStar.us@Poland,0,Découverte FAST
-MHZ,19 Entertainment - English,OK,640x360,MHZ.ca@SD,0,Découverte FAST
-Midnight Pulp,19 Entertainment - English,OK,1920x1080,MidnightPulp.us@SD,0,Découverte FAST
-Mystery TV,19 Entertainment - English,OK,640x360,MysteryTV.us@UK,0,Découverte FAST
-People Are Awesome Poland,19 Entertainment - English,OK,1280x720,PeopleAreAwesome.us@Poland,0,Découverte FAST
-Revry LatinX,19 Entertainment - English,OK,1280x720,RevryLatinX.us@SD,0,Découverte FAST
-Roar KOKI-TV,19 Entertainment - English,Échec,Pas de vidéo décodable,Roar.us@KOKITV,1,Découverte FAST
-Stories by AMC,19 Entertainment - English,OK,640x360,StoriesbyAMC.us@SD,0,Découverte FAST
-The Graham Norton Show,19 Entertainment - English,OK,426x240,TheGrahamNortonShow.uk@SD,0,Découverte FAST
-Top Gear,19 Entertainment - English,Échec,Pas de vidéo décodable,TopGear.uk@SD,1,Découverte FAST
-Undercover Boss Global,19 Entertainment - English,OK,640x360,UndercoverBossGlobal.us@UK,0,Découverte FAST
-Wipeout Xtra,19 Entertainment - English,Échec,Pas de vidéo décodable,WipeoutXtra.us@SD,1,Découverte FAST
-Xplore TV,19 Entertainment - English,Échec,Pas de vidéo décodable,XploreTV.us@SD,1,Découverte FAST
-Young Hollywood,19 Entertainment - English,OK,426x240,YoungHollywood.us@SD,0,Découverte FAST
+﻿Chaîne,Groupe,Statut,Détail,ID,Échecs consécutifs,Origine,EPG vérifié,Test Montréal
+ICI Radio-Canada Montréal,01 Québec - Montréal,Confirmé localement,Lecture confirmée par utilisateur 2026-12-17,IciRadioCanadaTele.ca@CBFTDT,0,Sélection,Non confirmé,Non testé
+TVA Montréal,01 Québec - Montréal,À tester au Canada,Région Canada; validation locale requise,TVA.ca@CFTMDT,0,Sélection,Non confirmé,Non testé
+CBC Montréal,01 Québec - Montréal,À tester au Canada,Région Canada; validation locale requise,CBCTelevision.ca@CBMTDT,0,Sélection,Non confirmé,Non testé
+ICI Radio-Canada Québec,01 Québec - Montréal,À tester au Canada,Région Canada; validation locale requise,IciRadioCanadaTele.ca@CBVTDT,0,Sélection,Non confirmé,Non testé
+Savoir média,01 Québec - Montréal,OK,640x360,Savoirmedia.ca@CFTUDT,0,Sélection,Non confirmé,Non testé
+CityNews Toronto,02 Canada - English,OK,1280x720,CityNewsToronto.ca@SD,0,Sélection,Non confirmé,Non testé
+CityNews Vancouver,02 Canada - English,OK,1280x720,CityNewsVancouver.ca@SD,0,Sélection,Non confirmé,Non testé
+CityNews Calgary,02 Canada - English,OK,1280x720,CityNewsCalgary.ca@SD,0,Sélection,Non confirmé,Non testé
+CPAC English,02 Canada - English,Échec,Pas de vidéo décodable,CPACEnglish.ca@SD,2,Sélection,Non confirmé,Non testé
+CBC News (flux Roku),02 Canada - English,OK,384x216,CBCNewsNetwork.ca@SD,0,Sélection,Oui,Non testé
+CGTN Français,03 Actualités - Français,OK,1920x1080,CGTNFrench.cn@SD,0,Sélection,Non confirmé,Non testé
+franceinfo,03 Actualités - Français,OK,1280x720,Franceinfo.fr@SD,0,Sélection,Non confirmé,Non testé
+Euronews Français,03 Actualités - Français,OK,428x240,EuronewsFrench.fr@SD,0,Sélection,Non confirmé,Non testé
+LCP,03 Actualités - Français,Échec,Pas de vidéo décodable,LCP.fr@SD,2,Sélection,Non confirmé,Non testé
+TV Monaco,03 Actualités - Français,OK,1920x1080,TVMonaco.mc@SD,0,Sélection,Non confirmé,Non testé
+France 24 Français,03 Actualités - Français,OK,1920x1080,France24.fr@French,0,Sélection,Non confirmé,Non testé
+Africanews Français,03 Actualités - Français,OK,428x240,AfricanewsFrench.fr@SD,0,Sélection,Non confirmé,Non testé
+BFM TV,03 Actualités - Français,OK,960x540,BFMTV.fr@SD,0,Sélection,Non confirmé,Non testé
+BFM 2,03 Actualités - Français,OK,1920x1080,BFM2.fr@HD,0,Sélection,Non confirmé,Non testé
+RTS Info Suisse,03 Actualités - Français,Échec,Pas de vidéo décodable,RTSInfo.ch@SD,2,Sélection,Non confirmé,Non testé
+Medi 1 TV Afrique,03 Actualités - Français,Panne temporaire,Ancien flux conservé : 2/2 échecs,Medi1TVAfrique.ma@SD,2,Sélection,Non confirmé,Non testé
+Medi 1 TV Maghreb,03 Actualités - Français,OK,426x240,Medi1TVMaghreb.ma@SD,0,Sélection,Non confirmé,Non testé
+Canal 9 Suisse,03 Actualités - Français,Échec,Pas de vidéo décodable,Canal9.ch@SD,2,Sélection,Non confirmé,Non testé
+BX1 Bruxelles,03 Actualités - Français,Échec,Délai dépassé,BX1.be@SD,2,Sélection,Non confirmé,Non testé
+Matélé Belgique,03 Actualités - Français,OK,1920x1080,Matele.be@SD,0,Sélection,Non confirmé,Non testé
+Télé MB Belgique,03 Actualités - Français,Échec,Pas de vidéo décodable,TeleMB.be@SD,2,Sélection,Non confirmé,Non testé
+RTB Burkina Faso,03 Actualités - Français,Échec,Pas de vidéo décodable,RTB.bf@SD,2,Sélection,Non confirmé,Non testé
+Africa 24,03 Actualités - Français,OK,1920x1080,Africa24.fr@SD,0,Découverte FAST,Non confirmé,Non testé
+DW English,04 News - English,Échec,Pas de vidéo décodable,DW.de@English,2,Sélection,Non confirmé,Non testé
+ABC News Live 1,04 News - English,OK,1920x1080,ABCNewsLive1.us@SD,0,Sélection,Non confirmé,Non testé
+CBS News New York,04 News - English,Échec,Pas de vidéo décodable,CBSNewsNewYork.us@SD,2,Sélection,Non confirmé,Non testé
+CBS News Boston,04 News - English,Échec,Pas de vidéo décodable,CBSNewsBoston.us@SD,2,Sélection,Non confirmé,Non testé
+NBC News NOW,04 News - English,OK,768x432,NBCNewsNOW.us@SD,0,Sélection,Oui,Non testé
+Bloomberg Originals,04 News - English,OK,1280x720,BloombergOriginals.us@US,0,Sélection,Non confirmé,Non testé
+CGTN English,04 News - English,OK,640x360,CGTN.cn@SD,0,Sélection,Non confirmé,Non testé
+Arirang,04 News - English,OK,640x360,ArirangUN.kr@SD,0,Sélection,Non confirmé,Non testé
+France 24 English,04 News - English,OK,1280x720,France24.fr@English,0,Sélection,Non confirmé,Non testé
+Al Jazeera English,04 News - English,Panne temporaire,Ancien flux conservé : 1/2 échecs,AlJazeera.qa@English,1,Sélection,Non confirmé,Non testé
+Africanews English,04 News - English,OK,428x240,AfricanewsEnglish.fr@SD,0,Sélection,Non confirmé,Non testé
+NHK World Japan,04 News - English,OK,1920x1080,NHKWorldJapan.jp@SD,0,Sélection,Non confirmé,Non testé
+ABC News Australia,04 News - English,OK,1280x720,ABCNews.au@Sydney,0,Sélection,Non confirmé,Non testé
+Scripps News,04 News - English,OK,384x216,ScrippsNews.us@SD,0,Sélection,Oui,Non testé
+CNN Headlines,04 News - English,Échec,Pas de vidéo décodable,CNNHeadlines.us@SD,2,Sélection,Non confirmé,Non testé
+CNN News 18 India,04 News - English,OK,320x180,CNNNews18.in@SD,0,Sélection,Non confirmé,Non testé
+India Today,04 News - English,OK,384x216,IndiaToday.in@SD,0,Sélection,Non confirmé,Non testé
+NDTV 24x7,04 News - English,OK,640x360,NDTV.in@SD,0,Sélection,Non confirmé,Non testé
+NDTV Profit,04 News - English,OK,1920x1080,NDTVProfit.in@SD,0,Sélection,Non confirmé,Non testé
+GB News,04 News - English,Échec,Pas de vidéo décodable,GBNews.uk@SD,2,Sélection,Non confirmé,Non testé
+United Nations Web TV,04 News - English,OK,1920x1080,UNWebTV.us@SD,0,Sélection,Non confirmé,Non testé
+Newsmax 2,04 News - English,OK,640x360,Newsmax2.us@SD,0,Sélection,Oui,Non testé
+TeleSUR English,04 News - English,OK,1920x1080,Telesur.ve@EnglishHD,0,Sélection,Non confirmé,Non testé
+Abante TV,04 News - English,Échec,Pas de vidéo décodable,AbanteTV.ph@HD,2,Découverte FAST,Non confirmé,Non testé
+AccuWeather NOW,04 News - English,Échec,Pas de vidéo décodable,AccuWeatherNOW.us@SD,2,Découverte FAST,Non confirmé,Non testé
+Bloomberg TV +,04 News - English,OK,3840x2160,BloombergTV.us@Plus,0,Découverte FAST,Oui,Non testé
+Business Rockstars,04 News - English,OK,960x540,BusinessRockstars.us@SD,0,Découverte FAST,Non confirmé,Non testé
+CNBC UK,04 News - English,OK,640x360,CNBCUK.uk@SD,0,Découverte FAST,Non confirmé,Non testé
+DeFiance Media,04 News - English,OK,720x404,DeFianceMedia.pr@SD,0,Découverte FAST,Non confirmé,Non testé
+EntrepreneurTV,04 News - English,OK,960x540,EntrepreneurTV.us@SD,0,Découverte FAST,Non confirmé,Non testé
+Fox Weather KTVU,04 News - English,Échec,Pas de vidéo décodable,FoxWeather.us@KTVU,2,Découverte FAST,Non confirmé,Non testé
+News12 New York,04 News - English,OK,384x216,News12NewYork.us@SD,0,Découverte FAST,Oui,Non testé
+News9Live,04 News - English,OK,1920x1080,News9Live.in@SD,0,Découverte FAST,Non confirmé,Non testé
+NewsWorld,04 News - English,Échec,Pas de vidéo décodable,NewsWorld.hk@FAST,2,Découverte FAST,Non confirmé,Non testé
+NTD TV English,04 News - English,Échec,Pas de vidéo décodable,NTDTVEnglish.us@USA,2,Découverte FAST,Non confirmé,Non testé
+OAN Plus,04 News - English,OK,720x404,OANPlus.us@SD,0,Découverte FAST,Oui,Non testé
+Republic TV,04 News - English,Échec,Pas de vidéo décodable,RepublicTV.in@SD,2,Découverte FAST,Non confirmé,Non testé
+Reuters TV,04 News - English,Échec,Pas de vidéo décodable,ReutersTV.us@SD,2,Découverte FAST,Non confirmé,Non testé
+Salem News Channel,04 News - English,Échec,Pas de vidéo décodable,SalemNewsChannel.us@SD,2,Découverte FAST,Non confirmé,Non testé
+The First TV,04 News - English,OK,426x240,TheFirstTV.us@SD,0,Découverte FAST,Oui,Non testé
+The Young Turks,04 News - English,OK,426x240,TheYoungTurks.us@SD,0,Découverte FAST,Non confirmé,Non testé
+Trailers UK,04 News - English,Échec,Pas de vidéo décodable,Trailers.es@UK,2,Découverte FAST,Non confirmé,Non testé
+USA TODAY,04 News - English,Échec,Pas de vidéo décodable,USATODAY.us@SD,2,Découverte FAST,Non confirmé,Non testé
+WeatherSpy (Australia),04 News - English,OK,640x360,WeatherSpy.au@SD,0,Découverte FAST,Non confirmé,Non testé
+WFTS-TV 32.1,04 News - English,OK,768x432,WFTSTV321.us@HD,0,Découverte FAST,Non confirmé,Non testé
+France 24 Español,05 Español - Noticias y cultura,OK,1920x1080,France24.fr@Spanish,0,Sélection,Non confirmé,Non testé
+DW Español,05 Español - Noticias y cultura,OK,480x270,DW.de@Espanol,0,Sélection,Non confirmé,Non testé
+RTVE Canal 24 Horas,05 Español - Noticias y cultura,OK,1280x720,24Horas.es@SD,0,Sélection,Non confirmé,Non testé
+TVE Internacional América,05 Español - Noticias y cultura,OK,1920x1080,TVEInternacionalAmerica.es@HD,0,Sélection,Non confirmé,Non testé
+Canal 26 Argentina,05 Español - Noticias y cultura,OK,1920x1080,Canal26.ar@SD,0,Sélection,Non confirmé,Non testé
+CGTN Español,05 Español - Noticias y cultura,OK,1920x1080,CGTNSpanish.cn@SD,0,Sélection,Non confirmé,Non testé
+Canal Once México,05 Español - Noticias y cultura,OK,1920x1080,CanalOnce.mx@HD,0,Sélection,Non confirmé,Non testé
+Canal 22 México,05 Español - Noticias y cultura,OK,1920x1080,Canal22Nacional.mx@SD,0,Sélection,Non confirmé,Non testé
+T13 Chile,05 Español - Noticias y cultura,OK,1280x720,T13EnVivo.cl@SD,0,Sélection,Non confirmé,Non testé
+Canal Parlamento España,05 Español - Noticias y cultura,OK,640x360,CanalParlamento.es@SD,0,Sélection,Non confirmé,Non testé
+CNN en Español (FAST),05 Español - Noticias y cultura,OK,640x360,CNNenEspanol.us@SD,0,Sélection,Non confirmé,Non testé
+Telemundo Al Día,05 Español - Noticias y cultura,Échec,Pas de vidéo décodable,TelemundoAlDia.us@HD,2,Sélection,Non confirmé,Non testé
+ADN40 México,05 Español - Noticias y cultura,OK,854x480,ADN40.mx@SD,0,Sélection,Non confirmé,Non testé
+Imagen TV México,05 Español - Noticias y cultura,OK,1280x720,ImagenTV.mx@SD,0,Sélection,Non confirmé,Non testé
+teleSUR Español,05 Español - Noticias y cultura,OK,1920x1080,Telesur.ve@HD,0,Sélection,Non confirmé,Non testé
+Canal Sur Noticias,05 Español - Noticias y cultura,OK,1280x720,CanalSurNoticias.es@SD,0,Sélection,Non confirmé,Non testé
+24 Horas Catalunya,05 Español - Noticias y cultura,OK,1280x720,24HorasCatalunya.es@SD,0,Découverte FAST,Non confirmé,Non testé
+El Confidencial TV,05 Español - Noticias y cultura,OK,1920x1080,ElConfidencialTV.es@SD,0,Découverte FAST,Non confirmé,Non testé
+Estrella News,05 Español - Noticias y cultura,OK,768x432,EstrellaNews.us@SD,0,Découverte FAST,Oui,Non testé
+Mirame TV,05 Español - Noticias y cultura,OK,1920x1080,MirameTV.es@SD,0,Découverte FAST,Non confirmé,Non testé
+WeatherSpy (Mexico),05 Español - Noticias y cultura,OK,640x360,WeatherSpy.mx@SD,0,Découverte FAST,Non confirmé,Non testé
+CGTN Documentary,06 Documentaires - Culture,OK,640x360,CGTNDocumentary.cn@SD,0,Sélection,Non confirmé,Non testé
+WildEarth,06 Documentaires - Culture,OK,640x360,WildEarth.za@SD,0,Sélection,Non confirmé,Non testé
+Nature Time Français,06 Documentaires - Culture,OK,640x360,NatureTime.ca@France,0,Sélection,Non confirmé,Non testé
+INWILD,06 Documentaires - Culture,Échec,Pas de vidéo décodable,INWILD.nl@SD,2,Sélection,Non confirmé,Non testé
+TV5MONDE Chefs,06 Documentaires - Culture,OK,1920x1080,TV5MONDEChefs.fr@SD,0,Sélection,Non confirmé,Non testé
+Total Crime,06 Documentaires - Culture,Échec,Pas de vidéo décodable,TotalCrime.ca@CA,2,Sélection,Non confirmé,Non testé
+Autentic History,06 Documentaires - Culture,OK,640x360,AutenticHistory.de@SD,0,Sélection,Non confirmé,Non testé
+Autentic Travel,06 Documentaires - Culture,OK,640x360,AutenticTravel.de@SD,0,Sélection,Non confirmé,Non testé
+Documentary+,06 Documentaires - Culture,OK,1920x1080,DocumentaryPlus.us@US,0,Sélection,Oui,Non testé
+PBS Nature,06 Documentaires - Culture,OK,640x360,PBSNature.us@SD,0,Sélection,Oui,Non testé
+PBS Travel,06 Documentaires - Culture,OK,640x360,PBSTravel.us@SD,0,Sélection,Oui,Non testé
+CNA Originals,06 Documentaires - Culture,OK,640x360,CNAOriginals.sg@SD,0,Sélection,Non confirmé,Non testé
+CNN Originals,06 Documentaires - Culture,Échec,Pas de vidéo décodable,CNNOriginals.us@SD,2,Sélection,Non confirmé,Non testé
+Space Science Now,06 Documentaires - Culture,Échec,Pas de vidéo décodable,SpaceScienceNow.us@SD,2,Sélection,Non confirmé,Non testé
+Space Live,06 Documentaires - Culture,OK,1920x1080,SpaceLivepoweredbysen.uk@SD,0,Sélection,Non confirmé,Non testé
+WaterBear,06 Documentaires - Culture,Échec,Pas de vidéo décodable,WaterBear.ch@SD,2,Sélection,Non confirmé,Non testé
+Nature Time Español,06 Documentaires - Culture,Échec,Pas de vidéo décodable,NatureTime.ca@ES,2,Sélection,Non confirmé,Non testé
+Mythbusters,06 Documentaires - Culture,Échec,Pas de vidéo décodable,Mythbusters.us@UK,2,Sélection,Non confirmé,Non testé
+BBC Earth US,06 Documentaires - Culture,Échec,Pas de vidéo décodable,BBCEarth.uk@US,2,Découverte FAST,Non confirmé,Non testé
+BritBox Mysteries,06 Documentaires - Culture,Échec,Pas de vidéo décodable,BritBoxMysteries.us@SD,2,Découverte FAST,Non confirmé,Non testé
+Court TV,06 Documentaires - Culture,Échec,Pas de vidéo décodable,CourtTV.us@SD,2,Découverte FAST,Non confirmé,Non testé
+Crime 360,06 Documentaires - Culture,OK,384x216,Crime360.us@SD,0,Découverte FAST,Oui,Non testé
+Curiosity NOW EN,06 Documentaires - Culture,OK,1920x1080,CuriosityNOW.de@EN,0,Découverte FAST,Oui,Non testé
+Fox Soul,06 Documentaires - Culture,OK,720x404,FoxSoul.us@SD,0,Découverte FAST,Non confirmé,Non testé
+History Hit,06 Documentaires - Culture,OK,426x240,HistoryHit.uk@SD,0,Découverte FAST,Oui,Non testé
+Into Crime,06 Documentaires - Culture,OK,1920x1080,IntoCrime.fr@SD,0,Découverte FAST,Non confirmé,Non testé
+InWonder,06 Documentaires - Culture,Échec,Pas de vidéo décodable,InWonder.nl@SD,2,Découverte FAST,Non confirmé,Non testé
+Love Pets,06 Documentaires - Culture,Échec,Pas de vidéo décodable,LovePets.ca@US,2,Découverte FAST,Non confirmé,Non testé
+Love The Planet,06 Documentaires - Culture,Échec,Pas de vidéo décodable,LoveThePlanet.es@EN,2,Découverte FAST,Non confirmé,Non testé
+MagellanTV Now,06 Documentaires - Culture,Échec,Pas de vidéo décodable,MagellanTVNow.us@SD,2,Découverte FAST,Non confirmé,Non testé
+Radio 3,06 Documentaires - Culture,OK,1280x720,Radio3.es@SD,0,Découverte FAST,Non confirmé,Non testé
+Reelz Famous & Infamous,06 Documentaires - Culture,OK,1920x1080,ReelzFamousInfamous.us@HD,0,Découverte FAST,Non confirmé,Non testé
+wedotv Big Stories,06 Documentaires - Culture,Échec,Pas de vidéo décodable,wedotvBigStories.ch@INT,2,Découverte FAST,Non confirmé,Non testé
+Wonder,06 Documentaires - Culture,OK,426x240,Wonder.uk@SD,0,Découverte FAST,Oui,Non testé
+Qello Concerts,07 Musique - Concerts,OK,640x360,QelloConcertsbyStingray.ca@SD,0,Sélection,Oui,Non testé
+Stingray Classic Rock,07 Musique - Concerts,OK,768x432,StingrayClassicRock.ca@SD,0,Sélection,Non confirmé,Non testé
+Stingray DJAZZ,07 Musique - Concerts,OK,640x360,StingrayDJAZZ.ca@SD,0,Sélection,Oui,Non testé
+Stingray Classica,07 Musique - Concerts,OK,640x360,StingrayClassica.ca@SD,0,Sélection,Oui,Non testé
+Stingray Smooth Jazz,07 Musique - Concerts,OK,768x432,StingraySmoothJazz.ca@SD,0,Sélection,Non confirmé,Non testé
+Stingray Rock Alternative,07 Musique - Concerts,OK,768x432,StingrayRockAlternative.ca@SD,0,Sélection,Non confirmé,Non testé
+Stingray Romance Latino,07 Musique - Concerts,OK,768x432,StingrayRomanceLatino.ca@SD,0,Sélection,Non confirmé,Non testé
+Stingray Latin Pop,07 Musique - Concerts,OK,768x432,StingrayTodaysLatinPop.ca@SD,0,Sélection,Non confirmé,Non testé
+Stingray 80s,07 Musique - Concerts,OK,768x432,StingrayEverything80s.ca@SD,0,Sélection,Non confirmé,Non testé
+Stingray 70s,07 Musique - Concerts,OK,768x432,StingrayFlashback70s.ca@SD,0,Sélection,Non confirmé,Non testé
+Stingray Movie Music,07 Musique - Concerts,OK,640x360,MovieMusicbyStingray.ca@HD,0,Sélection,Non confirmé,Non testé
+Stingray Karaoke,07 Musique - Concerts,OK,640x360,StingrayKaraoke.ca@SD,0,Sélection,Oui,Non testé
+Vevo Retro Rock,07 Musique - Concerts,Échec,Délai dépassé,VevoRetroRock.us@SD,2,Sélection,Non confirmé,Non testé
+Vevo 70s,07 Musique - Concerts,Échec,Délai dépassé,Vevo70s.us@SD,2,Sélection,Non confirmé,Non testé
+Vevo 80s,07 Musique - Concerts,Échec,Délai dépassé,Vevo80s.us@SD,2,Sélection,Non confirmé,Non testé
+Vevo 90s,07 Musique - Concerts,Échec,Délai dépassé,Vevo90s.us@SD,2,Sélection,Non confirmé,Non testé
+Vevo 2000s,07 Musique - Concerts,Échec,Délai dépassé,Vevo2K.us@SD,2,Sélection,Non confirmé,Non testé
+Vevo R&B,07 Musique - Concerts,Échec,Délai dépassé,VevoRB.us@SD,2,Sélection,Non confirmé,Non testé
+Vevo Hip Hop,07 Musique - Concerts,Échec,Délai dépassé,VevoHipHop.us@SD,2,Sélection,Non confirmé,Non testé
+Vevo Latino,07 Musique - Concerts,OK,640x360,VevoLatino.us@SD,0,Sélection,Non confirmé,Non testé
+Vevo Pop France,07 Musique - Concerts,Échec,Pas de vidéo décodable,VevoPop.us@SD,2,Sélection,Non confirmé,Non testé
+Clubbing TV France,07 Musique - Concerts,Échec,Pas de vidéo décodable,ClubbingTV.us@France,2,Sélection,Non confirmé,Non testé
+Trace Urban,07 Musique - Concerts,OK,640x360,TraceUrban.fr@SD,0,Sélection,Oui,Non testé
+California Music Channel,07 Musique - Concerts,OK,640x360,CaliforniaMusicChannel.us@SD,0,Découverte FAST,Non confirmé,Non testé
+Now 70s,07 Musique - Concerts,OK,640x360,Now70s.uk@SD,0,Découverte FAST,Non confirmé,Non testé
+Now 80s,07 Musique - Concerts,OK,640x360,Now80s.uk@SD,0,Découverte FAST,Non confirmé,Non testé
+Now 90s00s,07 Musique - Concerts,Échec,Pas de vidéo décodable,Now90s00s.uk@Poland,2,Découverte FAST,Non confirmé,Non testé
+NOW Rock,07 Musique - Concerts,OK,640x360,NOWRock.uk@SD,0,Découverte FAST,Non confirmé,Non testé
+Qwest TV,07 Musique - Concerts,Échec,Pas de vidéo décodable,QwestTV.fr@SD,2,Découverte FAST,Non confirmé,Non testé
+Qwest TV Jazz & Beyond,07 Musique - Concerts,Échec,Pas de vidéo décodable,QwestTVJazzBeyond.fr@SD,2,Découverte FAST,Non confirmé,Non testé
+Stingray Easy Listening,07 Musique - Concerts,OK,768x432,StingrayEasyListening.ca@SD,0,Découverte FAST,Non confirmé,Non testé
+Stingray Hit List,07 Musique - Concerts,OK,768x432,StingrayHitList.ca@SD,0,Découverte FAST,Non confirmé,Non testé
+Stingray Holiday Hits,07 Musique - Concerts,OK,768x432,StingrayHolidayHits.ca@SD,0,Découverte FAST,Non confirmé,Non testé
+Stingray Hot Country,07 Musique - Concerts,OK,768x432,StingrayHotCountry.ca@SD,0,Découverte FAST,Non confirmé,Non testé
+Stingray Jukebox Oldies,07 Musique - Concerts,OK,768x432,StingrayJukeboxOldies.ca@SD,0,Découverte FAST,Non confirmé,Non testé
+Stingray Naturescape,07 Musique - Concerts,OK,640x360,StingrayNaturescape.ca@SD,0,Découverte FAST,Oui,Non testé
+Stingray Nothin' But 90s,07 Musique - Concerts,OK,768x432,StingrayNothinBut90s.ca@SD,0,Découverte FAST,Non confirmé,Non testé
+Stingray Soul Storm,07 Musique - Concerts,OK,768x432,StingraySoulStorm.ca@SD,0,Découverte FAST,Non confirmé,Non testé
+Stingray The Spa,07 Musique - Concerts,OK,768x432,StingrayTheSpa.ca@SD,0,Découverte FAST,Non confirmé,Non testé
+Stingray Today's K-Pop,07 Musique - Concerts,OK,768x432,StingrayTodaysKPop.ca@SD,0,Découverte FAST,Non confirmé,Non testé
+The Country Network,07 Musique - Concerts,OK,1920x1080,TheCountryNetwork.us@SD,0,Découverte FAST,Non confirmé,Non testé
+Trace Africa,07 Musique - Concerts,Échec,Pas de vidéo décodable,TraceAfrica.fr@SD,1,Découverte FAST,Non confirmé,Non testé
+Trace Afrikora,07 Musique - Concerts,Échec,Pas de vidéo décodable,TraceAfrikora.fr@SD,1,Découverte FAST,Non confirmé,Non testé
+Trace Ayiti,07 Musique - Concerts,Échec,Pas de vidéo décodable,TraceAyiti.fr@SD,1,Découverte FAST,Non confirmé,Non testé
+Trace Caribbean,07 Musique - Concerts,Échec,Pas de vidéo décodable,TraceCaribbean.fr@SD,1,Découverte FAST,Non confirmé,Non testé
+Trace Ivoire,07 Musique - Concerts,Échec,Pas de vidéo décodable,TraceIvoire.fr@SD,1,Découverte FAST,Non confirmé,Non testé
+Trace Jama,07 Musique - Concerts,Échec,Pas de vidéo décodable,TraceJama.fr@SD,1,Découverte FAST,Non confirmé,Non testé
+Trace Kitoko,07 Musique - Concerts,Échec,Pas de vidéo décodable,TraceKitoko.fr@SD,1,Découverte FAST,Non confirmé,Non testé
+Trace Latina,07 Musique - Concerts,Échec,Pas de vidéo décodable,TraceLatina.fr@SD,1,Découverte FAST,Non confirmé,Non testé
+Trace Mboa,07 Musique - Concerts,Échec,Pas de vidéo décodable,TraceMboa.fr@SD,1,Découverte FAST,Non confirmé,Non testé
+Trace Muzika,07 Musique - Concerts,Échec,Pas de vidéo décodable,TraceMuzika.fr@SD,1,Découverte FAST,Non confirmé,Non testé
+Trace Mziki,07 Musique - Concerts,Échec,Pas de vidéo décodable,TraceMziki.fr@SD,1,Découverte FAST,Non confirmé,Non testé
+Trace Naija,07 Musique - Concerts,Échec,Pas de vidéo décodable,TraceNaija.fr@SD,1,Découverte FAST,Non confirmé,Non testé
+Trace Ngoma,07 Musique - Concerts,Échec,Pas de vidéo décodable,TraceNgoma.fr@SD,1,Découverte FAST,Non confirmé,Non testé
+Trace UK,07 Musique - Concerts,Échec,Pas de vidéo décodable,TraceUK.uk@HD,1,Découverte FAST,Non confirmé,Non testé
+Trace Vanilla Islands,07 Musique - Concerts,Échec,Pas de vidéo décodable,TraceVanillaIslands.fr@SD,1,Découverte FAST,Non confirmé,Non testé
+FIFA+,08 Sports,OK,640x360,FIFAPlus.uk@UnitedStates,0,Sélection,Oui,Non testé
+FIFA+ Français,08 Sports,OK,640x360,FIFAPlus.uk@French,0,Sélection,Non confirmé,Non testé
+Red Bull TV,08 Sports,OK,1280x720,RedBullTV.at@US,0,Sélection,Non confirmé,Non testé
+FIFA+ Español,08 Sports,OK,384x216,FIFAPlus.uk@HispanicAmerica,0,Sélection,Non confirmé,Non testé
+FIFA+ Women,08 Sports,OK,640x360,FIFAPlusWomen.uk@English,0,Sélection,Non confirmé,Non testé
+Red Bull TV Español,08 Sports,OK,1920x1080,RedBullTV.at@ES,0,Sélection,Non confirmé,Non testé
+FUEL TV,08 Sports,OK,426x240,FUELTV.pt@US,0,Sélection,Oui,Non testé
+Outside TV,08 Sports,OK,426x240,OutsideTV.us@SD,0,Sélection,Oui,Non testé
+SportsGrid,08 Sports,OK,720x404,SportsGrid.us@SD,0,Sélection,Oui,Non testé
+Billiard TV,08 Sports,OK,1280x720,BilliardTV.us@SD,0,Sélection,Oui,Non testé
+Motorvision,08 Sports,OK,1920x1080,Motorvision.de@SD,0,Sélection,Oui,Non testé
+ACC Digital Network,08 Sports,OK,426x240,ACCDigitalNetwork.us@SD,0,Découverte FAST,Oui,Non testé
+ACL Cornhole TV,08 Sports,OK,1280x720,ACLCornholeTV.us@SD,0,Découverte FAST,Oui,Non testé
+Africa 24 Sport,08 Sports,OK,1920x1080,Africa24Sport.fr@SD,0,Découverte FAST,Non confirmé,Non testé
+beIN SPORTS XTRA,08 Sports,OK,1024x576,beINSPORTSXTRA.us@SD,0,Découverte FAST,Oui,Non testé
+Eurovision Sport,08 Sports,Échec,Pas de vidéo décodable,EurovisionSport.uk@Europe,2,Découverte FAST,Non confirmé,Non testé
+FloHockey,08 Sports,OK,426x240,FloHockey.us@HD,0,Découverte FAST,Non confirmé,Non testé
+FloRacing,08 Sports,OK,426x240,FloRacing.us@HD,0,Découverte FAST,Non confirmé,Non testé
+Fox Deportes,08 Sports,OK,1024x576,FoxDeportes.us@SD,0,Découverte FAST,Non confirmé,Non testé
+Glory Kickboxing Poland,08 Sports,OK,640x360,GloryKickboxing.us@Poland,0,Découverte FAST,Non confirmé,Non testé
+InTrouble,08 Sports,OK,640x360,InTrouble.nl@SD,0,Découverte FAST,Non confirmé,Non testé
+ITV Deportes,08 Sports,OK,1280x720,ITVDeportes.mx@SD,0,Découverte FAST,Non confirmé,Non testé
+NHL Network,08 Sports,OK,1920x1080,NHLNetwork.us@SD,0,Découverte FAST,Oui,Non testé
+Pac-12 Insider,08 Sports,OK,426x240,Pac12Insider.us@SD,0,Découverte FAST,Non confirmé,Non testé
+Premier Sports,08 Sports,Échec,Pas de vidéo décodable,PremierSports.ph@SD,2,Découverte FAST,Non confirmé,Non testé
+Premier Sports 2,08 Sports,Échec,Pas de vidéo décodable,PremierSports2.ph@SD,2,Découverte FAST,Non confirmé,Non testé
+RACER International,08 Sports,Échec,Pas de vidéo décodable,RACERInternational.pl@FAST,2,Découverte FAST,Non confirmé,Non testé
+Racer Network,08 Sports,Échec,Pas de vidéo décodable,RacerNetwork.us@SD,2,Découverte FAST,Non confirmé,Non testé
+Racer Select,08 Sports,OK,848x480,RacerSelect.us@SD,0,Découverte FAST,Oui,Non testé
+Slopes TV,08 Sports,OK,960x540,SlopesTV.us@SD,0,Découverte FAST,Non confirmé,Non testé
+Strongman Champions League,08 Sports,OK,640x360,StrongmanChampionsLeague.uk@SD,0,Découverte FAST,Non confirmé,Non testé
+Strongman UK,08 Sports,OK,640x360,Strongman.us@UK,0,Découverte FAST,Non confirmé,Non testé
+Swerve Combat,08 Sports,OK,1920x1080,SwerveCombat.us@SD,0,Découverte FAST,Non confirmé,Non testé
+talkSPORT,08 Sports,OK,960x540,talkSPORT.uk@SD,0,Découverte FAST,Non confirmé,Non testé
+Tennis Channel,08 Sports,Échec,Pas de vidéo décodable,TennisChannel.us@SD,2,Découverte FAST,Non confirmé,Non testé
+Trace Sport Stars,08 Sports,OK,640x360,TraceSportStars.fr@HD,0,Découverte FAST,Non confirmé,Non testé
+TyC Sports,08 Sports,Échec,Pas de vidéo décodable,TyCSports.ar@SD,2,Découverte FAST,Non confirmé,Non testé
+World Poker Tour UK,08 Sports,Échec,Pas de vidéo décodable,WorldPokerTour.us@UK,2,Découverte FAST,Non confirmé,Non testé
+XFC TV,08 Sports,OK,960x540,XFCTV.us@SD,0,Découverte FAST,Oui,Non testé
+Kidoodle TV,09 Jeunesse,Échec,Délai dépassé,KidoodleTV.ca@SD,2,Sélection,Non confirmé,Non testé
+PBS Kids,09 Jeunesse,OK,1280x720,PBSKids.us@SD,0,Sélection,Non confirmé,Non testé
+Baby Shark TV,09 Jeunesse,OK,640x360,BabySharkTV.us@SD,0,Découverte FAST,Oui,Non testé
+Clan,09 Jeunesse,OK,1280x720,Clan.es@SD,0,Découverte FAST,Non confirmé,Non testé
+Dove Channel,09 Jeunesse,OK,1920x1080,DoveChannel.us@SD,0,Découverte FAST,Non confirmé,Non testé
+Estrella Games,09 Jeunesse,Échec,Pas de vidéo décodable,EstrellaGames.us@SD,2,Découverte FAST,Non confirmé,Non testé
+Gong,09 Jeunesse,OK,1920x1080,Gong.fr@SD,0,Découverte FAST,Non confirmé,Non testé
+Kartoon Channel!,09 Jeunesse,OK,640x360,KartoonChannel.us@SD,0,Découverte FAST,Oui,Non testé
+Moonbug Kids,09 Jeunesse,OK,426x240,MoonbugKids.uk@SD,0,Découverte FAST,Non confirmé,Non testé
+Mr Bean Animated FR,09 Jeunesse,Échec,Pas de vidéo décodable,MrBeanAnimated.uk@FR,2,Découverte FAST,Non confirmé,Non testé
+Mr Bean Live Action,09 Jeunesse,OK,640x360,MrBeanLiveAction.uk@SD,0,Découverte FAST,Oui,Non testé
+Ninja Kidz TV,09 Jeunesse,OK,640x360,NinjaKidzTV.us@SD,0,Découverte FAST,Oui,Non testé
+Ryan and Friends,09 Jeunesse,OK,640x360,RyanandFriends.us@SD,0,Découverte FAST,Oui,Non testé
+Skwad Play,09 Jeunesse,OK,1280x720,SkwadPlay.us@SD,0,Découverte FAST,Non confirmé,Non testé
+Sonic TV,09 Jeunesse,OK,960x540,SonicTV.us@SD,0,Découverte FAST,Non confirmé,Non testé
+Super Simple Songs,09 Jeunesse,OK,640x360,SuperSimpleSongs.us@SD,0,Découverte FAST,Non confirmé,Non testé
+The Pet Collective Australia,09 Jeunesse,OK,640x360,ThePetCollective.us@Australia,0,Découverte FAST,Non confirmé,Non testé
+Tiny Pop,09 Jeunesse,Échec,Pas de vidéo décodable,TinyPop.uk@SD,2,Découverte FAST,Non confirmé,Non testé
+ToonGoggles,09 Jeunesse,Échec,Pas de vidéo décodable,ToonGoggles.us@SD,2,Découverte FAST,Non confirmé,Non testé
+Watch it KID!,09 Jeunesse,Échec,Pas de vidéo décodable,WatchitKID.us@SD,1,Découverte FAST,Non confirmé,Non testé
+Yu-Gi-Oh!,09 Jeunesse,Échec,Pas de vidéo décodable,YuGiOh.us@SD,2,Découverte FAST,Non confirmé,Non testé
+ZooMoo,09 Jeunesse,OK,640x360,ZooMoo.sg@SD,0,Découverte FAST,Non confirmé,Non testé
+France 2,10 Télévision - Français,OK,960x540,France2.fr@SD,0,Sélection,Non confirmé,Non testé
+France 3,10 Télévision - Français,OK,1280x720,France3.fr@National,0,Sélection,Non confirmé,Non testé
+France 4,10 Télévision - Français,OK,960x540,France4.fr@SD,0,Sélection,Non confirmé,Non testé
+France 5,10 Télévision - Français,OK,960x540,France5.fr@SD,0,Sélection,Non confirmé,Non testé
+TV5MONDE France-Europe,10 Télévision - Français,OK,960x540,TV5MondeFranceBelgiumSwitzerlandMonaco.fr@SD,0,Sélection,Non confirmé,Non testé
+RMC Découverte,10 Télévision - Français,Panne temporaire,Ancien flux conservé : 1/2 échecs,RMCDecouverte.fr@SD,1,Sélection,Non confirmé,Non testé
+RMC Story,10 Télévision - Français,OK,1920x1080,RMCStory.fr@SD,0,Sélection,Non confirmé,Non testé
+RMC Life,10 Télévision - Français,Panne temporaire,Ancien flux conservé : 1/2 échecs,RMCLife.fr@SD,1,Sélection,Non confirmé,Non testé
+LCI,10 Télévision - Français,OK,960x540,LCI.fr@SD,0,Sélection,Non confirmé,Non testé
+TVR Bretagne,10 Télévision - Français,Échec,Pas de vidéo décodable,TVR.fr@SD,2,Sélection,Non confirmé,Non testé
+TV78,10 Télévision - Français,Échec,Pas de vidéo décodable,TV78.fr@SD,2,Sélection,Non confirmé,Non testé
+Zee One French,10 Télévision - Français,OK,640x360,ZeeOne.uk@French,0,Découverte FAST,Non confirmé,Non testé
+Telemadrid Internacional,11 Televisión - Español,OK,640x360,TelemadridINT.es@SD,0,Sélection,Non confirmé,Non testé
+Canal Sur Andalucía,11 Televisión - Español,OK,1920x1080,CanalSurAndalucia.es@SD,0,Sélection,Non confirmé,Non testé
+Canal Extremadura,11 Televisión - Español,OK,1280x720,CanalExtremadura.es@SD,0,Sélection,Non confirmé,Non testé
+Televisión Canaria,11 Televisión - Español,OK,1920x1080,TelevisionCanaria.es@SD,0,Sélection,Non confirmé,Non testé
+RTVE La 2,11 Televisión - Español,Échec,Délai dépassé,La2.es@SD,2,Sélection,Non confirmé,Non testé
+Canal 44 México,11 Televisión - Español,OK,1280x720,Canal44.mx@SD,0,Sélection,Non confirmé,Non testé
+Color Visión Dominicana,11 Televisión - Español,OK,1920x1080,ColorVision.do@SD,0,Sélection,Non confirmé,Non testé
+Telemicro Dominicana,11 Televisión - Español,OK,1920x1080,Telemicro.do@HD,0,Sélection,Non confirmé,Non testé
+TeleAntillas Dominicana,11 Televisión - Español,Échec,Pas de vidéo décodable,TeleAntillas.do@SD,2,Sélection,Non confirmé,Non testé
+RCN Novelas,11 Televisión - Español,OK,1920x1080,RCNNovelas.co@SD,0,Sélection,Non confirmé,Non testé
+AMC en Espanol,11 Televisión - Español,OK,640x360,AMCenEspanol.us@SD,0,Découverte FAST,Oui,Non testé
+Estrella TV,11 Televisión - Español,OK,768x432,EstrellaTV.us@SD,0,Découverte FAST,Oui,Non testé
+BBC Food,12 Cuisine - Voyages,OK,1920x1080,BBCFood.us@SD,0,Sélection,Oui,Non testé
+Bon Appétit,12 Cuisine - Voyages,OK,640x360,bonappetit.us@SD,0,Sélection,Non confirmé,Non testé
+Tastemade,12 Cuisine - Voyages,Échec,Pas de vidéo décodable,Tastemade.us@US,2,Sélection,Non confirmé,Non testé
+Tastemade en Español,12 Cuisine - Voyages,Échec,Pas de vidéo décodable,TastemadeenEspanol.us@SD,2,Sélection,Non confirmé,Non testé
+Tastemade Travel,12 Cuisine - Voyages,OK,640x360,TastemadeTravel.us@SD,0,Sélection,Non confirmé,Non testé
+Antiques Road Trip,12 Cuisine - Voyages,OK,640x360,AntiquesRoadTrip.us@SD,0,Découverte FAST,Oui,Non testé
+Aspire TV Life,12 Cuisine - Voyages,Échec,Délai dépassé,AspireTVLife.us@SD,2,Découverte FAST,Non confirmé,Non testé
+CinePride,12 Cuisine - Voyages,Échec,Pas de vidéo décodable,CinePride.us@SD,1,Découverte FAST,Non confirmé,Non testé
+Cooking Panda,12 Cuisine - Voyages,OK,1024x576,CookingPanda.us@SD,0,Découverte FAST,Oui,Non testé
+DroneTV,12 Cuisine - Voyages,OK,640x360,DroneTV.us@SD,0,Découverte FAST,Non confirmé,Non testé
+Fun Roads,12 Cuisine - Voyages,OK,1280x720,FunRoads.us@SD,0,Découverte FAST,Non confirmé,Non testé
+Horse & Country TV,12 Cuisine - Voyages,OK,512x288,HorseCountryTV.uk@SD,0,Découverte FAST,Non confirmé,Non testé
+INFAST,12 Cuisine - Voyages,Échec,Pas de vidéo décodable,INFAST.nl@SD,2,Découverte FAST,Non confirmé,Non testé
+INTRAVEL,12 Cuisine - Voyages,OK,640x360,INTRAVEL.nl@Philippines,0,Découverte FAST,Non confirmé,Non testé
+Love Nature,12 Cuisine - Voyages,Échec,Pas de vidéo décodable,LoveNature.ca@SD,2,Découverte FAST,Non confirmé,Non testé
+NDTV Good Times,12 Cuisine - Voyages,Échec,Pas de vidéo décodable,NDTVGoodTimes.in@SD,2,Découverte FAST,Non confirmé,Non testé
+Revry,12 Cuisine - Voyages,OK,1280x720,Revry.us@SD,0,Découverte FAST,Oui,Non testé
+Revry Queer,12 Cuisine - Voyages,OK,1280x720,RevryQueer.us@SD,0,Découverte FAST,Non confirmé,Non testé
+So... Real UK,12 Cuisine - Voyages,OK,640x360,SoReal.us@UK,0,Découverte FAST,Non confirmé,Non testé
+The Design Network,12 Cuisine - Voyages,OK,426x240,TheDesignNetwork.us@SD,0,Découverte FAST,Oui,Non testé
+Waypoint TV,12 Cuisine - Voyages,OK,426x240,WaypointTV.us@SD,0,Découverte FAST,Oui,Non testé
+Ciné Nanar,13 Cinéma - Français,OK,1920x1080,CineNanar.fr@SD,0,Sélection,Non confirmé,Non testé
+Ciné Western,13 Cinéma - Français,Échec,Pas de vidéo décodable,CineWestern.fr@SD,2,Sélection,Non confirmé,Non testé
+Sony One Blacklist,13 Cinéma - Français,OK,1920x1080,SonyOneBlacklist.fr@HD,0,Sélection,Non confirmé,Non testé
+Sony One Favoris,13 Cinéma - Français,OK,1920x1080,SonyOneFavoris.fr@HD,0,Sélection,Non confirmé,Non testé
+Sony One Action,13 Cinéma - Français,OK,1920x1080,SonyOneHitsAction.fr@HD,0,Sélection,Non confirmé,Non testé
+Sony One Comédie,13 Cinéma - Français,OK,1920x1080,SonyOneHitsComedie.fr@HD,0,Sélection,Non confirmé,Non testé
+Emotion L,13 Cinéma - Français,Échec,Pas de vidéo décodable,EmotionL.fr@SD,2,Découverte FAST,Non confirmé,Non testé
+ScreamIN,13 Cinéma - Français,Échec,Pas de vidéo décodable,ScreamIN.fr@SD,2,Découverte FAST,Non confirmé,Non testé
+DUST Science Fiction,14 Movies - English,OK,1920x1080,DUST.us@SD,0,Sélection,Non confirmé,Non testé
+Gravitas Movies,14 Movies - English,OK,640x360,GravitasMovies.us@SD,0,Sélection,Oui,Non testé
+Hallmark Movies & More,14 Movies - English,Échec,Pas de vidéo décodable,HallmarkMoviesMore.us@SD,2,Sélection,Non confirmé,Non testé
+Maverick Black Cinema,14 Movies - English,OK,640x360,MaverickBlackCinema.us@SD,0,Sélection,Oui,Non testé
+MovieSphere,14 Movies - English,OK,1920x1080,MovieSphere.us@US,0,Sélection,Oui,Non testé
+Shout! Factory TV,14 Movies - English,OK,640x360,ShoutFactoryTV.us@SD,0,Sélection,Non confirmé,Non testé
+The Asylum,14 Movies - English,OK,1920x1080,TheAsylum.us@US,0,Sélection,Oui,Non testé
+24 Hour Free Movies,14 Movies - English,OK,1280x720,24HourFreeMovies.us@SD,0,Sélection,Oui,Non testé
+Ebony TV by Lionsgate,14 Movies - English,Échec,Pas de vidéo décodable,EbonyTVbyLionsgate.us@SD,2,Sélection,Non confirmé,Non testé
+OuterSphere,14 Movies - English,OK,640x360,OuterSphere.us@SD,0,Sélection,Oui,Non testé
+Scares by Shudder,14 Movies - English,OK,384x216,ScaresbyShudder.us@SD,0,Sélection,Non confirmé,Non testé
+Wu Tang Collection,14 Movies - English,Échec,Pas de vidéo décodable,WuTangCollection.us@SD,2,Sélection,Non confirmé,Non testé
+AMC Thrillers,14 Movies - English,OK,640x360,AMCThrillers.us@SD,0,Découverte FAST,Oui,Non testé
+ARTFLIX Movie Classics,14 Movies - English,OK,640x360,ARTFLIXMovieClassics.us@SD,0,Découverte FAST,Non confirmé,Non testé
+FrightFlix,14 Movies - English,OK,960x540,FrightFlix.us@SD,0,Découverte FAST,Non confirmé,Non testé
+GREAT! movies,14 Movies - English,Échec,Pas de vidéo décodable,GREATmovies.uk@UK,2,Découverte FAST,Non confirmé,Non testé
+GREAT! romance,14 Movies - English,Échec,Pas de vidéo décodable,GREATromance.uk@UK,2,Découverte FAST,Non confirmé,Non testé
+Grjngo Western Movies,14 Movies - English,OK,640x360,GrjngoWesternMovies.de@SD,0,Découverte FAST,Oui,Non testé
+KCM,14 Movies - English,Échec,Pas de vidéo décodable,KCM.sg@SD,2,Découverte FAST,Non confirmé,Non testé
+Made In Hollywood,14 Movies - English,OK,640x360,MadeInHollywood.us@SD,0,Découverte FAST,Non confirmé,Non testé
+MovieSphere Gold WFXT,14 Movies - English,Échec,Pas de vidéo décodable,MovieSphereGold.us@WFXT,2,Découverte FAST,Non confirmé,Non testé
+MyTime Movie Network (United Kingdom),14 Movies - English,OK,640x360,MyTimeMovieNetwork.uk@SD,0,Découverte FAST,Non confirmé,Non testé
+MyTime Movie Network East,14 Movies - English,OK,640x360,MyTimeMovieNetworkEast.us@SD,0,Découverte FAST,Oui,Non testé
+Nolly Africa,14 Movies - English,Échec,Pas de vidéo décodable,NollyAfrica.uk@SD,2,Découverte FAST,Non confirmé,Non testé
+Watch it Scream!,14 Movies - English,OK,960x540,WatchitScream.us@SD,0,Découverte FAST,Non confirmé,Non testé
+BBC Drama Español,15 Cine - Español,OK,640x360,BBCDrama.uk@Spain,0,Sélection,Non confirmé,Non testé
+Cine Romántico,15 Cine - Español,Échec,Pas de vidéo décodable,CineRomantico.us@SD,2,Sélection,Non confirmé,Non testé
+Cine Friki,15 Cine - Español,OK,640x360,CineFriki.es@SD,0,Sélection,Non confirmé,Non testé
+Cine Western Español,15 Cine - Español,OK,640x360,CineWestern.es@SD,0,Sélection,Non confirmé,Non testé
+MyTime Movie Network (Mexico),15 Cine - Español,OK,640x360,MyTimeMovieNetwork.mx@SD,0,Découverte FAST,Non confirmé,Non testé
+MyTime Movie Network (Spain),15 Cine - Español,OK,640x360,MyTimeMovieNetwork.es@SD,0,Découverte FAST,Non confirmé,Non testé
+Popcorn Central,15 Cine - Español,OK,1920x1080,PopcornCentral.mx@SD,0,Découverte FAST,Non confirmé,Non testé
+Runtime Espanol,15 Cine - Español,OK,1280x720,RuntimeEspanol.us@SD,0,Découverte FAST,Oui,Non testé
+Fréquence Novelas,16 Séries - Français,Échec,Pas de vidéo décodable,FrequenceNovelas.fr@SD,2,Sélection,Non confirmé,Non testé
+Cold Case Files,17 Series - English,Échec,Pas de vidéo décodable,ColdCaseFiles.us@SD,2,Sélection,Non confirmé,Non testé
+Unsolved Mysteries,17 Series - English,Échec,Pas de vidéo décodable,UnsolvedMysteries.us@US,2,Sélection,Non confirmé,Non testé
+All Reality by WE tv,17 Series - English,OK,640x360,AllRealitybyWEtv.us@SD,0,Découverte FAST,Oui,Non testé
+All Weddings WE tv,17 Series - English,OK,640x360,AllWeddingsWEtv.us@SD,0,Découverte FAST,Oui,Non testé
+Anger Management Channel,17 Series - English,Échec,Pas de vidéo décodable,AngerManagementChannel.us@SD,2,Découverte FAST,Non confirmé,Non testé
+Antiques Roadshow UK,17 Series - English,OK,640x360,AntiquesRoadshowUK.us@SD,0,Découverte FAST,Oui,Non testé
+Are We There Yet?,17 Series - English,Échec,Pas de vidéo décodable,AreWeThereYet.us@SD,2,Découverte FAST,Non confirmé,Non testé
+Choppertown,17 Series - English,OK,1280x720,Choppertown.us@SD,0,Découverte FAST,Non confirmé,Non testé
+Deal or No Deal,17 Series - English,Échec,Pas de vidéo décodable,DealorNoDeal.us@SD,2,Découverte FAST,Non confirmé,Non testé
+Doctor Who Classic,17 Series - English,OK,640x360,DoctorWhoClassic.us@US,0,Découverte FAST,Oui,Non testé
+Dog the Bounty Hunter UK,17 Series - English,Échec,Pas de vidéo décodable,DogtheBountyHunter.us@UK,2,Découverte FAST,Non confirmé,Non testé
+Don't Tell The Bride,17 Series - English,OK,640x360,DontTellTheBride.uk@SD,0,Découverte FAST,Oui,Non testé
+Duck Dynasty,17 Series - English,OK,426x240,DuckDynasty.us@UK,0,Découverte FAST,Non confirmé,Non testé
+Fear Factor,17 Series - English,Échec,Pas de vidéo décodable,FearFactor.us@US,2,Découverte FAST,Non confirmé,Non testé
+Ghost Hunters,17 Series - English,OK,640x360,GhostHunters.us@UK,0,Découverte FAST,Oui,Non testé
+HauntTV,17 Series - English,Échec,Pas de vidéo décodable,HauntTV.ca@SD,2,Découverte FAST,Non confirmé,Non testé
+Hell's Kitchen,17 Series - English,OK,426x240,HellsKitchen.us@UK,0,Découverte FAST,Non confirmé,Non testé
+Home.Made.Nation,17 Series - English,OK,384x216,HomeMadeNation.us@SD,0,Découverte FAST,Oui,Non testé
+Homes Under Hammer,17 Series - English,OK,640x360,HomesUnderHammer.us@UK,0,Découverte FAST,Non confirmé,Non testé
+Impossible Quiz Show,17 Series - English,OK,640x360,ImpossibleQuizShow.us@SD,0,Découverte FAST,Oui,Non testé
+Inside Crime,17 Series - English,OK,640x360,InsideCrime.us@UK,0,Découverte FAST,Non confirmé,Non testé
+Johnny Carson TV,17 Series - English,Échec,Pas de vidéo décodable,JohnnyCarsonTV.us@SD,2,Découverte FAST,Non confirmé,Non testé
+Judge Nosey,17 Series - English,Échec,Pas de vidéo décodable,JudgeNosey.us@US,2,Découverte FAST,Non confirmé,Non testé
+McLeod's Daughters,17 Series - English,Échec,Pas de vidéo décodable,McLeodsDaughters.us@UK,2,Découverte FAST,Non confirmé,Non testé
+Midsomer Murders,17 Series - English,OK,640x360,MidsomerMurders.us@SD,0,Découverte FAST,Oui,Non testé
+Most Haunted,17 Series - English,OK,426x240,MostHaunted.uk@UK,0,Découverte FAST,Non confirmé,Non testé
+MST3K,17 Series - English,OK,426x240,MST3K.us@US,0,Découverte FAST,Oui,Non testé
+Nosey,17 Series - English,OK,640x360,Nosey.us@US,0,Découverte FAST,Non confirmé,Non testé
+On Patrol: Live,17 Series - English,OK,1920x1080,OnPatrolLive.us@HD,0,Découverte FAST,Non confirmé,Non testé
+PBS Antiques Roadshow,17 Series - English,OK,426x240,PBSAntiquesRoadshow.us@SD,0,Découverte FAST,Oui,Non testé
+RetroCrush,17 Series - English,OK,1920x1080,RetroCrush.us@SD,0,Découverte FAST,Oui,Non testé
+Survivor,17 Series - English,Échec,Pas de vidéo décodable,Survivor.us@SD,2,Découverte FAST,Non confirmé,Non testé
+The Archive,17 Series - English,OK,1920x1080,TheArchive.us@SD,0,Découverte FAST,Non confirmé,Non testé
+The Carol Burnett Show,17 Series - English,Échec,Pas de vidéo décodable,TheCarolBurnettShow.us@SD,2,Découverte FAST,Non confirmé,Non testé
+The Chat Show Channel,17 Series - English,Échec,Pas de vidéo décodable,TheChatShowChannel.uk@SD,2,Découverte FAST,Non confirmé,Non testé
+The Walking Dead Universe,17 Series - English,OK,640x360,TheWalkingDeadUniverse.us@SD,0,Découverte FAST,Oui,Non testé
+This Old House,17 Series - English,OK,640x360,ThisOldHouse.us@SD,0,Découverte FAST,Oui,Non testé
+Tiny House Nation,17 Series - English,OK,384x216,TinyHouseNation.us@SD,0,Découverte FAST,Oui,Non testé
+True Crime,17 Series - English,OK,384x216,TrueCrime.uk@SD,0,Découverte FAST,Non confirmé,Non testé
+Sony Canal Novelas,18 Series - Español,Échec,Pas de vidéo décodable,SonyCanalNovelas.us@SD,2,Sélection,Non confirmé,Non testé
+Todo Novelas,18 Series - Español,OK,640x360,TodoNovelas.es@SD,0,Sélection,Non confirmé,Non testé
+TVE Star HD,18 Series - Español,OK,1920x1080,TVEStar.es@HD,0,Découverte FAST,Non confirmé,Non testé
+Absolute Reality by WE TV,19 Entertainment - English,OK,640x360,AbsoluteRealitybyWETV.us@SD,0,Découverte FAST,Non confirmé,Non testé
+AfroLandTV,19 Entertainment - English,OK,1920x1080,AfroLandTV.us@SD,0,Découverte FAST,Non confirmé,Non testé
+AFV,19 Entertainment - English,OK,1920x1080,AFV.us@SD,0,Découverte FAST,Non confirmé,Non testé
+ALLBLK Gems,19 Entertainment - English,OK,640x360,ALLBLKGems.us@SD,0,Découverte FAST,Oui,Non testé
+AsianCrush,19 Entertainment - English,OK,1920x1080,AsianCrush.us@SD,0,Découverte FAST,Oui,Non testé
+Bark TV,19 Entertainment - English,OK,1280x720,BarkTV.us@SD,0,Découverte FAST,Non confirmé,Non testé
+Best of Dr Phil,19 Entertainment - English,OK,384x216,BestofDrPhil.us@SD,0,Découverte FAST,Non confirmé,Non testé
+Bounce XL,19 Entertainment - English,Échec,Pas de vidéo décodable,BounceXL.us@SD,2,Découverte FAST,Non confirmé,Non testé
+Circle,19 Entertainment - English,OK,426x240,Circle.us@SD,0,Découverte FAST,Non confirmé,Non testé
+Dry Bar Comedy+,19 Entertainment - English,OK,640x360,DryBarComedyPlus.us@SD,0,Découverte FAST,Non confirmé,Non testé
+Electric Now,19 Entertainment - English,Échec,Pas de vidéo décodable,ElectricNow.us@SD,2,Découverte FAST,Non confirmé,Non testé
+FailArmy Poland,19 Entertainment - English,OK,1280x720,FailArmy.us@Poland,0,Découverte FAST,Non confirmé,Non testé
+Galxy TV,19 Entertainment - English,OK,960x540,GalxyTV.us@SD,0,Découverte FAST,Oui,Non testé
+Game Show Central,19 Entertainment - English,OK,384x216,GameShowCentral.us@SD,0,Découverte FAST,Oui,Non testé
+Grit Xtra,19 Entertainment - English,Échec,Pas de vidéo décodable,GritXtra.us@SD,2,Découverte FAST,Non confirmé,Non testé
+Hi-YAH!,19 Entertainment - English,OK,1920x1080,HiYAH.us@SD,0,Découverte FAST,Oui,Non testé
+ION Plus,19 Entertainment - English,Échec,Pas de vidéo décodable,IONPlus.us@East,2,Découverte FAST,Non confirmé,Non testé
+Lone Star Poland,19 Entertainment - English,OK,640x360,LoneStar.us@Poland,0,Découverte FAST,Non confirmé,Non testé
+MHZ,19 Entertainment - English,OK,640x360,MHZ.ca@SD,0,Découverte FAST,Non confirmé,Non testé
+Midnight Pulp,19 Entertainment - English,OK,1920x1080,MidnightPulp.us@SD,0,Découverte FAST,Oui,Non testé
+Mystery TV,19 Entertainment - English,OK,640x360,MysteryTV.us@UK,0,Découverte FAST,Non confirmé,Non testé
+People Are Awesome Poland,19 Entertainment - English,OK,1280x720,PeopleAreAwesome.us@Poland,0,Découverte FAST,Non confirmé,Non testé
+Revry LatinX,19 Entertainment - English,OK,1280x720,RevryLatinX.us@SD,0,Découverte FAST,Oui,Non testé
+Roar KOKI-TV,19 Entertainment - English,Échec,Pas de vidéo décodable,Roar.us@KOKITV,2,Découverte FAST,Non confirmé,Non testé
+Stories by AMC,19 Entertainment - English,Panne temporaire,Ancien flux conservé : 1/2 échecs,StoriesbyAMC.us@SD,1,Découverte FAST,Oui,Non testé
+The Graham Norton Show,19 Entertainment - English,OK,426x240,TheGrahamNortonShow.uk@SD,0,Découverte FAST,Oui,Non testé
+Top Gear,19 Entertainment - English,Échec,Pas de vidéo décodable,TopGear.uk@SD,2,Découverte FAST,Non confirmé,Non testé
+Undercover Boss Global,19 Entertainment - English,OK,640x360,UndercoverBossGlobal.us@UK,0,Découverte FAST,Non confirmé,Non testé
+Wipeout Xtra,19 Entertainment - English,Échec,Pas de vidéo décodable,WipeoutXtra.us@SD,2,Découverte FAST,Non confirmé,Non testé
+Xplore TV,19 Entertainment - English,Échec,Pas de vidéo décodable,XploreTV.us@SD,2,Découverte FAST,Non confirmé,Non testé
+Young Hollywood,19 Entertainment - English,OK,426x240,YoungHollywood.us@SD,0,Découverte FAST,Non confirmé,Non testé
+YTA TV,19 Entertainment - English,OK,1280x720,YTATV.us@SD,0,Découverte FAST,Non confirmé,Non testé
