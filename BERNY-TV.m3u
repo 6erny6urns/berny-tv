@@ -149,6 +149,82 @@ https://congresodirecto.akamaized.net/hls/live/2037973/canalparlamento/master.m3
 https://lge-lgla2.otteravision.com/lge/lgcla/lgcla.m3u8
 #EXTINF:-1 tvg-id="TelevisionCanaria.es@SD" tvg-name="Televisión Canaria" tvg-logo="https://rtvc.es/archivos/2020/03/logo-mobilretina.png" group-title="00C Favoritos - Español" x-fluxora-category="11 Televisión - Español" x-fluxora-location="Canarias, España",Televisión Canaria
 https://rtvclive.flumotion.cloud/rtvc1live/smil:channel1PRG.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="TVA.ca@CFTMDT" tvg-name="TVA Montréal" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/TVA_logo_2020.svg/960px-TVA_logo_2020.svg.png" group-title="01 Québec - À tester" x-fluxora-category="01 Québec - Montréal",TVA Montréal
+https://tvalive-dai01.akamaized.net/Content/HLS/Live/channel(575b93c5-be31-ee34-6285-14620fd14048)/index.m3u8
+#EXTINF:-1 tvg-id="CBCTelevision.ca@CBMTDT" tvg-name="CBC Montréal" tvg-logo="https://i.imgur.com/OiiM6Mz.png" group-title="01 Québec - À tester" x-fluxora-category="01 Québec - Montréal",CBC Montréal
+https://cbcrclinear-tor.akamaized.net/hls/live/2042761/CBCRCLINEAR_TOR_7/master5.m3u8
+#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca@CBVTDT" tvg-name="ICI Radio-Canada Québec" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/c/cf/Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg/960px-Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg.png" group-title="01 Québec - À tester" x-fluxora-category="01 Québec - Montréal",ICI Radio-Canada Québec
+https://rcavlive.akamaized.net/hls/live/664045/cancbvt/master.m3u8
+#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca@CJBRDT" tvg-name="ICI Radio-Canada Est du Québec" tvg-logo="https://i.imgur.com/pFCJGj4.png" group-title="01 Québec - À tester" x-fluxora-category="01 Québec - Régions",ICI Radio-Canada Est du Québec
+https://rcavlive.akamaized.net/hls/live/704024/cancjbr/master.m3u8
+#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca@CKTMDT" tvg-name="ICI Radio-Canada Mauricie / Centre-du-Québec" tvg-logo="https://i.imgur.com/pFCJGj4.png" group-title="01 Québec - À tester" x-fluxora-category="01 Québec - Régions",ICI Radio-Canada Mauricie / Centre-du-Québec
+https://rcavlive.akamaized.net/hls/live/704021/cancktm/master.m3u8
+#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca@CKSHDT" tvg-name="ICI Radio-Canada Estrie" tvg-logo="https://i.imgur.com/pFCJGj4.png" group-title="01 Québec - À tester" x-fluxora-category="01 Québec - Régions",ICI Radio-Canada Estrie
+https://rcavlive.akamaized.net/hls/live/704016/cancksh/master.m3u8
+#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca@CKTVDT" tvg-name="ICI Radio-Canada Saguenay / Lac-Saint-Jean" tvg-logo="https://i.imgur.com/pFCJGj4.png" group-title="01 Québec - À tester" x-fluxora-category="01 Québec - Régions",ICI Radio-Canada Saguenay / Lac-Saint-Jean
+https://rcavlive.akamaized.net/hls/live/704023/cancktv/master.m3u8
+#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca@CBOFTDT" tvg-name="ICI Radio-Canada Ottawa / Gatineau" tvg-logo="https://i.imgur.com/pFCJGj4.png" group-title="01 Québec - À tester" x-fluxora-category="01 Québec - Régions",ICI Radio-Canada Ottawa / Gatineau
+https://rcavlive.akamaized.net/hls/live/664046/cancboft/master.m3u8
+#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca@CBLFTDT" tvg-name="ICI Radio-Canada Ontario" tvg-logo="https://i.imgur.com/pFCJGj4.png" group-title="02 Canada - À tester" x-fluxora-category="02 Canada - Régions FR",ICI Radio-Canada Ontario
+https://rcavlive.akamaized.net/hls/live/704022/cancblft/master.m3u8
+#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca@CBXFTDT" tvg-name="ICI Radio-Canada Alberta" tvg-logo="https://i.imgur.com/pFCJGj4.png" group-title="02 Canada - À tester" x-fluxora-category="02 Canada - Régions FR",ICI Radio-Canada Alberta
+https://rcavlive.akamaized.net/hls/live/704020/cancbxft/master.m3u8
+#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca@CBUFTDT" tvg-name="ICI Radio-Canada Colombie-Britannique / Yukon" tvg-logo="https://i.imgur.com/pFCJGj4.png" group-title="02 Canada - À tester" x-fluxora-category="02 Canada - Régions FR",ICI Radio-Canada Colombie-Britannique / Yukon
+https://rcavlive.akamaized.net/hls/live/704017/cancbuft/master.m3u8
+#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca@CBWFTDT" tvg-name="ICI Radio-Canada Manitoba" tvg-logo="https://i.imgur.com/pFCJGj4.png" group-title="02 Canada - À tester" x-fluxora-category="02 Canada - Régions FR",ICI Radio-Canada Manitoba
+https://rcavlive.akamaized.net/hls/live/704018/cancbwft/master.m3u8
+#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca@CBKFTDT" tvg-name="ICI Radio-Canada Saskatchewan" tvg-logo="https://i.imgur.com/pFCJGj4.png" group-title="02 Canada - À tester" x-fluxora-category="02 Canada - Régions FR",ICI Radio-Canada Saskatchewan
+https://rcavlive.akamaized.net/hls/live/704019/cancbkft/master.m3u8
+#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca@CBAFTDT" tvg-name="ICI Radio-Canada Terre-Neuve-et-Labrador" tvg-logo="https://i.imgur.com/pFCJGj4.png" group-title="02 Canada - À tester" x-fluxora-category="02 Canada - Régions FR",ICI Radio-Canada Terre-Neuve-et-Labrador
+https://rcavlive.akamaized.net/hls/live/704014/cancbaft/master.m3u8
+#EXTINF:-1 tvg-id="CBCTelevision.ca@CBRTDT" tvg-name="CBC Calgary" tvg-logo="https://i.imgur.com/OiiM6Mz.png" group-title="02 Canada - À tester" x-fluxora-category="02 Canada - Régions EN",CBC Calgary
+https://cbcrclinear-tor.akamaized.net/hls/live/2042763/CBCRCLINEAR_TOR_9/master5.m3u8
+#EXTINF:-1 tvg-id="CBCTelevision.ca@CBXTDT" tvg-name="CBC Edmonton" tvg-logo="https://i.imgur.com/OiiM6Mz.png" group-title="02 Canada - À tester" x-fluxora-category="02 Canada - Régions EN",CBC Edmonton
+https://cbcrclinear-tor.akamaized.net/hls/live/2042765/CBCRCLINEAR_TOR_11/master5.m3u8
+#EXTINF:-1 tvg-id="CBCTelevision.ca@CBWTDT" tvg-name="CBC Manitoba" tvg-logo="https://i.imgur.com/OiiM6Mz.png" group-title="02 Canada - À tester" x-fluxora-category="02 Canada - Régions EN",CBC Manitoba
+https://cbcrclinear-tor.akamaized.net/hls/live/2042767/CBCRCLINEAR_TOR_13/master5.m3u8
+#EXTINF:-1 tvg-id="CBCTelevision.ca@CBATDT" tvg-name="CBC New Brunswick" tvg-logo="https://i.imgur.com/OiiM6Mz.png" group-title="02 Canada - À tester" x-fluxora-category="02 Canada - Régions EN",CBC New Brunswick
+https://cbcrclinear-tor.akamaized.net/hls/live/2042757/CBCRCLINEAR_TOR_3/master5.m3u8
+#EXTINF:-1 tvg-id="CBCTelevision.ca@CBNTDT" tvg-name="CBC Newfoundland and Labrador" tvg-logo="https://i.imgur.com/OiiM6Mz.png" group-title="02 Canada - À tester" x-fluxora-category="02 Canada - Régions EN",CBC Newfoundland and Labrador
+https://cbcrclinear-tor.akamaized.net/hls/live/2042755/CBCRCLINEAR_TOR_1/master5.m3u8
+#EXTINF:-1 tvg-id="CBCTelevision.ca@CFYKDT" tvg-name="CBC North" tvg-logo="https://i.imgur.com/OiiM6Mz.png" group-title="02 Canada - À tester" x-fluxora-category="02 Canada - Régions EN",CBC North
+https://cbcrclinear-tor.akamaized.net/hls/live/2042766/CBCRCLINEAR_TOR_12/master5.m3u8
+#EXTINF:-1 tvg-id="CBCTelevision.ca@CBHTDT" tvg-name="CBC Nova Scotia" tvg-logo="https://i.imgur.com/OiiM6Mz.png" group-title="02 Canada - À tester" x-fluxora-category="02 Canada - Régions EN",CBC Nova Scotia
+https://cbcrclinear-tor.akamaized.net/hls/live/2042758/CBCRCLINEAR_TOR_4/master5.m3u8
+#EXTINF:-1 tvg-id="CBCTelevision.ca@CBOTDT" tvg-name="CBC Ottawa" tvg-logo="https://i.imgur.com/OiiM6Mz.png" group-title="02 Canada - À tester" x-fluxora-category="02 Canada - Régions EN",CBC Ottawa
+https://cbcrclinear-tor.akamaized.net/hls/live/2042762/CBCRCLINEAR_TOR_8/master5.m3u8
+#EXTINF:-1 tvg-id="CBCTelevision.ca@CBCTDT" tvg-name="CBC Prince Edward Island" tvg-logo="https://i.imgur.com/OiiM6Mz.png" group-title="02 Canada - À tester" x-fluxora-category="02 Canada - Régions EN",CBC Prince Edward Island
+https://cbcrclinear-tor.akamaized.net/hls/live/2042756/CBCRCLINEAR_TOR_2/master5.m3u8
+#EXTINF:-1 tvg-id="CBCTelevision.ca@CBKTDT" tvg-name="CBC Saskatchewan" tvg-logo="https://i.imgur.com/OiiM6Mz.png" group-title="02 Canada - À tester" x-fluxora-category="02 Canada - Régions EN",CBC Saskatchewan
+https://cbcrclinear-tor.akamaized.net/hls/live/2042764/CBCRCLINEAR_TOR_10/master5.m3u8
+#EXTINF:-1 tvg-id="CBCTelevision.ca@CBLTDT" tvg-name="CBC Toronto" tvg-logo="https://i.imgur.com/OiiM6Mz.png" group-title="02 Canada - À tester" x-fluxora-category="02 Canada - Régions EN",CBC Toronto
+https://cbcrclinear-tor.akamaized.net/hls/live/2042760/CBCRCLINEAR_TOR_6/master5.m3u8
+#EXTINF:-1 tvg-id="CBCTelevision.ca@CBUTDT" tvg-name="CBC Vancouver" tvg-logo="https://i.imgur.com/OiiM6Mz.png" group-title="02 Canada - À tester" x-fluxora-category="02 Canada - Régions EN",CBC Vancouver
+https://cbcrclinear-tor.akamaized.net/hls/live/2042768/CBCRCLINEAR_TOR_14/master5.m3u8
+#EXTINF:-1 tvg-id="CBCTelevision.ca@CBETDT" tvg-name="CBC Windsor" tvg-logo="https://i.imgur.com/OiiM6Mz.png" group-title="02 Canada - À tester" x-fluxora-category="02 Canada - Régions EN",CBC Windsor
+https://cbcrclinear-tor.akamaized.net/hls/live/2042759/CBCRCLINEAR_TOR_5/master5.m3u8
+#EXTINF:-1 tvg-id="CBCComedy.ca@FAST" tvg-name="CBC Comedy" tvg-logo="https://i.imgur.com/OiiM6Mz.png" group-title="02 Canada - À tester" x-fluxora-category="02 Canada - FAST anglais",CBC Comedy
+https://amagi-streams.akamaized.net/hls/live/2110963/cbccomedy/master.m3u8
+#EXTINF:-1 tvg-id="CBCHeartland.ca@FAST" tvg-name="CBC Heartland" tvg-logo="https://i.imgur.com/OiiM6Mz.png" group-title="02 Canada - À tester" x-fluxora-category="02 Canada - FAST anglais",CBC Heartland
+https://amagi-streams.akamaized.net/hls/live/2113391/cbcheartland/master.m3u8
+#EXTINF:-1 tvg-id="CBCKids.ca@FAST" tvg-name="CBC Kids Channel" tvg-logo="https://i.imgur.com/OiiM6Mz.png" group-title="02 Canada - À tester" x-fluxora-category="02 Canada - FAST anglais",CBC Kids Channel
+https://amagi-streams.akamaized.net/hls/live/2120483/cbckids/master.m3u8
+#EXTINF:-1 tvg-id="CBCMurdochMysteries.ca@FAST" tvg-name="CBC Murdoch Mysteries" tvg-logo="https://i.imgur.com/OiiM6Mz.png" group-title="02 Canada - À tester" x-fluxora-category="02 Canada - FAST anglais",CBC Murdoch Mysteries
+https://amagi-streams.akamaized.net/hls/live/2113390/cbcmurdoch/master.m3u8
+#EXTINF:-1 tvg-id="CBCNewsBC.ca@FAST" tvg-name="CBC News BC" tvg-logo="https://i.imgur.com/OiiM6Mz.png" group-title="02 Canada - À tester" x-fluxora-category="02 Canada - FAST anglais",CBC News BC
+https://amagi-streams.akamaized.net/hls/live/2110960/cbcnewsbc/master.m3u8
+#EXTINF:-1 tvg-id="CBCNewsExplore.ca@FAST" tvg-name="CBC News Explore" tvg-logo="https://i.imgur.com/OiiM6Mz.png" group-title="02 Canada - À tester" x-fluxora-category="02 Canada - FAST anglais",CBC News Explore
+https://amagi-streams.akamaized.net/hls/live/2110962/cbcexplore/master.m3u8
+#EXTINF:-1 tvg-id="CBCNewsToronto.ca@FAST" tvg-name="CBC News Toronto" tvg-logo="https://i.imgur.com/OiiM6Mz.png" group-title="02 Canada - À tester" x-fluxora-category="02 Canada - FAST anglais",CBC News Toronto
+https://amagi-streams.akamaized.net/hls/live/2110961/cbctoronto/master.m3u8
+#EXTINF:-1 tvg-id="SchittsCreek.ca@FAST" tvg-name="Schitt’s Creek Channel" tvg-logo="https://i.imgur.com/OiiM6Mz.png" group-title="02 Canada - À tester" x-fluxora-category="02 Canada - FAST anglais",Schitt’s Creek Channel
+https://amagi-streams.akamaized.net/hls/live/2120484/schittscreek/master.m3u8
+#EXTINF:-1 tvg-id="NoovoCinema.ca@FAST" tvg-name="Noovo Cinéma" tvg-logo="" group-title="01 Québec - À tester" x-fluxora-category="01 Québec - FAST français",Noovo Cinéma
+https://dk4ogs46bjxcw.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-xr1ct045l70mz/Noovo_Cinema.m3u8
+#EXTINF:-1 tvg-id="NoovoComedies.ca@FAST" tvg-name="Noovo Comédies" tvg-logo="" group-title="01 Québec - À tester" x-fluxora-category="01 Québec - FAST français",Noovo Comédies
+https://d2s8iafdyzconc.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-6x2p3ho0vw00a/Noovo_Comedies_Home.m3u8
+#EXTINF:-1 tvg-id="NoovoTelerealites.ca@FAST" tvg-name="Noovo Téléréalités" tvg-logo="" group-title="01 Québec - À tester" x-fluxora-category="01 Québec - FAST français",Noovo Téléréalités
+https://d29qczaufx5vc3.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-dxg2k6h0o2l6i/Noovo_Telerealites.m3u8
 #EXTINF:-1 tvg-id="CityNewsToronto.ca@SD" tvg-name="CityNews Toronto" tvg-logo="https://m.media-amazon.com/images/I/51Icdznow+L.png" group-title="02 Canada - English",CityNews Toronto
 https://citynewsregional.akamaized.net/hls/live/1024052/Regional_Live_7/master.m3u8
 #EXTINF:-1 tvg-id="EuronewsFrench.fr@SD" tvg-name="Euronews Français" tvg-logo="https://i.imgur.com/8t9mdg9.png" group-title="03 Actualités - Français",Euronews Français

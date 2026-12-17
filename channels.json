@@ -7,7 +7,11 @@
       "rcavlive-dai.akamaized.net"
     ],
     "regional": true,
-    "local_confirmed": "2026-12-17"
+    "local_confirmed": "2026-12-17",
+    "direct": [
+      "https://rcavlive-dai.akamaized.net/hls/live/696614/cancbftprem/master.m3u8"
+    ],
+    "logo": "https://i.imgur.com/pFCJGj4.png"
   },
   {
     "id": "TVA.ca@CFTMDT",
@@ -16,7 +20,11 @@
     "hosts": [
       "tvalive-dai01.akamaized.net"
     ],
-    "regional": true
+    "regional": true,
+    "direct": [
+      "https://tvalive-dai01.akamaized.net/Content/HLS/Live/channel(575b93c5-be31-ee34-6285-14620fd14048)/index.m3u8"
+    ],
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/TVA_logo_2020.svg/960px-TVA_logo_2020.svg.png"
   },
   {
     "id": "CBCTelevision.ca@CBMTDT",
@@ -25,7 +33,11 @@
     "hosts": [
       "cbcrclinear-tor.akamaized.net"
     ],
-    "regional": true
+    "regional": true,
+    "direct": [
+      "https://cbcrclinear-tor.akamaized.net/hls/live/2042761/CBCRCLINEAR_TOR_7/master5.m3u8"
+    ],
+    "logo": "https://i.imgur.com/OiiM6Mz.png"
   },
   {
     "id": "IciRadioCanadaTele.ca@CBVTDT",
@@ -34,7 +46,11 @@
     "hosts": [
       "rcavlive.akamaized.net"
     ],
-    "regional": true
+    "regional": true,
+    "direct": [
+      "https://rcavlive.akamaized.net/hls/live/664045/cancbvt/master.m3u8"
+    ],
+    "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/c/cf/Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg/960px-Current_Logo_of_Ici_Radio-Canada_T%C3%A9l%C3%A9_%282016-present%29.svg.png"
   },
   {
     "id": "Savoirmedia.ca@CFTUDT",
@@ -1465,5 +1481,460 @@
       "d2nq34q0i1r3la.cloudfront.net"
     ],
     "regional": false
+  },
+  {
+    "id": "IciRadioCanadaTele.ca@CJBRDT",
+    "title": "ICI Radio-Canada Est du Québec",
+    "group": "01 Québec - Régions",
+    "hosts": [
+      "rcavlive.akamaized.net"
+    ],
+    "direct": [
+      "https://rcavlive.akamaized.net/hls/live/704024/cancjbr/master.m3u8"
+    ],
+    "logo": "https://i.imgur.com/pFCJGj4.png",
+    "regional": true
+  },
+  {
+    "id": "IciRadioCanadaTele.ca@CKTMDT",
+    "title": "ICI Radio-Canada Mauricie / Centre-du-Québec",
+    "group": "01 Québec - Régions",
+    "hosts": [
+      "rcavlive.akamaized.net"
+    ],
+    "direct": [
+      "https://rcavlive.akamaized.net/hls/live/704021/cancktm/master.m3u8"
+    ],
+    "logo": "https://i.imgur.com/pFCJGj4.png",
+    "regional": true
+  },
+  {
+    "id": "IciRadioCanadaTele.ca@CKSHDT",
+    "title": "ICI Radio-Canada Estrie",
+    "group": "01 Québec - Régions",
+    "hosts": [
+      "rcavlive.akamaized.net"
+    ],
+    "direct": [
+      "https://rcavlive.akamaized.net/hls/live/704016/cancksh/master.m3u8"
+    ],
+    "logo": "https://i.imgur.com/pFCJGj4.png",
+    "regional": true
+  },
+  {
+    "id": "IciRadioCanadaTele.ca@CKTVDT",
+    "title": "ICI Radio-Canada Saguenay / Lac-Saint-Jean",
+    "group": "01 Québec - Régions",
+    "hosts": [
+      "rcavlive.akamaized.net"
+    ],
+    "direct": [
+      "https://rcavlive.akamaized.net/hls/live/704023/cancktv/master.m3u8"
+    ],
+    "logo": "https://i.imgur.com/pFCJGj4.png",
+    "regional": true
+  },
+  {
+    "id": "IciRadioCanadaTele.ca@CBOFTDT",
+    "title": "ICI Radio-Canada Ottawa / Gatineau",
+    "group": "01 Québec - Régions",
+    "hosts": [
+      "rcavlive.akamaized.net"
+    ],
+    "direct": [
+      "https://rcavlive.akamaized.net/hls/live/664046/cancboft/master.m3u8"
+    ],
+    "logo": "https://i.imgur.com/pFCJGj4.png",
+    "regional": true
+  },
+  {
+    "id": "IciRadioCanadaTele.ca@CBLFTDT",
+    "title": "ICI Radio-Canada Ontario",
+    "group": "02 Canada - Régions FR",
+    "hosts": [
+      "rcavlive.akamaized.net"
+    ],
+    "direct": [
+      "https://rcavlive.akamaized.net/hls/live/704022/cancblft/master.m3u8"
+    ],
+    "logo": "https://i.imgur.com/pFCJGj4.png",
+    "regional": true
+  },
+  {
+    "id": "IciRadioCanadaTele.ca@CBXFTDT",
+    "title": "ICI Radio-Canada Alberta",
+    "group": "02 Canada - Régions FR",
+    "hosts": [
+      "rcavlive.akamaized.net"
+    ],
+    "direct": [
+      "https://rcavlive.akamaized.net/hls/live/704020/cancbxft/master.m3u8"
+    ],
+    "logo": "https://i.imgur.com/pFCJGj4.png",
+    "regional": true
+  },
+  {
+    "id": "IciRadioCanadaTele.ca@CBUFTDT",
+    "title": "ICI Radio-Canada Colombie-Britannique / Yukon",
+    "group": "02 Canada - Régions FR",
+    "hosts": [
+      "rcavlive.akamaized.net"
+    ],
+    "direct": [
+      "https://rcavlive.akamaized.net/hls/live/704017/cancbuft/master.m3u8"
+    ],
+    "logo": "https://i.imgur.com/pFCJGj4.png",
+    "regional": true
+  },
+  {
+    "id": "IciRadioCanadaTele.ca@CBWFTDT",
+    "title": "ICI Radio-Canada Manitoba",
+    "group": "02 Canada - Régions FR",
+    "hosts": [
+      "rcavlive.akamaized.net"
+    ],
+    "direct": [
+      "https://rcavlive.akamaized.net/hls/live/704018/cancbwft/master.m3u8"
+    ],
+    "logo": "https://i.imgur.com/pFCJGj4.png",
+    "regional": true
+  },
+  {
+    "id": "IciRadioCanadaTele.ca@CBKFTDT",
+    "title": "ICI Radio-Canada Saskatchewan",
+    "group": "02 Canada - Régions FR",
+    "hosts": [
+      "rcavlive.akamaized.net"
+    ],
+    "direct": [
+      "https://rcavlive.akamaized.net/hls/live/704019/cancbkft/master.m3u8"
+    ],
+    "logo": "https://i.imgur.com/pFCJGj4.png",
+    "regional": true
+  },
+  {
+    "id": "IciRadioCanadaTele.ca@CBAFTDT",
+    "title": "ICI Radio-Canada Terre-Neuve-et-Labrador",
+    "group": "02 Canada - Régions FR",
+    "hosts": [
+      "rcavlive.akamaized.net"
+    ],
+    "direct": [
+      "https://rcavlive.akamaized.net/hls/live/704014/cancbaft/master.m3u8"
+    ],
+    "logo": "https://i.imgur.com/pFCJGj4.png",
+    "regional": true
+  },
+  {
+    "id": "CBCTelevision.ca@CBRTDT",
+    "title": "CBC Calgary",
+    "group": "02 Canada - Régions EN",
+    "hosts": [
+      "cbcrclinear-tor.akamaized.net"
+    ],
+    "direct": [
+      "https://cbcrclinear-tor.akamaized.net/hls/live/2042763/CBCRCLINEAR_TOR_9/master5.m3u8"
+    ],
+    "logo": "https://i.imgur.com/OiiM6Mz.png",
+    "regional": true
+  },
+  {
+    "id": "CBCTelevision.ca@CBXTDT",
+    "title": "CBC Edmonton",
+    "group": "02 Canada - Régions EN",
+    "hosts": [
+      "cbcrclinear-tor.akamaized.net"
+    ],
+    "direct": [
+      "https://cbcrclinear-tor.akamaized.net/hls/live/2042765/CBCRCLINEAR_TOR_11/master5.m3u8"
+    ],
+    "logo": "https://i.imgur.com/OiiM6Mz.png",
+    "regional": true
+  },
+  {
+    "id": "CBCTelevision.ca@CBWTDT",
+    "title": "CBC Manitoba",
+    "group": "02 Canada - Régions EN",
+    "hosts": [
+      "cbcrclinear-tor.akamaized.net"
+    ],
+    "direct": [
+      "https://cbcrclinear-tor.akamaized.net/hls/live/2042767/CBCRCLINEAR_TOR_13/master5.m3u8"
+    ],
+    "logo": "https://i.imgur.com/OiiM6Mz.png",
+    "regional": true
+  },
+  {
+    "id": "CBCTelevision.ca@CBATDT",
+    "title": "CBC New Brunswick",
+    "group": "02 Canada - Régions EN",
+    "hosts": [
+      "cbcrclinear-tor.akamaized.net"
+    ],
+    "direct": [
+      "https://cbcrclinear-tor.akamaized.net/hls/live/2042757/CBCRCLINEAR_TOR_3/master5.m3u8"
+    ],
+    "logo": "https://i.imgur.com/OiiM6Mz.png",
+    "regional": true
+  },
+  {
+    "id": "CBCTelevision.ca@CBNTDT",
+    "title": "CBC Newfoundland and Labrador",
+    "group": "02 Canada - Régions EN",
+    "hosts": [
+      "cbcrclinear-tor.akamaized.net"
+    ],
+    "direct": [
+      "https://cbcrclinear-tor.akamaized.net/hls/live/2042755/CBCRCLINEAR_TOR_1/master5.m3u8"
+    ],
+    "logo": "https://i.imgur.com/OiiM6Mz.png",
+    "regional": true
+  },
+  {
+    "id": "CBCTelevision.ca@CFYKDT",
+    "title": "CBC North",
+    "group": "02 Canada - Régions EN",
+    "hosts": [
+      "cbcrclinear-tor.akamaized.net"
+    ],
+    "direct": [
+      "https://cbcrclinear-tor.akamaized.net/hls/live/2042766/CBCRCLINEAR_TOR_12/master5.m3u8"
+    ],
+    "logo": "https://i.imgur.com/OiiM6Mz.png",
+    "regional": true
+  },
+  {
+    "id": "CBCTelevision.ca@CBHTDT",
+    "title": "CBC Nova Scotia",
+    "group": "02 Canada - Régions EN",
+    "hosts": [
+      "cbcrclinear-tor.akamaized.net"
+    ],
+    "direct": [
+      "https://cbcrclinear-tor.akamaized.net/hls/live/2042758/CBCRCLINEAR_TOR_4/master5.m3u8"
+    ],
+    "logo": "https://i.imgur.com/OiiM6Mz.png",
+    "regional": true
+  },
+  {
+    "id": "CBCTelevision.ca@CBOTDT",
+    "title": "CBC Ottawa",
+    "group": "02 Canada - Régions EN",
+    "hosts": [
+      "cbcrclinear-tor.akamaized.net"
+    ],
+    "direct": [
+      "https://cbcrclinear-tor.akamaized.net/hls/live/2042762/CBCRCLINEAR_TOR_8/master5.m3u8"
+    ],
+    "logo": "https://i.imgur.com/OiiM6Mz.png",
+    "regional": true
+  },
+  {
+    "id": "CBCTelevision.ca@CBCTDT",
+    "title": "CBC Prince Edward Island",
+    "group": "02 Canada - Régions EN",
+    "hosts": [
+      "cbcrclinear-tor.akamaized.net"
+    ],
+    "direct": [
+      "https://cbcrclinear-tor.akamaized.net/hls/live/2042756/CBCRCLINEAR_TOR_2/master5.m3u8"
+    ],
+    "logo": "https://i.imgur.com/OiiM6Mz.png",
+    "regional": true
+  },
+  {
+    "id": "CBCTelevision.ca@CBKTDT",
+    "title": "CBC Saskatchewan",
+    "group": "02 Canada - Régions EN",
+    "hosts": [
+      "cbcrclinear-tor.akamaized.net"
+    ],
+    "direct": [
+      "https://cbcrclinear-tor.akamaized.net/hls/live/2042764/CBCRCLINEAR_TOR_10/master5.m3u8"
+    ],
+    "logo": "https://i.imgur.com/OiiM6Mz.png",
+    "regional": true
+  },
+  {
+    "id": "CBCTelevision.ca@CBLTDT",
+    "title": "CBC Toronto",
+    "group": "02 Canada - Régions EN",
+    "hosts": [
+      "cbcrclinear-tor.akamaized.net"
+    ],
+    "direct": [
+      "https://cbcrclinear-tor.akamaized.net/hls/live/2042760/CBCRCLINEAR_TOR_6/master5.m3u8"
+    ],
+    "logo": "https://i.imgur.com/OiiM6Mz.png",
+    "regional": true
+  },
+  {
+    "id": "CBCTelevision.ca@CBUTDT",
+    "title": "CBC Vancouver",
+    "group": "02 Canada - Régions EN",
+    "hosts": [
+      "cbcrclinear-tor.akamaized.net"
+    ],
+    "direct": [
+      "https://cbcrclinear-tor.akamaized.net/hls/live/2042768/CBCRCLINEAR_TOR_14/master5.m3u8"
+    ],
+    "logo": "https://i.imgur.com/OiiM6Mz.png",
+    "regional": true
+  },
+  {
+    "id": "CBCTelevision.ca@CBETDT",
+    "title": "CBC Windsor",
+    "group": "02 Canada - Régions EN",
+    "hosts": [
+      "cbcrclinear-tor.akamaized.net"
+    ],
+    "direct": [
+      "https://cbcrclinear-tor.akamaized.net/hls/live/2042759/CBCRCLINEAR_TOR_5/master5.m3u8"
+    ],
+    "logo": "https://i.imgur.com/OiiM6Mz.png",
+    "regional": true
+  },
+  {
+    "id": "CBCComedy.ca@FAST",
+    "title": "CBC Comedy",
+    "group": "02 Canada - FAST anglais",
+    "hosts": [
+      "amagi-streams.akamaized.net"
+    ],
+    "direct": [
+      "https://amagi-streams.akamaized.net/hls/live/2110963/cbccomedy/master.m3u8"
+    ],
+    "logo": "https://i.imgur.com/OiiM6Mz.png",
+    "regional": true
+  },
+  {
+    "id": "CBCHeartland.ca@FAST",
+    "title": "CBC Heartland",
+    "group": "02 Canada - FAST anglais",
+    "hosts": [
+      "amagi-streams.akamaized.net"
+    ],
+    "direct": [
+      "https://amagi-streams.akamaized.net/hls/live/2113391/cbcheartland/master.m3u8"
+    ],
+    "logo": "https://i.imgur.com/OiiM6Mz.png",
+    "regional": true
+  },
+  {
+    "id": "CBCKids.ca@FAST",
+    "title": "CBC Kids Channel",
+    "group": "02 Canada - FAST anglais",
+    "hosts": [
+      "amagi-streams.akamaized.net"
+    ],
+    "direct": [
+      "https://amagi-streams.akamaized.net/hls/live/2120483/cbckids/master.m3u8"
+    ],
+    "logo": "https://i.imgur.com/OiiM6Mz.png",
+    "regional": true
+  },
+  {
+    "id": "CBCMurdochMysteries.ca@FAST",
+    "title": "CBC Murdoch Mysteries",
+    "group": "02 Canada - FAST anglais",
+    "hosts": [
+      "amagi-streams.akamaized.net"
+    ],
+    "direct": [
+      "https://amagi-streams.akamaized.net/hls/live/2113390/cbcmurdoch/master.m3u8"
+    ],
+    "logo": "https://i.imgur.com/OiiM6Mz.png",
+    "regional": true
+  },
+  {
+    "id": "CBCNewsBC.ca@FAST",
+    "title": "CBC News BC",
+    "group": "02 Canada - FAST anglais",
+    "hosts": [
+      "amagi-streams.akamaized.net"
+    ],
+    "direct": [
+      "https://amagi-streams.akamaized.net/hls/live/2110960/cbcnewsbc/master.m3u8"
+    ],
+    "logo": "https://i.imgur.com/OiiM6Mz.png",
+    "regional": true
+  },
+  {
+    "id": "CBCNewsExplore.ca@FAST",
+    "title": "CBC News Explore",
+    "group": "02 Canada - FAST anglais",
+    "hosts": [
+      "amagi-streams.akamaized.net"
+    ],
+    "direct": [
+      "https://amagi-streams.akamaized.net/hls/live/2110962/cbcexplore/master.m3u8"
+    ],
+    "logo": "https://i.imgur.com/OiiM6Mz.png",
+    "regional": true
+  },
+  {
+    "id": "CBCNewsToronto.ca@FAST",
+    "title": "CBC News Toronto",
+    "group": "02 Canada - FAST anglais",
+    "hosts": [
+      "amagi-streams.akamaized.net"
+    ],
+    "direct": [
+      "https://amagi-streams.akamaized.net/hls/live/2110961/cbctoronto/master.m3u8"
+    ],
+    "logo": "https://i.imgur.com/OiiM6Mz.png",
+    "regional": true
+  },
+  {
+    "id": "SchittsCreek.ca@FAST",
+    "title": "Schitt’s Creek Channel",
+    "group": "02 Canada - FAST anglais",
+    "hosts": [
+      "amagi-streams.akamaized.net"
+    ],
+    "direct": [
+      "https://amagi-streams.akamaized.net/hls/live/2120484/schittscreek/master.m3u8"
+    ],
+    "logo": "https://i.imgur.com/OiiM6Mz.png",
+    "regional": true
+  },
+  {
+    "id": "NoovoCinema.ca@FAST",
+    "title": "Noovo Cinéma",
+    "group": "01 Québec - FAST français",
+    "hosts": [
+      "dk4ogs46bjxcw.cloudfront.net"
+    ],
+    "direct": [
+      "https://dk4ogs46bjxcw.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-xr1ct045l70mz/Noovo_Cinema.m3u8"
+    ],
+    "logo": "",
+    "regional": true
+  },
+  {
+    "id": "NoovoComedies.ca@FAST",
+    "title": "Noovo Comédies",
+    "group": "01 Québec - FAST français",
+    "hosts": [
+      "d2s8iafdyzconc.cloudfront.net"
+    ],
+    "direct": [
+      "https://d2s8iafdyzconc.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-6x2p3ho0vw00a/Noovo_Comedies_Home.m3u8"
+    ],
+    "logo": "",
+    "regional": true
+  },
+  {
+    "id": "NoovoTelerealites.ca@FAST",
+    "title": "Noovo Téléréalités",
+    "group": "01 Québec - FAST français",
+    "hosts": [
+      "d29qczaufx5vc3.cloudfront.net"
+    ],
+    "direct": [
+      "https://d29qczaufx5vc3.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-dxg2k6h0o2l6i/Noovo_Telerealites.m3u8"
+    ],
+    "logo": "",
+    "regional": true
   }
 ]

@@ -24,7 +24,7 @@ class DiscoveryTests(unittest.TestCase):
   self.assertEqual(auto_group('Movies','fra'),'13 Cinéma - Français')
   self.assertEqual(auto_group('Series','spa'),'18 Series - Español')
   self.assertIsNone(auto_group('Adult;Movies','eng'))
-  self.assertIsNone(auto_group('General','eng'))
+  self.assertEqual(auto_group('General','eng'),'19 Entertainment - English')
  def test_discovery_dedup_and_curated(self):
   from build import discover
   stream=dict(id='Movie.us@SD',name='Movie (1080p)',url='https://a.amagi.tv/a',genre='Movies',logo='')
@@ -75,3 +75,19 @@ class FluxoraTests(unittest.TestCase):
    self.assertIn('x-fluxora-location="Paris, France"',p.read_text())
    write_playlist(p,fav,'')
    self.assertIn('Paris · France',list(parse(p.read_text()))[0]['name'])
+
+class QuebecCoverageTests(unittest.TestCase):
+ def test_regional_pending_visible_not_favorite(self):
+  from build import publication_entries, favorite_groups
+  r=dict(id='tva',title='TVA Montréal',group='01 Québec - Montréal',logo='',url='https://example.org/live',regional=True,status='À tester au Canada')
+  entries=publication_entries([r])
+  self.assertEqual(entries[0]['group'],'01 Québec - À tester')
+  self.assertEqual(entries[0]['original_group'],r['group'])
+  self.assertEqual(favorite_groups(entries,{'FR':[{'id':'tva','location':'Montréal'}]})[1],[])
+ def test_nonregional_pending_excluded(self):
+  from build import publication_entries
+  self.assertEqual(publication_entries([dict(id='x',url='https://example.org/x',status='À tester au Canada')]),[])
+ def test_sd_variant(self):
+  from build import sd_variant
+  body='#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1000,RESOLUTION=640x360\nlow.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=500,RESOLUTION=320x180\nhttps://other.example/foo.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=5000,RESOLUTION=1920x1080\nhigh.m3u8'
+  self.assertEqual(sd_variant('https://example.org/master.m3u8',body),'https://example.org/low.m3u8')
