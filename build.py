@@ -18,9 +18,9 @@ def parse(body):
         line=line.strip()
         if line.startswith('#EXTINF:'):
             attrs=dict(re.findall(r'([\w-]+)="([^"]*)"',line))
-            entry=(attrs,line.rsplit(',',1)[-1])
+            entry=(attrs,line.rsplit('",',1)[-1] if '",' in line else line.split(',',1)[-1])
         elif entry and line.startswith(('https://','http://')):
-            yield dict(id=entry[0].get('tvg-id',''),logo=entry[0].get('tvg-logo',''),name=entry[1],url=line,genre=entry[0].get('group-title',''))
+            yield dict(id=entry[0].get('tvg-id',''),logo=entry[0].get('tvg-logo',''),name=entry[1],url=line,genre=entry[0].get('x-fluxora-category',entry[0].get('group-title','')))
             entry=None
 def probe(url):
     try:
@@ -36,7 +36,9 @@ def write_playlist(path, entries, epg):
     header='#EXTM3U'+(f' x-tvg-url="{quote(epg)}"' if epg else '')
     lines=[header]
     for r in entries:
-        lines += [f'#EXTINF:-1 tvg-id="{quote(r["id"])}" tvg-name="{quote(r["title"])}" tvg-logo="{quote(r["logo"])}" group-title="{quote(r["group"])}",{quote(r["title"])}',r['url']]
+        original=f' x-fluxora-category="{quote(r["original_group"])}"' if r.get('original_group') else ''
+        location=f' x-fluxora-location="{quote(r["location"])}"' if r.get('location') else ''
+        lines += [f'#EXTINF:-1 tvg-id="{quote(r["id"])}" tvg-name="{quote(r["title"])}" tvg-logo="{quote(r["logo"])}" group-title="{quote(r["group"])}"{original}{location},{quote(r["title"])}',r['url']]
     path.write_text('\n'.join(lines)+'\n',encoding='utf-8')
 # Registered FAST delivery platforms only; never trust an entire generic CDN,
 # link resolver, IP address, or paid IPTV host. Community sources can still be
@@ -57,6 +59,30 @@ EXTRA={
  'SonyCanalNovelas.us@SD':('Sony Canal Novelas','18 Series - Español','a89829b8dca2471ab52ea9a57bc28a35.mediatailor.us-east-1.amazonaws.com'),
  'TodoNovelas.es@SD':('Todo Novelas','18 Series - Español','dtsszjrztq9ti.cloudfront.net'),
 }
+def favorite_groups(entries, preferences, limit=25):
+    """Move available priority channels to language groups without duplicate IDs."""
+    by_id={r['id']:r for r in entries}
+    selected=set(); front=[]; standalone=[]
+    for group, choices in preferences.items():
+        count=0
+        for choice in choices:
+            ident=choice['id']; r=by_id.get(ident)
+            if not r or ident in selected or r.get('status') not in ('OK','Confirmé localement'):
+                continue
+            item={**r,'original_group':r['group'],'group':group,'location':choice['location']}
+            front.append(item)
+            standalone.append({**item,'title':r['title']+' — '+choice['location'].replace(',',' ·')})
+            selected.add(ident); count+=1
+            if count>=limit:break
+    return front+[r for r in entries if r['id'] not in selected],standalone
+
+def write_favorites(out, entries, epg):
+    prefs=json.loads((BASE/'favorites.json').read_text(encoding='utf-8'))
+    main, fav=favorite_groups(entries,prefs)
+    write_playlist(out/'BERNY-TV.m3u',main,epg)
+    write_playlist(out/'BERNY-TV-FAVORIS.m3u',fav,epg)
+    return fav
+
 def fast_host(url):
     u=urlparse(url)
     return u.scheme=='https' and not u.username and (u.hostname in FAST_EXACT or (u.hostname or '').endswith(FAST_SUFFIXES))
@@ -250,8 +276,8 @@ def main():
     if not epg and (out/'BERNY-TV.m3u').exists():
         old_header=(out/'BERNY-TV.m3u').read_text(encoding='utf-8-sig').splitlines()[0]
         if f'x-tvg-url="{GUIDE_URL}"' in old_header:epg=GUIDE_URL
-    if verified:write_playlist(out/'BERNY-TV.m3u',verified,epg)
-    elif args.local:write_playlist(out/'BERNY-TV.m3u',[],epg)
+    if verified:write_favorites(out,verified,epg)
+    elif args.local:write_favorites(out,[],epg)
     elif not (out/'BERNY-TV.m3u').exists():print('Aucun flux validé; playlist principale non créée.')
     else:print('Aucun flux validé; playlist précédente conservée.')
     write_playlist(out/'BERNY-TV-QUEBEC-TEST.m3u',regional,epg)

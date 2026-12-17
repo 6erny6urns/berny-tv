@@ -1,0 +1,440 @@
+{
+  "00A Favoris - Français": [
+    {
+      "id": "TVA.ca@CFTMDT",
+      "location": "Montréal, Québec"
+    },
+    {
+      "id": "IciRadioCanadaTele.ca@CBFTDT",
+      "location": "Montréal, Québec"
+    },
+    {
+      "id": "IciRadioCanadaTele.ca@CBVTDT",
+      "location": "Québec"
+    },
+    {
+      "id": "Savoirmedia.ca@CFTUDT",
+      "location": "Montréal, Québec"
+    },
+    {
+      "id": "France2.fr@SD",
+      "location": "France"
+    },
+    {
+      "id": "France3.fr@National",
+      "location": "France"
+    },
+    {
+      "id": "France5.fr@SD",
+      "location": "France"
+    },
+    {
+      "id": "France4.fr@SD",
+      "location": "France"
+    },
+    {
+      "id": "BFMTV.fr@SD",
+      "location": "Paris, France"
+    },
+    {
+      "id": "LCI.fr@SD",
+      "location": "France"
+    },
+    {
+      "id": "Franceinfo.fr@SD",
+      "location": "France"
+    },
+    {
+      "id": "France24.fr@French",
+      "location": "Paris, France"
+    },
+    {
+      "id": "TV5MondeFranceBelgiumSwitzerlandMonaco.fr@SD",
+      "location": "Francophonie"
+    },
+    {
+      "id": "EuronewsFrench.fr@SD",
+      "location": "Europe"
+    },
+    {
+      "id": "RMCDecouverte.fr@SD",
+      "location": "France"
+    },
+    {
+      "id": "RMCStory.fr@SD",
+      "location": "France"
+    },
+    {
+      "id": "RMCLife.fr@SD",
+      "location": "France"
+    },
+    {
+      "id": "TVMonaco.mc@SD",
+      "location": "Monaco"
+    },
+    {
+      "id": "AfricanewsFrench.fr@SD",
+      "location": "Afrique"
+    },
+    {
+      "id": "Africa24.fr@SD",
+      "location": "Afrique"
+    },
+    {
+      "id": "Medi1TVMaghreb.ma@SD",
+      "location": "Tanger, Maroc"
+    },
+    {
+      "id": "CGTNFrench.cn@SD",
+      "location": "Pékin, Chine"
+    },
+    {
+      "id": "Matele.be@SD",
+      "location": "Sambre-et-Meuse, Belgique"
+    },
+    {
+      "id": "NatureTime.ca@France",
+      "location": "France"
+    },
+    {
+      "id": "FIFAPlus.uk@French",
+      "location": "International"
+    },
+    {
+      "id": "TV5MONDEChefs.fr@SD",
+      "location": "Francophonie"
+    },
+    {
+      "id": "SonyOneHitsAction.fr@HD",
+      "location": "France"
+    },
+    {
+      "id": "SonyOneHitsComedie.fr@HD",
+      "location": "France"
+    },
+    {
+      "id": "SonyOneFavoris.fr@HD",
+      "location": "France"
+    },
+    {
+      "id": "SonyOneBlacklist.fr@HD",
+      "location": "France"
+    },
+    {
+      "id": "CineNanar.fr@SD",
+      "location": "France"
+    },
+    {
+      "id": "BFM2.fr@HD",
+      "location": "France"
+    },
+    {
+      "id": "Medi1TVAfrique.ma@SD",
+      "location": "Maroc"
+    },
+    {
+      "id": "Africa24Sport.fr@SD",
+      "location": "Afrique"
+    },
+    {
+      "id": "IntoCrime.fr@SD",
+      "location": "France"
+    },
+    {
+      "id": "TraceUrban.fr@SD",
+      "location": "France"
+    },
+    {
+      "id": "Gong.fr@SD",
+      "location": "France"
+    },
+    {
+      "id": "ZeeOne.uk@French",
+      "location": "International"
+    }
+  ],
+  "00B Favorites - English": [
+    {
+      "id": "CBCTelevision.ca@CBMTDT",
+      "location": "Montréal, Québec"
+    },
+    {
+      "id": "CBCNewsNetwork.ca@SD",
+      "location": "Canada"
+    },
+    {
+      "id": "CityNewsToronto.ca@SD",
+      "location": "Toronto, Canada"
+    },
+    {
+      "id": "CityNewsVancouver.ca@SD",
+      "location": "Vancouver, Canada"
+    },
+    {
+      "id": "CityNewsCalgary.ca@SD",
+      "location": "Calgary, Canada"
+    },
+    {
+      "id": "ABCNewsLive1.us@SD",
+      "location": "United States"
+    },
+    {
+      "id": "NBCNewsNOW.us@SD",
+      "location": "United States"
+    },
+    {
+      "id": "AlJazeera.qa@English",
+      "location": "Doha, Qatar"
+    },
+    {
+      "id": "France24.fr@English",
+      "location": "Paris, France"
+    },
+    {
+      "id": "BloombergTV.us@Plus",
+      "location": "New York, United States"
+    },
+    {
+      "id": "CNBCUK.uk@SD",
+      "location": "London, United Kingdom"
+    },
+    {
+      "id": "NHKWorldJapan.jp@SD",
+      "location": "Tokyo, Japan"
+    },
+    {
+      "id": "ABCNews.au@Sydney",
+      "location": "Sydney, Australia"
+    },
+    {
+      "id": "ScrippsNews.us@SD",
+      "location": "United States"
+    },
+    {
+      "id": "UNWebTV.us@SD",
+      "location": "New York, United States"
+    },
+    {
+      "id": "PBSNature.us@SD",
+      "location": "United States"
+    },
+    {
+      "id": "PBSKids.us@SD",
+      "location": "United States"
+    },
+    {
+      "id": "BBCFood.us@SD",
+      "location": "United States"
+    },
+    {
+      "id": "FIFAPlus.uk@UnitedStates",
+      "location": "United States"
+    },
+    {
+      "id": "RedBullTV.at@US",
+      "location": "United States"
+    },
+    {
+      "id": "DocumentaryPlus.us@US",
+      "location": "United States"
+    },
+    {
+      "id": "MovieSphere.us@US",
+      "location": "United States"
+    },
+    {
+      "id": "AMCThrillers.us@SD",
+      "location": "United States"
+    },
+    {
+      "id": "DoctorWhoClassic.us@US",
+      "location": "United States"
+    },
+    {
+      "id": "MidsomerMurders.us@SD",
+      "location": "United States"
+    },
+    {
+      "id": "TheWalkingDeadUniverse.us@SD",
+      "location": "United States"
+    },
+    {
+      "id": "DUST.us@SD",
+      "location": "United States"
+    },
+    {
+      "id": "ShoutFactoryTV.us@SD",
+      "location": "United States"
+    },
+    {
+      "id": "HellsKitchen.us@UK",
+      "location": "United Kingdom"
+    },
+    {
+      "id": "StingrayClassicRock.ca@SD",
+      "location": "Canada"
+    },
+    {
+      "id": "QelloConcertsbyStingray.ca@SD",
+      "location": "Canada"
+    },
+    {
+      "id": "News12NewYork.us@SD",
+      "location": "New York, United States"
+    },
+    {
+      "id": "BloombergOriginals.us@US",
+      "location": "United States"
+    },
+    {
+      "id": "CGTN.cn@SD",
+      "location": "Beijing, China"
+    },
+    {
+      "id": "CNAOriginals.sg@SD",
+      "location": "Singapore"
+    },
+    {
+      "id": "CNNNews18.in@SD",
+      "location": "India"
+    }
+  ],
+  "00C Favoritos - Español": [
+    {
+      "id": "CNNenEspanol.us@SD",
+      "location": "Estados Unidos"
+    },
+    {
+      "id": "France24.fr@Spanish",
+      "location": "París, Francia"
+    },
+    {
+      "id": "DW.de@Espanol",
+      "location": "Alemania"
+    },
+    {
+      "id": "24Horas.es@SD",
+      "location": "Madrid, España"
+    },
+    {
+      "id": "TVEInternacionalAmerica.es@HD",
+      "location": "España / América"
+    },
+    {
+      "id": "TelemadridINT.es@SD",
+      "location": "Madrid, España"
+    },
+    {
+      "id": "CanalSurAndalucia.es@SD",
+      "location": "Andalucía, España"
+    },
+    {
+      "id": "Canal26.ar@SD",
+      "location": "Buenos Aires, Argentina"
+    },
+    {
+      "id": "T13EnVivo.cl@SD",
+      "location": "Santiago, Chile"
+    },
+    {
+      "id": "CanalOnce.mx@HD",
+      "location": "Ciudad de México"
+    },
+    {
+      "id": "Canal22Nacional.mx@SD",
+      "location": "Ciudad de México"
+    },
+    {
+      "id": "ADN40.mx@SD",
+      "location": "Ciudad de México"
+    },
+    {
+      "id": "ImagenTV.mx@SD",
+      "location": "Ciudad de México"
+    },
+    {
+      "id": "Telemicro.do@HD",
+      "location": "Santo Domingo, República Dominicana"
+    },
+    {
+      "id": "ColorVision.do@SD",
+      "location": "Santo Domingo, República Dominicana"
+    },
+    {
+      "id": "EstrellaTV.us@SD",
+      "location": "Estados Unidos"
+    },
+    {
+      "id": "RCNNovelas.co@SD",
+      "location": "Colombia"
+    },
+    {
+      "id": "FIFAPlus.uk@HispanicAmerica",
+      "location": "Hispanoamérica"
+    },
+    {
+      "id": "RedBullTV.at@ES",
+      "location": "España"
+    },
+    {
+      "id": "AMCenEspanol.us@SD",
+      "location": "Estados Unidos"
+    },
+    {
+      "id": "BBCDrama.uk@Spain",
+      "location": "España"
+    },
+    {
+      "id": "RuntimeEspanol.us@SD",
+      "location": "Estados Unidos"
+    },
+    {
+      "id": "Canal44.mx@SD",
+      "location": "Guadalajara, México"
+    },
+    {
+      "id": "CanalParlamento.es@SD",
+      "location": "Madrid, España"
+    },
+    {
+      "id": "Clan.es@SD",
+      "location": "España"
+    },
+    {
+      "id": "TelevisionCanaria.es@SD",
+      "location": "Canarias, España"
+    },
+    {
+      "id": "CanalExtremadura.es@SD",
+      "location": "Extremadura, España"
+    },
+    {
+      "id": "CineWestern.es@SD",
+      "location": "España"
+    },
+    {
+      "id": "MyTimeMovieNetwork.mx@SD",
+      "location": "México"
+    },
+    {
+      "id": "TodoNovelas.es@SD",
+      "location": "España"
+    },
+    {
+      "id": "TVEStar.es@HD",
+      "location": "España"
+    },
+    {
+      "id": "PopcornCentral.mx@SD",
+      "location": "México"
+    },
+    {
+      "id": "Telesur.ve@HD",
+      "location": "Caracas, Venezuela"
+    },
+    {
+      "id": "CanalSurNoticias.es@SD",
+      "location": "Andalucía, España"
+    }
+  ]
+}

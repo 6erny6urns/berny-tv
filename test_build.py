@@ -55,3 +55,23 @@ class UltimateTests(unittest.TestCase):
    now=datetime.now(timezone.utc)
    p.write_text('id,url_sha256,tested_utc,status,resolution\n'+f'a,{digest("https://example.com/a")},{now.isoformat()},OK,1920x1080\n'+f'b,x,{(now-timedelta(days=15)).isoformat()},OK,720x480\n')
    self.assertEqual(len(load_local_report(p)),1)
+
+class FluxoraTests(unittest.TestCase):
+ def test_favorites_and_roundtrip(self):
+  from build import favorite_groups
+  entries=[dict(id=str(i),title='Name '+str(i),group='04 Info',logo='https://example.org/logo.png',url='https://example.org/'+str(i),status='OK') for i in range(30)]
+  entries[0]['status']='Panne temporaire'
+  choices={'00A Favoris - Français':[dict(id=str(i),location='Paris, France') for i in range(30)]}
+  main,fav=favorite_groups(entries,choices)
+  self.assertEqual(len(main),30)
+  self.assertEqual(len({r['id'] for r in main}),30)
+  self.assertEqual(len(fav),25)
+  self.assertEqual(main[0]['id'],'1')
+  self.assertEqual(main[0]['group'],'00A Favoris - Français')
+  self.assertNotIn('0',{r['id'] for r in fav})
+  with tempfile.TemporaryDirectory() as tmp:
+   p=Path(tmp)/'test.m3u';write_playlist(p,main,'')
+   self.assertEqual(list(parse(p.read_text()))[0]['genre'],'04 Info')
+   self.assertIn('x-fluxora-location="Paris, France"',p.read_text())
+   write_playlist(p,fav,'')
+   self.assertIn('Paris · France',list(parse(p.read_text()))[0]['name'])

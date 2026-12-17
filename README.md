@@ -1,13 +1,24 @@
-# BERNY TV – Montréal / Québec
+# FLUXORA World TV
+
+![FLUXORA World TV](FLUXORA-logo.png)
 
 Playlist M3U gratuite pour Formuler Z10 / MYTVOnline 2 : chaînes locales prioritaires, français, anglais, espagnol, documentaires, concerts, sports et jeunesse.
+
+
+## Accès direct et nouveautés
+
+- [Playlist principale](https://raw.githubusercontent.com/6erny6urns/berny-tv/main/BERNY-TV.m3u) : même adresse, nom technique conservé pour ne pas interrompre le Z10.
+- [Favoris FLUXORA](https://raw.githubusercontent.com/6erny6urns/berny-tv/main/BERNY-TV-FAVORIS.m3u) : jusqu'à 25 chaînes prioritaires par langue (FR/EN/ES), avec ville ou zone éditoriale indiquée dans le nom.
+- [Cinéma gratuit à la demande](CINEMA-GRATUIT.md) : annuaire des applications et catalogues officiels.
+
+La liste principale présente les trois groupes de favoris en tête, sans duplication ni suppression des chaînes existantes. Les favoris sont choisis dans une présélection éditoriale (notoriété, diversité des régions, genres et disponibilité), non un classement mondial d'audience. Les flux temporairement en panne ne figurent pas dans ces groupes; le prochain contrôle utilise les candidats de remplacement, et les chaînes prioritaires réintègrent le groupe après validation. Les groupes M3U ne sont pas les étoiles/favoris natifs du lecteur; ceux-ci restent sous le contrôle de l'utilisateur. Les logos de chaînes et identifiants EPG existants sont conservés. Si la ville n'est pas pertinente ou connue, la région/pays de l'édition est indiqué. La version séparée ajoute cette région au nom visible.
 
 ## Mise en service
 
 1. Créer un dépôt GitHub public **berny-tv** (aucun mot de passe, MAC, adresse personnelle ou jeton dans les fichiers).
 2. Décompresser l'archive en conservant les répertoires, puis téléverser les fichiers à la racine, incluant le dossier caché `.github/workflows`. Si GitHub refuse l'envoi du workflow, créer ce fichier directement dans le dépôt. Activer Actions et les autorisations d'écriture du workflow au besoin.
 3. Dans Actions, lancer **Actualiser BERNY TV**. L'exécution quotidienne est prévue à 11 h 23 UTC (heure locale variable selon la saison). Les exécutions planifiées ne sont pas garanties à la minute; GitHub peut les désactiver après inactivité.
-4. Ouvrir `BERNY-TV.m3u` et copier son lien **Raw**. Dans le Z10 : MYTVOnline 2 → Connexions → Ajouter une playlist M3U → nom **BERNY TV** → coller ce lien.
+4. Ouvrir `BERNY-TV.m3u` et copier son lien **Raw**. Dans le Z10 : MYTVOnline 2 → Connexions → Ajouter une playlist M3U → nom **FLUXORA World TV** → coller ce lien.
 5. Appuyer sur **Actualiser** lorsque la liste change. Les identifiants sont stables, mais la conservation des favoris dépend du lecteur.
 6. Pour les chaînes locales géorestreintes, ajouter séparément `BERNY-TV-QUEBEC-TEST.m3u`, puis tester à Montréal. Ce fichier n'est pas une liste de chaînes validées.
 
@@ -27,7 +38,7 @@ Le résultat se trouve dans le dossier de sortie choisi. Utiliser le résultat l
 - Les logos et identifiants M3U viennent des listes sources. Les logos sont référencés par URL, pas réhébergés.
 - La liste principale inclut les chaînes détectées par ffprobe, les chaînes confirmées localement et temporairement les anciennes chaînes en panne (deux contrôles). En cas de zéro résultat, elle est conservée si elle existait, pour éviter d'écraser une liste utilisable; vérifier l'audit pour sa fraîcheur.
 - Les entrées régionales sont isolées pour essai au Québec, même lorsque GitHub ne peut pas les tester. En mode local, les flux régionaux réussis sont intégrés à la liste principale.
-- Pas d'EPG fourni à ce stade. Si tu disposes d'une source XMLTV autorisée avec les mêmes identifiants tvg-id, la passer dans la variable EPG_URL ou l'entrer séparément dans MYTVOnline.
+- Guide EPG partiel : voir la section EPG ci-dessous. Le guide n'est disponible que pour les identifiants correspondants.
 - Les chaînes payantes et les flux provenant de serveurs opaques sont volontairement exclus. Les chaînes gratuites disponibles exclusivement via application officielle ne sont pas nécessairement utilisables en M3U.
 - Pour élargir sans fouillis, ajouter dans channels.json un ID stable, le nom affiché, sa catégorie et l'hôte HTTPS autorisé. Le script enrichit également la sélection via des règles FAST restrictives.
 
