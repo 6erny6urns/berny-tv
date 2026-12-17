@@ -54,13 +54,16 @@ def main():
     candidates=[]
     for c in config:
         available=[s for s in found.get(c['id'],{}).values() if urlparse(s['url']).hostname in c['hosts']]
+        for url in c.get('direct',[]):
+            if url.startswith('https://') and urlparse(url).hostname in c['hosts'] and not any(a['url']==url for a in available):
+                available.append(dict(id=c['id'],logo=c.get('logo',''),name=c['title'],url=url))
         candidates.append({**c,'available':available})
     def check(c):
         if not c['available']:return {**c,'status':'Absent','detail':'Source non trouvée ou hôte modifié'}
         selected=None
         for s in c['available']:
             if c.get('regional') and not args.local:
-                return {**c,**s,'status':'À tester au Canada','detail':'Région Canada; validation locale requise'}
+                return {**c,**s,'status':'Confirmé localement' if c.get('local_confirmed') else 'À tester au Canada','detail':('Lecture confirmée par utilisateur '+c['local_confirmed']) if c.get('local_confirmed') else 'Région Canada; validation locale requise'}
             status,detail=probe(s['url'])
             result={**c,**s,'status':status,'detail':detail}
             if status=='OK':return result
@@ -72,7 +75,7 @@ def main():
     seen=set(); verified=[]; regional=[]
     for r in results:
         if 'url' not in r or r['url'] in seen:continue
-        if r['status']=='OK':verified.append(r);seen.add(r['url'])
+        if r['status'] in ('OK','Confirmé localement'):verified.append(r);seen.add(r['url'])
         elif r.get('regional'):regional.append(r);seen.add(r['url'])
     epg=os.environ.get('EPG_URL','')
     if verified:
@@ -92,5 +95,6 @@ def main():
     with (out/'audit.csv').open('w',encoding='utf-8-sig',newline='') as f:
         w=csv.writer(f);w.writerow(['Chaîne','Groupe','Statut','Détail','ID'])
         w.writerows((r['title'],r['group'],r['status'],r['detail'],r['id']) for r in results)
-    print(f'{len(verified)} flux validés; {len(regional)} flux régionaux à tester; {len(results)} chaînes sélectionnées.')
+    print(f'{sum(r["status"]=="OK" for r in verified)} flux validés à distance; {sum(r["status"]=="Confirmé localement" for r in verified)} confirmés localement; {len(regional)} flux régionaux à tester; {len(results)} chaînes sélectionnées.')
 if __name__=='__main__':main()
+

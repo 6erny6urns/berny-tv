@@ -6,7 +6,8 @@
     "hosts": [
       "rcavlive-dai.akamaized.net"
     ],
-    "regional": true
+    "regional": true,
+    "local_confirmed": "2026-12-17"
   },
   {
     "id": "TVA.ca@CFTMDT",
@@ -135,6 +136,118 @@
     "regional": false
   },
   {
+    "id": "France24.fr@French",
+    "title": "France 24 Français",
+    "group": "03 Actualités - Français",
+    "hosts": [
+      "live.france24.com"
+    ],
+    "regional": false,
+    "direct": [
+      "https://live.france24.com/hls/live/2037179/F24_FR_HI_HLS/master_5000.m3u8"
+    ],
+    "logo": "https://i.imgur.com/u8N6uoj.png"
+  },
+  {
+    "id": "AfricanewsFrench.fr@SD",
+    "title": "Africanews Français",
+    "group": "03 Actualités - Français",
+    "hosts": [
+      "cdn-euronews.akamaized.net"
+    ],
+    "regional": false
+  },
+  {
+    "id": "BFMTV.fr@SD",
+    "title": "BFM TV",
+    "group": "03 Actualités - Français",
+    "hosts": [
+      "n-5-2.eu.cdn-redge.media"
+    ],
+    "regional": false
+  },
+  {
+    "id": "BFM2.fr@HD",
+    "title": "BFM 2",
+    "group": "03 Actualités - Français",
+    "hosts": [
+      "d1ib1gsg71oarf.cloudfront.net"
+    ],
+    "regional": false
+  },
+  {
+    "id": "RTSInfo.ch@SD",
+    "title": "RTS Info Suisse",
+    "group": "03 Actualités - Français",
+    "hosts": [
+      "rtsinfo-d.akamaized.net"
+    ],
+    "regional": false
+  },
+  {
+    "id": "Medi1TVAfrique.ma@SD",
+    "title": "Medi 1 TV Afrique",
+    "group": "03 Actualités - Français",
+    "hosts": [
+      "cdn.live.easybroadcast.io"
+    ],
+    "regional": false
+  },
+  {
+    "id": "Medi1TVMaghreb.ma@SD",
+    "title": "Medi 1 TV Maghreb",
+    "group": "03 Actualités - Français",
+    "hosts": [
+      "cdn.live.easybroadcast.io"
+    ],
+    "regional": false
+  },
+  {
+    "id": "Canal9.ch@SD",
+    "title": "Canal 9 Suisse",
+    "group": "03 Actualités - Français",
+    "hosts": [
+      "livehd.vedge.infomaniak.com"
+    ],
+    "regional": false
+  },
+  {
+    "id": "BX1.be@SD",
+    "title": "BX1 Bruxelles",
+    "group": "03 Actualités - Français",
+    "hosts": [
+      "dlgt0tdl2hpq3.cloudfront.net"
+    ],
+    "regional": false
+  },
+  {
+    "id": "Matele.be@SD",
+    "title": "Matélé Belgique",
+    "group": "03 Actualités - Français",
+    "hosts": [
+      "live.matele.be"
+    ],
+    "regional": false
+  },
+  {
+    "id": "TeleMB.be@SD",
+    "title": "Télé MB Belgique",
+    "group": "03 Actualités - Français",
+    "hosts": [
+      "tvlocales-live.freecaster.com"
+    ],
+    "regional": false
+  },
+  {
+    "id": "RTB.bf@SD",
+    "title": "RTB Burkina Faso",
+    "group": "03 Actualités - Français",
+    "hosts": [
+      "edge12.vedge.infomaniak.com"
+    ],
+    "regional": false
+  },
+  {
     "id": "DW.de@English",
     "title": "DW English",
     "group": "04 News - English",
@@ -203,6 +316,145 @@
     "group": "04 News - English",
     "hosts": [
       "amdlive-ch02-ctnd-com.akamaized.net"
+    ],
+    "regional": false
+  },
+  {
+    "id": "France24.fr@English",
+    "title": "France 24 English",
+    "group": "04 News - English",
+    "hosts": [
+      "live.france24.com"
+    ],
+    "regional": false,
+    "direct": [
+      "https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_2300.m3u8"
+    ],
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_FRANCE_24/images/LOGO_HD/image.png"
+  },
+  {
+    "id": "AlJazeera.qa@English",
+    "title": "Al Jazeera English",
+    "group": "04 News - English",
+    "hosts": [
+      "live-hls-apps-aje-fa.getaj.net"
+    ],
+    "regional": false
+  },
+  {
+    "id": "AfricanewsEnglish.fr@SD",
+    "title": "Africanews English",
+    "group": "04 News - English",
+    "hosts": [
+      "cdn-euronews.akamaized.net"
+    ],
+    "regional": false
+  },
+  {
+    "id": "NHKWorldJapan.jp@SD",
+    "title": "NHK World Japan",
+    "group": "04 News - English",
+    "hosts": [
+      "cdn.pishow.tv"
+    ],
+    "regional": false
+  },
+  {
+    "id": "ABCNews.au@Sydney",
+    "title": "ABC News Australia",
+    "group": "04 News - English",
+    "hosts": [
+      "abc-news-dmd-streams-1.akamaized.net"
+    ],
+    "regional": false
+  },
+  {
+    "id": "ScrippsNews.us@SD",
+    "title": "Scripps News",
+    "group": "04 News - English",
+    "hosts": [
+      "aka-live1050.delivery.roku.com"
+    ],
+    "regional": false
+  },
+  {
+    "id": "CNNHeadlines.us@SD",
+    "title": "CNN Headlines",
+    "group": "04 News - English",
+    "hosts": [
+      "amg01918-cnnus-amg01918c1-vizio-us-1813.playouts.now.amagi.tv"
+    ],
+    "regional": false
+  },
+  {
+    "id": "CNNNews18.in@SD",
+    "title": "CNN News 18 India",
+    "group": "04 News - English",
+    "hosts": [
+      "n18syndication.akamaized.net"
+    ],
+    "regional": false
+  },
+  {
+    "id": "IndiaToday.in@SD",
+    "title": "India Today",
+    "group": "04 News - English",
+    "hosts": [
+      "d2lk5u59tns74c.cloudfront.net"
+    ],
+    "regional": false
+  },
+  {
+    "id": "NDTV.in@SD",
+    "title": "NDTV 24x7",
+    "group": "04 News - English",
+    "hosts": [
+      "web-ndtv24x7-uk.akamaized.net"
+    ],
+    "regional": false
+  },
+  {
+    "id": "NDTVProfit.in@SD",
+    "title": "NDTV Profit",
+    "group": "04 News - English",
+    "hosts": [
+      "ndtvprofit.akamaized.net"
+    ],
+    "regional": false
+  },
+  {
+    "id": "GBNews.uk@SD",
+    "title": "GB News",
+    "group": "04 News - English",
+    "hosts": [
+      "amg01076-lightningintern-gbnewsau-samsungau-et7fz.amagi.tv"
+    ],
+    "regional": false
+  },
+  {
+    "id": "UNWebTV.us@SD",
+    "title": "United Nations Web TV",
+    "group": "04 News - English",
+    "hosts": [
+      "cdnapi.kaltura.com"
+    ],
+    "regional": false
+  },
+  {
+    "id": "Newsmax2.us@SD",
+    "title": "Newsmax 2",
+    "group": "04 News - English",
+    "hosts": [
+      "amg00217-newsmax-newsmax-zeasn-022k9.amagi.tv"
+    ],
+    "regional": false
+  },
+  {
+    "id": "Telesur.ve@EnglishHD",
+    "title": "TeleSUR English",
+    "group": "04 News - English",
+    "hosts": [
+      "mblenmain01.telesur.ultrabase.net"
     ],
     "regional": false
   },
@@ -297,6 +549,60 @@
     "regional": false
   },
   {
+    "id": "CNNenEspanol.us@SD",
+    "title": "CNN en Español (FAST)",
+    "group": "05 Español - Noticias y cultura",
+    "hosts": [
+      "amg00803-cnnfast-amg00803c3-lg-es-5477.playouts.now.amagi.tv"
+    ],
+    "regional": false
+  },
+  {
+    "id": "TelemundoAlDia.us@HD",
+    "title": "Telemundo Al Día",
+    "group": "05 Español - Noticias y cultura",
+    "hosts": [
+      "d3f4oii5n0oeqi.cloudfront.net"
+    ],
+    "regional": false
+  },
+  {
+    "id": "ADN40.mx@SD",
+    "title": "ADN40 México",
+    "group": "05 Español - Noticias y cultura",
+    "hosts": [
+      "mdstrm.com"
+    ],
+    "regional": false
+  },
+  {
+    "id": "ImagenTV.mx@SD",
+    "title": "Imagen TV México",
+    "group": "05 Español - Noticias y cultura",
+    "hosts": [
+      "igd-it-runtime.otteravision.com"
+    ],
+    "regional": false
+  },
+  {
+    "id": "Telesur.ve@HD",
+    "title": "teleSUR Español",
+    "group": "05 Español - Noticias y cultura",
+    "hosts": [
+      "mblesmain01.telesur.ultrabase.net"
+    ],
+    "regional": false
+  },
+  {
+    "id": "CanalSurNoticias.es@SD",
+    "title": "Canal Sur Noticias",
+    "group": "05 Español - Noticias y cultura",
+    "hosts": [
+      "cdnlive.codev8.net"
+    ],
+    "regional": false
+  },
+  {
     "id": "CGTNDocumentary.cn@SD",
     "title": "CGTN Documentary",
     "group": "06 Documentaires - Culture",
@@ -347,6 +653,105 @@
     "group": "06 Documentaires - Culture",
     "hosts": [
       "aegis-cloudfront-1.tubi.video"
+    ],
+    "regional": false
+  },
+  {
+    "id": "AutenticHistory.de@SD",
+    "title": "Autentic History",
+    "group": "06 Documentaires - Culture",
+    "hosts": [
+      "9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com"
+    ],
+    "regional": false
+  },
+  {
+    "id": "AutenticTravel.de@SD",
+    "title": "Autentic Travel",
+    "group": "06 Documentaires - Culture",
+    "hosts": [
+      "cb0c87cc605942ff9766a4e6744bbadc.mediatailor.us-east-1.amazonaws.com"
+    ],
+    "regional": false
+  },
+  {
+    "id": "DocumentaryPlus.us@US",
+    "title": "Documentary+",
+    "group": "06 Documentaires - Culture",
+    "hosts": [
+      "ef79b15c8c7c46c7a9de9d33001dbd07.mediatailor.us-west-2.amazonaws.com"
+    ],
+    "regional": false
+  },
+  {
+    "id": "PBSNature.us@SD",
+    "title": "PBS Nature",
+    "group": "06 Documentaires - Culture",
+    "hosts": [
+      "d3mr43kyql7wgk.cloudfront.net"
+    ],
+    "regional": false
+  },
+  {
+    "id": "PBSTravel.us@SD",
+    "title": "PBS Travel",
+    "group": "06 Documentaires - Culture",
+    "hosts": [
+      "d3hqevbyoxtkoi.cloudfront.net"
+    ],
+    "regional": false
+  },
+  {
+    "id": "CNAOriginals.sg@SD",
+    "title": "CNA Originals",
+    "group": "06 Documentaires - Culture",
+    "hosts": [
+      "amg01082-cna-amg01082c1-rlaxx-us-11304.playouts.now.amagi.tv"
+    ],
+    "regional": false
+  },
+  {
+    "id": "CNNOriginals.us@SD",
+    "title": "CNN Originals",
+    "group": "06 Documentaires - Culture",
+    "hosts": [
+      "amg01918-cnnus-amg01918c2-vizio-us-9192.playouts.now.amagi.tv"
+    ],
+    "regional": false
+  },
+  {
+    "id": "SpaceScienceNow.us@SD",
+    "title": "Space Science Now",
+    "group": "06 Documentaires - Culture",
+    "hosts": [
+      "amg00376-magellan-amg00376c13-vizio-us-1392.playouts.now.amagi.tv"
+    ],
+    "regional": false
+  },
+  {
+    "id": "SpaceLivepoweredbysen.uk@SD",
+    "title": "Space Live",
+    "group": "06 Documentaires - Culture",
+    "hosts": [
+      "linear-1224.frequency.stream"
+    ],
+    "regional": false
+  },
+  {
+    "id": "WaterBear.ch@SD",
+    "title": "WaterBear",
+    "group": "06 Documentaires - Culture",
+    "hosts": [
+      "amg01415-waterbearnetwor-waterbear-samsunguk-1h0y8.amagi.tv"
+    ],
+    "regional": false
+  },
+  {
+    "id": "NatureTime.ca@ES",
+    "title": "Nature Time Español",
+    "group": "06 Documentaires - Culture",
+    "hosts": [
+      "shls-live-ak.akamaized.net"
     ],
     "regional": false
   },
@@ -459,6 +864,105 @@
     "regional": false
   },
   {
+    "id": "VevoRetroRock.us@SD",
+    "title": "Vevo Retro Rock",
+    "group": "07 Musique - Concerts",
+    "hosts": [
+      "d2hdqrshyzxswl.cloudfront.net"
+    ],
+    "regional": false
+  },
+  {
+    "id": "Vevo70s.us@SD",
+    "title": "Vevo 70s",
+    "group": "07 Musique - Concerts",
+    "hosts": [
+      "d341pfs1smb2ef.cloudfront.net"
+    ],
+    "regional": false
+  },
+  {
+    "id": "Vevo80s.us@SD",
+    "title": "Vevo 80s",
+    "group": "07 Musique - Concerts",
+    "hosts": [
+      "d3svsvgc81yfe1.cloudfront.net"
+    ],
+    "regional": false
+  },
+  {
+    "id": "Vevo90s.us@SD",
+    "title": "Vevo 90s",
+    "group": "07 Musique - Concerts",
+    "hosts": [
+      "d29u7uq3k6xqk0.cloudfront.net"
+    ],
+    "regional": false
+  },
+  {
+    "id": "Vevo2K.us@SD",
+    "title": "Vevo 2000s",
+    "group": "07 Musique - Concerts",
+    "hosts": [
+      "d3150hggbcolbo.cloudfront.net"
+    ],
+    "regional": false
+  },
+  {
+    "id": "VevoRB.us@SD",
+    "title": "Vevo R&B",
+    "group": "07 Musique - Concerts",
+    "hosts": [
+      "d1hf773q57zx9s.cloudfront.net"
+    ],
+    "regional": false
+  },
+  {
+    "id": "VevoHipHop.us@SD",
+    "title": "Vevo Hip Hop",
+    "group": "07 Musique - Concerts",
+    "hosts": [
+      "d3vgs3ro3x6v8a.cloudfront.net"
+    ],
+    "regional": false
+  },
+  {
+    "id": "VevoLatino.us@SD",
+    "title": "Vevo Latino",
+    "group": "07 Musique - Concerts",
+    "hosts": [
+      "amg00056-amg00056c13-rakuten-es-3246.playouts.now.amagi.tv"
+    ],
+    "regional": false
+  },
+  {
+    "id": "VevoPop.us@SD",
+    "title": "Vevo Pop France",
+    "group": "07 Musique - Concerts",
+    "hosts": [
+      "amg00056-amg00056c9-rakuten-fr-3243.playouts.now.amagi.tv"
+    ],
+    "regional": false
+  },
+  {
+    "id": "ClubbingTV.us@France",
+    "title": "Clubbing TV France",
+    "group": "07 Musique - Concerts",
+    "hosts": [
+      "d1j2csarxnwazk.cloudfront.net"
+    ],
+    "regional": false
+  },
+  {
+    "id": "TraceUrban.fr@SD",
+    "title": "Trace Urban",
+    "group": "07 Musique - Concerts",
+    "hosts": [
+      "lightning-traceurban-samsungau.amagi.tv"
+    ],
+    "regional": false
+  },
+  {
     "id": "FIFAPlus.uk@UnitedStates",
     "title": "FIFA+",
     "group": "08 Sports",
@@ -486,11 +990,479 @@
     "regional": false
   },
   {
+    "id": "FIFAPlus.uk@HispanicAmerica",
+    "title": "FIFA+ Español",
+    "group": "08 Sports",
+    "hosts": [
+      "6c849fb3.wurl.com"
+    ],
+    "regional": false
+  },
+  {
+    "id": "FIFAPlusWomen.uk@English",
+    "title": "FIFA+ Women",
+    "group": "08 Sports",
+    "hosts": [
+      "cffda8ff.wurl.com"
+    ],
+    "regional": false
+  },
+  {
+    "id": "RedBullTV.at@ES",
+    "title": "Red Bull TV Español",
+    "group": "08 Sports",
+    "hosts": [
+      "886bd3fbc782459f8de7555d32d7e9ce.mediatailor.us-west-2.amazonaws.com"
+    ],
+    "regional": false
+  },
+  {
+    "id": "FUELTV.pt@US",
+    "title": "FUEL TV",
+    "group": "08 Sports",
+    "hosts": [
+      "amg01074-fueltv-amg01074c1-firetv-us-3150.playouts.now.amagi.tv"
+    ],
+    "regional": false
+  },
+  {
+    "id": "OutsideTV.us@SD",
+    "title": "Outside TV",
+    "group": "08 Sports",
+    "hosts": [
+      "outsidetv-firetv.amagi.tv"
+    ],
+    "regional": false
+  },
+  {
+    "id": "SportsGrid.us@SD",
+    "title": "SportsGrid",
+    "group": "08 Sports",
+    "hosts": [
+      "sportsgrid-tribal.amagi.tv"
+    ],
+    "regional": false
+  },
+  {
+    "id": "BilliardTV.us@SD",
+    "title": "Billiard TV",
+    "group": "08 Sports",
+    "hosts": [
+      "pb-wm04vonaerv0k.akamaized.net"
+    ],
+    "regional": false
+  },
+  {
+    "id": "Motorvision.de@SD",
+    "title": "Motorvision",
+    "group": "08 Sports",
+    "hosts": [
+      "mvg-mv.otteravision.com"
+    ],
+    "regional": false
+  },
+  {
     "id": "KidoodleTV.ca@SD",
     "title": "Kidoodle TV",
     "group": "09 Jeunesse",
     "hosts": [
       "amg07653-apmc-amg07653c9-samsung-us-8740.playouts.now.amagi.tv"
+    ],
+    "regional": false
+  },
+  {
+    "id": "PBSKids.us@SD",
+    "title": "PBS Kids",
+    "group": "09 Jeunesse",
+    "hosts": [
+      "livestream.pbskids.org"
+    ],
+    "regional": false
+  },
+  {
+    "id": "France2.fr@SD",
+    "title": "France 2",
+    "group": "10 Télévision - Français",
+    "hosts": [
+      "r.eu.cdn-redge.media"
+    ],
+    "regional": false
+  },
+  {
+    "id": "France3.fr@National",
+    "title": "France 3",
+    "group": "10 Télévision - Français",
+    "hosts": [
+      "r.eu.cdn-redge.media"
+    ],
+    "regional": false
+  },
+  {
+    "id": "France4.fr@SD",
+    "title": "France 4",
+    "group": "10 Télévision - Français",
+    "hosts": [
+      "r.eu.cdn-redge.media"
+    ],
+    "regional": false
+  },
+  {
+    "id": "France5.fr@SD",
+    "title": "France 5",
+    "group": "10 Télévision - Français",
+    "hosts": [
+      "r.eu.cdn-redge.media"
+    ],
+    "regional": false
+  },
+  {
+    "id": "TV5MondeFranceBelgiumSwitzerlandMonaco.fr@SD",
+    "title": "TV5MONDE France-Europe",
+    "group": "10 Télévision - Français",
+    "hosts": [
+      "n-5-2.eu.cdn-redge.media"
+    ],
+    "regional": false
+  },
+  {
+    "id": "RMCDecouverte.fr@SD",
+    "title": "RMC Découverte",
+    "group": "10 Télévision - Français",
+    "hosts": [
+      "d16zzycxcd0m0r.cloudfront.net"
+    ],
+    "regional": false
+  },
+  {
+    "id": "RMCStory.fr@SD",
+    "title": "RMC Story",
+    "group": "10 Télévision - Français",
+    "hosts": [
+      "d15aro46bnpfm8.cloudfront.net"
+    ],
+    "regional": false
+  },
+  {
+    "id": "RMCLife.fr@SD",
+    "title": "RMC Life",
+    "group": "10 Télévision - Français",
+    "hosts": [
+      "d3dcdjv6dx07iz.cloudfront.net"
+    ],
+    "regional": false
+  },
+  {
+    "id": "LCI.fr@SD",
+    "title": "LCI",
+    "group": "10 Télévision - Français",
+    "hosts": [
+      "r.eu.cdn-redge.media"
+    ],
+    "regional": false
+  },
+  {
+    "id": "TVR.fr@SD",
+    "title": "TVR Bretagne",
+    "group": "10 Télévision - Français",
+    "hosts": [
+      "streamtv.cdn.dvmr.fr"
+    ],
+    "regional": false
+  },
+  {
+    "id": "TV78.fr@SD",
+    "title": "TV78",
+    "group": "10 Télévision - Français",
+    "hosts": [
+      "streamtv.cdn.dvmr.fr"
+    ],
+    "regional": false
+  },
+  {
+    "id": "TelemadridINT.es@SD",
+    "title": "Telemadrid Internacional",
+    "group": "11 Televisión - Español",
+    "hosts": [
+      "live.telemadrid.cross-media.es"
+    ],
+    "regional": false
+  },
+  {
+    "id": "CanalSurAndalucia.es@SD",
+    "title": "Canal Sur Andalucía",
+    "group": "11 Televisión - Español",
+    "hosts": [
+      "dfk2a268yviz9.cloudfront.net"
+    ],
+    "regional": false
+  },
+  {
+    "id": "CanalExtremadura.es@SD",
+    "title": "Canal Extremadura",
+    "group": "11 Televisión - Español",
+    "hosts": [
+      "d2ymuyhevki1a1.cloudfront.net"
+    ],
+    "regional": false
+  },
+  {
+    "id": "TelevisionCanaria.es@SD",
+    "title": "Televisión Canaria",
+    "group": "11 Televisión - Español",
+    "hosts": [
+      "rtvclive.flumotion.cloud"
+    ],
+    "regional": false
+  },
+  {
+    "id": "La2.es@SD",
+    "title": "RTVE La 2",
+    "group": "11 Televisión - Español",
+    "hosts": [
+      "rtvelivestream.rtve.es"
+    ],
+    "regional": false
+  },
+  {
+    "id": "Canal44.mx@SD",
+    "title": "Canal 44 México",
+    "group": "11 Televisión - Español",
+    "hosts": [
+      "5e50264bd6766.streamlock.net"
+    ],
+    "regional": false
+  },
+  {
+    "id": "ColorVision.do@SD",
+    "title": "Color Visión Dominicana",
+    "group": "11 Televisión - Español",
+    "hosts": [
+      "cdn4.wind.do"
+    ],
+    "regional": false
+  },
+  {
+    "id": "Telemicro.do@HD",
+    "title": "Telemicro Dominicana",
+    "group": "11 Televisión - Español",
+    "hosts": [
+      "cdn4.wind.do"
+    ],
+    "regional": false
+  },
+  {
+    "id": "TeleAntillas.do@SD",
+    "title": "TeleAntillas Dominicana",
+    "group": "11 Televisión - Español",
+    "hosts": [
+      "hls.tvabierta.net"
+    ],
+    "regional": false
+  },
+  {
+    "id": "RCNNovelas.co@SD",
+    "title": "RCN Novelas",
+    "group": "11 Televisión - Español",
+    "hosts": [
+      "cdnlive.klicgo.net"
+    ],
+    "regional": false
+  },
+  {
+    "id": "BBCFood.us@SD",
+    "title": "BBC Food",
+    "group": "12 Cuisine - Voyages",
+    "hosts": [
+      "d1e9r0b71zfwk7.cloudfront.net"
+    ],
+    "regional": false
+  },
+  {
+    "id": "bonappetit.us@SD",
+    "title": "Bon Appétit",
+    "group": "12 Cuisine - Voyages",
+    "hosts": [
+      "bonappetit-samsung.amagi.tv"
+    ],
+    "regional": false
+  },
+  {
+    "id": "Tastemade.us@US",
+    "title": "Tastemade",
+    "group": "12 Cuisine - Voyages",
+    "hosts": [
+      "rakutenaa-tm-intl-aus-rakuten-eu-n1gtg.amagi.tv"
+    ],
+    "regional": false
+  },
+  {
+    "id": "TastemadeenEspanol.us@SD",
+    "title": "Tastemade en Español",
+    "group": "12 Cuisine - Voyages",
+    "hosts": [
+      "tastemadees16us-xumo.amagi.tv"
+    ],
+    "regional": false
+  },
+  {
+    "id": "TastemadeTravel.us@SD",
+    "title": "Tastemade Travel",
+    "group": "12 Cuisine - Voyages",
+    "hosts": [
+      "d6ef3usc6d9cl.cloudfront.net"
+    ],
+    "regional": false
+  },
+  {
+    "id": "CineNanar.fr@SD",
+    "title": "Ciné Nanar",
+    "group": "13 Cinéma - Français",
+    "hosts": [
+      "zylo-cinenanar-rakuten.amagi.tv"
+    ],
+    "regional": false
+  },
+  {
+    "id": "CineWestern.fr@SD",
+    "title": "Ciné Western",
+    "group": "13 Cinéma - Français",
+    "hosts": [
+      "amg00711-zylo-amg00711c8-rakuten-uk-2686.playouts.now.amagi.tv"
+    ],
+    "regional": false
+  },
+  {
+    "id": "SonyOneBlacklist.fr@HD",
+    "title": "Sony One Blacklist",
+    "group": "13 Cinéma - Français",
+    "hosts": [
+      "06cb85ad6ccb4a6b97f561e62d16ad3f.mediatailor.us-west-2.amazonaws.com"
+    ],
+    "regional": false
+  },
+  {
+    "id": "SonyOneFavoris.fr@HD",
+    "title": "Sony One Favoris",
+    "group": "13 Cinéma - Français",
+    "hosts": [
+      "49d735318d6b4c30a24a7997ea594e1b.mediatailor.us-west-2.amazonaws.com"
+    ],
+    "regional": false
+  },
+  {
+    "id": "SonyOneHitsAction.fr@HD",
+    "title": "Sony One Action",
+    "group": "13 Cinéma - Français",
+    "hosts": [
+      "5098a8b860504a3690fd2e7c0a18d68f.mediatailor.us-west-2.amazonaws.com"
+    ],
+    "regional": false
+  },
+  {
+    "id": "SonyOneHitsComedie.fr@HD",
+    "title": "Sony One Comédie",
+    "group": "13 Cinéma - Français",
+    "hosts": [
+      "7aa9671895264ec9a384dfed1b992171.mediatailor.us-west-2.amazonaws.com"
+    ],
+    "regional": false
+  },
+  {
+    "id": "DUST.us@SD",
+    "title": "DUST Science Fiction",
+    "group": "14 Movies - English",
+    "hosts": [
+      "dqi7ayt2o24fn.cloudfront.net"
+    ],
+    "regional": false
+  },
+  {
+    "id": "GravitasMovies.us@SD",
+    "title": "Gravitas Movies",
+    "group": "14 Movies - English",
+    "hosts": [
+      "d6dg3ebeih71x.cloudfront.net"
+    ],
+    "regional": false
+  },
+  {
+    "id": "HallmarkMoviesMore.us@SD",
+    "title": "Hallmark Movies & More",
+    "group": "14 Movies - English",
+    "hosts": [
+      "dbrb49pjoymg4.cloudfront.net"
+    ],
+    "regional": false
+  },
+  {
+    "id": "MaverickBlackCinema.us@SD",
+    "title": "Maverick Black Cinema",
+    "group": "14 Movies - English",
+    "hosts": [
+      "maverick-maverick-black-cinema-3-us.roku.wurl.tv"
+    ],
+    "regional": false
+  },
+  {
+    "id": "MovieSphere.us@US",
+    "title": "MovieSphere",
+    "group": "14 Movies - English",
+    "hosts": [
+      "amg00353-lionsgatestudio-moviesphere-xumo-zh5u0.amagi.tv"
+    ],
+    "regional": false
+  },
+  {
+    "id": "ShoutFactoryTV.us@SD",
+    "title": "Shout! Factory TV",
+    "group": "14 Movies - English",
+    "hosts": [
+      "d1s1wrpgemt9re.cloudfront.net"
+    ],
+    "regional": false
+  },
+  {
+    "id": "TheAsylum.us@US",
+    "title": "The Asylum",
+    "group": "14 Movies - English",
+    "hosts": [
+      "d1i3g4v4xlfhad.cloudfront.net"
+    ],
+    "regional": false
+  },
+  {
+    "id": "BBCDrama.uk@Spain",
+    "title": "BBC Drama Español",
+    "group": "15 Cine - Español",
+    "hosts": [
+      "amg00793-amg00793c40-rakuten-es-5444.playouts.now.amagi.tv"
+    ],
+    "regional": false
+  },
+  {
+    "id": "CineRomantico.us@SD",
+    "title": "Cine Romántico",
+    "group": "15 Cine - Español",
+    "hosts": [
+      "d1si3n1st4nkgb.cloudfront.net"
+    ],
+    "regional": false
+  },
+  {
+    "id": "CineFriki.es@SD",
+    "title": "Cine Friki",
+    "group": "15 Cine - Español",
+    "hosts": [
+      "d2mr4fu91mjx9m.cloudfront.net"
+    ],
+    "regional": false
+  },
+  {
+    "id": "CineWestern.es@SD",
+    "title": "Cine Western Español",
+    "group": "15 Cine - Español",
+    "hosts": [
+      "d2nq34q0i1r3la.cloudfront.net"
     ],
     "regional": false
   }
