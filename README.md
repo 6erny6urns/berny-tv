@@ -7,9 +7,9 @@ Playlist M3U gratuite pour Formuler Z10 / MYTVOnline 2 : chaînes locales priori
 1. Créer un dépôt GitHub public **berny-tv** (aucun mot de passe, MAC, adresse personnelle ou jeton dans les fichiers).
 2. Décompresser l'archive en conservant les répertoires, puis téléverser les fichiers à la racine, incluant le dossier caché `.github/workflows`. Si GitHub refuse l'envoi du workflow, créer ce fichier directement dans le dépôt. Activer Actions et les autorisations d'écriture du workflow au besoin.
 3. Dans Actions, lancer **Actualiser BERNY TV**. L'exécution quotidienne est prévue à 11 h 23 UTC (heure locale variable selon la saison). Les exécutions planifiées ne sont pas garanties à la minute; GitHub peut les désactiver après inactivité.
-4. Ouvrir `output/BERNY-TV.m3u` et copier son lien **Raw**. Dans le Z10 : MYTVOnline 2 → Connexions → Ajouter une playlist M3U → nom **BERNY TV** → coller ce lien.
+4. Ouvrir `BERNY-TV.m3u` et copier son lien **Raw**. Dans le Z10 : MYTVOnline 2 → Connexions → Ajouter une playlist M3U → nom **BERNY TV** → coller ce lien.
 5. Appuyer sur **Actualiser** lorsque la liste change. Les identifiants sont stables, mais la conservation des favoris dépend du lecteur.
-6. Pour les chaînes locales géorestreintes, ajouter séparément `output/BERNY-TV-QUEBEC-TEST.m3u`, puis tester à Montréal. Ce fichier n'est pas une liste de chaînes validées.
+6. Pour les chaînes locales géorestreintes, ajouter séparément `BERNY-TV-QUEBEC-TEST.m3u`, puis tester à Montréal. Ce fichier n'est pas une liste de chaînes validées.
 
 ## Contrôle à Montréal sur le Dell
 
@@ -19,7 +19,7 @@ Installer Python 3 et FFmpeg (ffprobe) depuis leurs sources officielles, vérifi
 python build.py --local
 ```
 
-Le résultat se trouve dans `output`. Utiliser le résultat local pour vérifier les chaînes régionales; le travail GitHub, effectué ailleurs, ne peut pas déterminer leur disponibilité chez toi. L'audit CSV indique les échecs, les absences et les flux détectés. Un test ffprobe réussi confirme la présence de vidéo décodable à l'instant du contrôle, sans garantir le contenu, les logos ou la lecture sur le Z10. Les flux peuvent varier selon le territoire, l'appareil et les droits.
+Le résultat se trouve dans le dossier de sortie choisi. Utiliser le résultat local pour vérifier les chaînes régionales; le travail GitHub, effectué ailleurs, ne peut pas déterminer leur disponibilité chez toi. L'audit CSV indique les échecs, les absences et les flux détectés. Un test ffprobe réussi confirme la présence de vidéo décodable à l'instant du contrôle, sans garantir le contenu, les logos ou la lecture sur le Z10. Les flux peuvent varier selon le territoire, l'appareil et les droits.
 
 ## Choix et limites
 
@@ -31,7 +31,7 @@ Le résultat se trouve dans `output`. Utiliser le résultat local pour vérifier
 - Les chaînes payantes et les flux provenant de serveurs opaques sont volontairement exclus. Les chaînes gratuites disponibles exclusivement via application officielle ne sont pas nécessairement utilisables en M3U.
 - Pour élargir sans fouillis, ajouter dans channels.json un ID stable, le nom affiché, sa catégorie et l'hôte HTTPS autorisé. Le script enrichit également la sélection via des règles FAST restrictives.
 
-La playlist facultative `output/BERNY-TV-TOUTES-TEST.m3u` contient toute la présélection, y compris les chaînes qui n'ont pas passé le contrôle distant. Elle est destinée uniquement aux essais depuis Montréal : ne pas confondre avec la liste validée.
+La playlist facultative `BERNY-TV-TOUTES-TEST.m3u` contient toute la présélection, y compris les chaînes qui n'ont pas passé le contrôle distant. Elle est destinée uniquement aux essais depuis Montréal : ne pas confondre avec la liste validée.
 
 ## BERNY TV Optimum — évolution automatique
 
@@ -43,3 +43,11 @@ La playlist facultative `output/BERNY-TV-TOUTES-TEST.m3u` contient toute la pré
 - Les sources communautaires et les tests distants ne garantissent ni les droits de diffusion ni la réception canadienne : aucun contournement ou abonnement détourné. Les logos et noms proviennent des sources; le guide XMLTV demeure facultatif et doit être autorisé et avoir les mêmes identifiants.
 - La playlist principale conserve son URL; rafraîchir MYTVOnline pour la charger.
 - Pour inspecter les candidates sans publier : `python build.py --plan`.
+
+## BERNY TV Ultimate — résolution, guide et Montréal
+
+- À chaque actualisation, deux liens candidats au maximum sont testés par chaîne. Une réception locale récente prime, puis la résolution mesurée du premier flux vidéo détecté (hauteur, largeur) ; on conserve le flux précédent en cas d'égalité. Le lecteur peut choisir une autre qualité dans un manifeste adaptatif.
+- Enrichissement automatique limité aux hôtes publics identifiés, notamment Trace, Publica, RTVE, Tubi, Samsung TV Plus, France 24 et Africa 24 ; aucun contournement de restrictions.
+- Guide : `https://epg.kanya.io/us/guide.xml` est une source XMLTV publique communautaire. Le constructeur vérifie les identifiants et horaires futurs, ajoute le lien à la playlist si des correspondances sont trouvées, sans recopier le catalogue. La couverture est partielle ; consulter la colonne EPG vérifié. Dans MYTVOnline 2, renseigner également cette URL XML dans la connexion M3U si nécessaire.
+- Depuis le Dell Windows, télécharger le ZIP du dépôt, l'extraire, installer Python 3 et FFmpeg depuis les sites officiels si absents puis double-cliquer `TESTER-MONTREAL.cmd`. Le test à six workers produit le dossier MONTREAL, sans toucher le dépôt GitHub.
+- Transmettre seulement `MONTREAL/montreal-local.csv` à ChatGPT pour intégration au dépôt si souhaitée. Le fichier contient identifiants de chaînes, hash des URL, dates UTC, résultats et résolutions ; aucun identifiant d'appareil ni adresse IP. Le générateur reconnaît ce rapport à la racine (validité 14 jours) pour prioriser les flux réellement reçus localement. Aucun échec local ponctuel ne déclenche une exclusion permanente. L'exécution sur le Dell doit être lancée par l'utilisateur ; le serveur distant ne peut pas tester sa connexion à sa place.

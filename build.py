@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Build curated M3U files from public streams; never proxy or bypass access."""
-import argparse, concurrent.futures, csv, json, os, re, subprocess, sys
+import argparse, concurrent.futures, csv, json, os, re, subprocess, sys, hashlib, gzip, io, xml.etree.ElementTree as ET
+from datetime import datetime, timezone, timedelta
 from pathlib import Path
 from urllib.parse import urlparse
 from urllib.request import urlopen, Request
@@ -25,8 +26,8 @@ def probe(url):
     try:
         p=subprocess.run(['ffprobe','-v','error','-rw_timeout','7000000','-analyzeduration','2500000','-probesize','1000000','-select_streams','v:0','-show_entries','stream=codec_name,width,height','-of','json',url],capture_output=True,text=True,timeout=15)
         streams=json.loads(p.stdout or '{}').get('streams',[])
-        if p.returncode==0 and streams and streams[0].get('width',0)>0:
-            x=streams[0];return ('OK',f"{x.get('width')}x{x.get('height')}")
+        if p.returncode==0 and streams and any(x.get('width',0)>0 and x.get('height',0)>0 for x in streams):
+            x=max(streams,key=lambda x:(x.get('height',0),x.get('width',0)));return ('OK',f"{x.get('width')}x{x.get('height')}")
         return ('Échec','Pas de vidéo décodable')
     except subprocess.TimeoutExpired:return ('Échec','Délai dépassé')
     except (ValueError,OSError):return ('Échec','Analyse impossible')
@@ -41,7 +42,7 @@ def write_playlist(path, entries, epg):
 # link resolver, IP address, or paid IPTV host. Community sources can still be
 # wrong; these rules reduce risk without guaranteeing licensing or Canadian access.
 FAST_SUFFIXES=('.amagi.tv','.wurl.com','.wurl.tv','.otteravision.com','.frequency.stream')
-FAST_EXACT={'lotus.stingray.com','aegis-cloudfront-1.tubi.video'}
+FAST_EXACT={'lotus.stingray.com','aegis-cloudfront-1.tubi.video','channels.trace.plus','stream-us-east-1.getpublica.com','live-manifest.production-public.tubi.io','sis-global.prod.samsungtv.plus','rtvelivestream.rtve.es','rtvelivestream-rtveplayplus.rtve.es','ztnr.rtve.es','live.france24.com','africa24.vedge.infomaniak.com'}
 # Named channels with individually reviewed provider endpoints.
 EXTRA={
  'FrequenceNovelas.fr@SD':('Fréquence Novelas','16 Séries - Français','d20oth1416y9a1.cloudfront.net'),
@@ -96,6 +97,51 @@ def discover(found,by_language,config):
             added.append(dict(id=ident,title=clean_name(x['name']),group=group,hosts=sorted({urlparse(y['url']).hostname for y in streams}),auto=True))
             known.add(root)
     return added
+GUIDE_URL='https://epg.kanya.io/us/guide.xml'
+def size(detail):
+    m=re.fullmatch(r'(\d+)x(\d+)',detail or '')
+    return (int(m[2]),int(m[1])) if m else (0,0)
+def advertised(name):
+    m=re.search(r'\((\d{3,4})[pi]\)',name)
+    return int(m[1]) if m else 2160 if '(4K)' in name else 0
+def digest(url):
+    return hashlib.sha256(url.encode()).hexdigest()
+def load_local_report(path):
+    report={}
+    if path.exists():
+        with path.open(encoding='utf-8-sig',newline='') as f:
+            for row in csv.DictReader(f):
+                try:
+                    date=datetime.fromisoformat(row['tested_utc'])
+                    if timedelta(0)<=datetime.now(timezone.utc)-date<=timedelta(days=14):
+                        report[(row['id'],row['url_sha256'])]=row
+                except (ValueError,TypeError,KeyError):pass
+    return report
+def epg_ids(raw):
+    # Validate exact IDs and future programmes, not names or stale schedules.
+    if raw[:2]==b'\x1f\x8b':
+        with gzip.GzipFile(fileobj=io.BytesIO(raw)) as f:raw=f.read(64_000_001)
+    if len(raw)>64_000_000:raise ValueError('Guide trop volumineux')
+    root=ET.fromstring(raw)
+    if root.tag!='tv':raise ValueError('XMLTV invalide')
+    ids={c.get('id') for c in root.findall('channel')}
+    active=set()
+    now=datetime.now(timezone.utc)
+    for programme in root.findall('programme'):
+        try:
+            stop=datetime.strptime(programme.get('stop',''),'%Y%m%d%H%M%S %z')
+        except ValueError:continue
+        if now<stop<=now+timedelta(days=14):active.add(programme.get('channel'))
+    return ids & active
+def verify_epg(url,channel_ids):
+    try:
+        with urlopen(Request(url,headers={'User-Agent':'BernyTV/1.0'}),timeout=25) as f:raw=f.read(64_000_001)
+        matched=epg_ids(raw)&set(channel_ids)
+        print(f'EPG : {len(matched)} identifiants avec horaires à venir.')
+        return (url,matched) if matched else ('',set())
+    except Exception as exc:
+        print('EPG non vérifié : '+type(exc).__name__)
+        return '',set()
 def previous_state(out):
     prior={}; counts={}
     if (out/'BERNY-TV.m3u').exists():
@@ -112,6 +158,7 @@ def main():
     ap.add_argument('--local',action='store_true',help='Run from Canada to include local/regional tests')
     ap.add_argument('--output',default=str(BASE))
     ap.add_argument('--workers',type=int,default=20)
+    ap.add_argument('--local-report',default=str(BASE/'montreal-local.csv'),help='Optional recent Montréal test report (no private network information)')
     ap.add_argument('--plan',action='store_true',help='List candidates without probing or publishing')
     args=ap.parse_args()
     if not args.plan and not __import__('shutil').which('ffprobe'):sys.exit('ffprobe requis')
@@ -126,6 +173,7 @@ def main():
     config+=added
     out=Path(args.output)
     prior,counts=previous_state(out)
+    local_report=load_local_report(Path(args.local_report))
     known_roots={c['id'].split('@')[0] for c in config}
     for ident,old in prior.items():
         if ident.split('@')[0] not in known_roots and eligible(old) and re.match(r'^(0[3-9]|1[0-9]) ',old['genre']):
@@ -148,27 +196,46 @@ def main():
         prev=prior.get(c['id'])
         if prev and (urlparse(prev['url']).hostname in c['hosts'] or (not c.get('regional') and eligible(prev))):
             if not any(a['url']==prev['url'] for a in available):available.append(prev)
-            available.sort(key=lambda a:a['url']!=prev['url'])
+            # Prefer local success, then advertised HD and previously working endpoint.
+        available.sort(key=lambda a:(local_report.get((c['id'],digest(a['url'])),{}).get('status')!='OK',a['url']!=(prev or {}).get('url'),-advertised(a['name'])))
+        if len(available)>2:
+            # Keep previous endpoint, then strongest candidate; do not exhaust every variant.
+            available[1:]=sorted(available[1:],key=lambda a:(local_report.get((c['id'],digest(a['url'])),{}).get('status')!='OK',-advertised(a['name'])))
         candidates.append({**c,'available':available[:2]})
     def check(c):
         if not c['available']:return {**c,'status':'Absent','detail':'Source non trouvée ou hôte modifié'}
-        selected=None
+        tested=[]
         for s in c['available']:
+            local=local_report.get((c['id'],digest(s['url'])),{})
             if c.get('regional') and not args.local:
-                return {**c,**s,'status':'Confirmé localement' if c.get('local_confirmed') else 'À tester au Canada','detail':('Lecture confirmée par utilisateur '+c['local_confirmed']) if c.get('local_confirmed') else 'Région Canada; validation locale requise'}
-            status,detail=probe(s['url'])
-            result={**c,**s,'status':status,'detail':detail}
-            if status=='OK':return result
-            selected=result
-        return selected
+                status='Confirmé localement' if local.get('status')=='OK' or c.get('local_confirmed') else 'À tester au Canada'
+                detail=local.get('resolution') or ('Lecture confirmée par utilisateur '+c['local_confirmed'] if c.get('local_confirmed') else 'Région Canada; validation locale requise')
+            else:
+                status,detail=probe(s['url'])
+                if not args.local and status!='OK' and local.get('status')=='OK':
+                    status,detail='Confirmé localement',local.get('resolution','')
+            result={**c,**s,'status':status,'detail':detail,'local':local.get('status','Non testé')}
+            tested.append(result)
+        # Confirmed local reception outweighs remote-only success; then choose actual height/width.
+        successes=[x for x in tested if x['status'] in ('OK','Confirmé localement')]
+        best=max(successes,key=lambda x:(x.get('local')=='OK',size(x['detail']))) if successes else tested[0]
+        if args.local:
+            best={**best,'local_tests':[(x['id'],digest(x['url']),x['status'],x['detail']) for x in tested]}
+        return best
     with concurrent.futures.ThreadPoolExecutor(max_workers=max(1,min(args.workers,20))) as pool:
         results=list(pool.map(check,candidates))
+    if args.local:
+        with (out/'montreal-local.csv').open('w',encoding='utf-8-sig',newline='') as f:
+            w=csv.writer(f);w.writerow(['id','url_sha256','tested_utc','status','resolution'])
+            stamp=datetime.now(timezone.utc).isoformat()
+            for r in results:
+                w.writerows((ident,h,stamp,status,detail) for ident,h,status,detail in r.get('local_tests',[]))
     # Grace period: do not delete a formerly validated channel on a single outage.
     # Preserve only a previous authorized endpoint, never invent or proxy a stream.
     for r in results:
         ident=r['id']; old=prior.get(ident)
         r['failures']=0 if r['status'] in ('OK','Confirmé localement','À tester au Canada') else counts.get(ident,0)+1
-        if r['failures'] and r['failures']<=2 and old and (urlparse(old['url']).hostname in r['hosts'] or (not r.get('regional') and eligible(old))):
+        if not args.local and r['failures'] and r['failures']<=2 and old and (urlparse(old['url']).hostname in r['hosts'] or (not r.get('regional') and eligible(old))):
             r.update(url=old['url'],logo=old['logo'],status='Panne temporaire',detail='Ancien flux conservé : '+str(r['failures'])+'/2 échecs')
     seen=set(); verified=[]; regional=[]
     for r in results:
@@ -177,8 +244,14 @@ def main():
         if r['url'] in seen:continue
         if r['status'] in ('OK','Confirmé localement','Panne temporaire'):
             verified.append(r);seen.add(r['url'])
-    epg=os.environ.get('EPG_URL','')
+    epg,guide_matches=verify_epg(os.environ.get('EPG_URL',GUIDE_URL),[r['id'] for r in verified])
+    # Do not manufacture schedules or rename stable channel identifiers.
+    # Preserve last verified guide link on transient guide outage.
+    if not epg and (out/'BERNY-TV.m3u').exists():
+        old_header=(out/'BERNY-TV.m3u').read_text(encoding='utf-8-sig').splitlines()[0]
+        if f'x-tvg-url="{GUIDE_URL}"' in old_header:epg=GUIDE_URL
     if verified:write_playlist(out/'BERNY-TV.m3u',verified,epg)
+    elif args.local:write_playlist(out/'BERNY-TV.m3u',[],epg)
     elif not (out/'BERNY-TV.m3u').exists():print('Aucun flux validé; playlist principale non créée.')
     else:print('Aucun flux validé; playlist précédente conservée.')
     write_playlist(out/'BERNY-TV-QUEBEC-TEST.m3u',regional,epg)
@@ -190,8 +263,8 @@ def main():
                 trial.append(r);trial_seen.add(r['url'])
     write_playlist(out/'BERNY-TV-TOUTES-TEST.m3u',trial,epg)
     with (out/'audit.csv').open('w',encoding='utf-8-sig',newline='') as f:
-        w=csv.writer(f);w.writerow(['Chaîne','Groupe','Statut','Détail','ID','Échecs consécutifs','Origine'])
-        w.writerows((r['title'],r['group'],r['status'],r['detail'],r['id'],r['failures'],'Découverte FAST' if r.get('auto') else 'Sélection') for r in results)
+        w=csv.writer(f);w.writerow(['Chaîne','Groupe','Statut','Détail','ID','Échecs consécutifs','Origine','EPG vérifié','Test Montréal'])
+        w.writerows((r['title'],r['group'],r['status'],r['detail'],r['id'],r['failures'],'Découverte FAST' if r.get('auto') else 'Sélection','Oui' if r['id'] in guide_matches else 'Non confirmé',r.get('local','Non testé')) for r in results)
     from collections import Counter
     print(dict(Counter(r['status'] for r in results)))
     print(f'{len(verified)} chaînes dans BERNY-TV.m3u; {len(added)} découvertes / ajouts; {len(results)} candidates.')

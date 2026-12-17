@@ -34,3 +34,24 @@ class DiscoveryTests(unittest.TestCase):
   self.assertEqual(len(result),1)
   self.assertEqual(result[0]['title'],'Movie')
   self.assertEqual(discover(found,languages,[{'id':'Movie.us@HD'}]),[])
+
+class UltimateTests(unittest.TestCase):
+ def test_quality(self):
+  from build import size,advertised
+  self.assertGreater(size('1920x1080'),size('1280x720'))
+  self.assertEqual(size('Délai dépassé'),(0,0))
+  self.assertEqual(advertised('News (1080p)'),1080)
+ def test_epg_matches_and_freshness(self):
+  from build import epg_ids
+  from datetime import datetime,timezone,timedelta
+  future=(datetime.now(timezone.utc)+timedelta(hours=2)).strftime('%Y%m%d%H%M%S %z')
+  raw=f'<tv><channel id="a"/><channel id="b"/><programme channel="a" stop="{future}"/><programme channel="b" stop="20000101000000 +0000"/></tv>'.encode()
+  self.assertEqual(epg_ids(raw),{'a'})
+ def test_local_report(self):
+  from build import load_local_report,digest
+  from datetime import datetime,timezone,timedelta
+  with tempfile.TemporaryDirectory() as tmp:
+   p=Path(tmp)/'montreal-local.csv'
+   now=datetime.now(timezone.utc)
+   p.write_text('id,url_sha256,tested_utc,status,resolution\n'+f'a,{digest("https://example.com/a")},{now.isoformat()},OK,1920x1080\n'+f'b,x,{(now-timedelta(days=15)).isoformat()},OK,720x480\n')
+   self.assertEqual(len(load_local_report(p)),1)
