@@ -1,5 +1,5 @@
 ﻿Chaîne,Groupe,Statut,Détail,ID
-ICI Radio-Canada Montréal,01 Québec - Montréal,À tester au Canada,Région Canada; validation locale requise,IciRadioCanadaTele.ca@CBFTDT
+ICI Radio-Canada Montréal,01 Québec - Montréal,Confirmé localement,Lecture confirmée par utilisateur 2026-12-17,IciRadioCanadaTele.ca@CBFTDT
 TVA Montréal,01 Québec - Montréal,À tester au Canada,Région Canada; validation locale requise,TVA.ca@CFTMDT
 CBC Montréal,01 Québec - Montréal,À tester au Canada,Région Canada; validation locale requise,CBCTelevision.ca@CBMTDT
 ICI Radio-Canada Québec,01 Québec - Montréal,À tester au Canada,Région Canada; validation locale requise,IciRadioCanadaTele.ca@CBVTDT
@@ -14,6 +14,18 @@ franceinfo,03 Actualités - Français,OK,1280x720,Franceinfo.fr@SD
 Euronews Français,03 Actualités - Français,OK,428x240,EuronewsFrench.fr@SD
 LCP,03 Actualités - Français,Échec,Pas de vidéo décodable,LCP.fr@SD
 TV Monaco,03 Actualités - Français,OK,1920x1080,TVMonaco.mc@SD
+France 24 Français,03 Actualités - Français,OK,1920x1080,France24.fr@French
+Africanews Français,03 Actualités - Français,OK,428x240,AfricanewsFrench.fr@SD
+BFM TV,03 Actualités - Français,OK,960x540,BFMTV.fr@SD
+BFM 2,03 Actualités - Français,OK,1920x1080,BFM2.fr@HD
+RTS Info Suisse,03 Actualités - Français,Échec,Pas de vidéo décodable,RTSInfo.ch@SD
+Medi 1 TV Afrique,03 Actualités - Français,OK,426x240,Medi1TVAfrique.ma@SD
+Medi 1 TV Maghreb,03 Actualités - Français,OK,426x240,Medi1TVMaghreb.ma@SD
+Canal 9 Suisse,03 Actualités - Français,Échec,Pas de vidéo décodable,Canal9.ch@SD
+BX1 Bruxelles,03 Actualités - Français,Échec,Délai dépassé,BX1.be@SD
+Matélé Belgique,03 Actualités - Français,OK,1920x1080,Matele.be@SD
+Télé MB Belgique,03 Actualités - Français,Échec,Pas de vidéo décodable,TeleMB.be@SD
+RTB Burkina Faso,03 Actualités - Français,Échec,Pas de vidéo décodable,RTB.bf@SD
 DW English,04 News - English,Échec,Pas de vidéo décodable,DW.de@English
 ABC News Live 1,04 News - English,OK,1920x1080,ABCNewsLive1.us@SD
 CBS News New York,04 News - English,Échec,Pas de vidéo décodable,CBSNewsNewYork.us@SD
@@ -22,22 +34,54 @@ NBC News NOW,04 News - English,OK,768x432,NBCNewsNOW.us@SD
 Bloomberg Originals,04 News - English,OK,1280x720,BloombergOriginals.us@US
 CGTN English,04 News - English,OK,640x360,CGTN.cn@SD
 Arirang,04 News - English,OK,640x360,ArirangUN.kr@SD
+France 24 English,04 News - English,OK,1280x720,France24.fr@English
+Al Jazeera English,04 News - English,OK,1920x1080,AlJazeera.qa@English
+Africanews English,04 News - English,OK,428x240,AfricanewsEnglish.fr@SD
+NHK World Japan,04 News - English,OK,1920x1080,NHKWorldJapan.jp@SD
+ABC News Australia,04 News - English,OK,1280x720,ABCNews.au@Sydney
+Scripps News,04 News - English,OK,384x216,ScrippsNews.us@SD
+CNN Headlines,04 News - English,Échec,Pas de vidéo décodable,CNNHeadlines.us@SD
+CNN News 18 India,04 News - English,OK,320x180,CNNNews18.in@SD
+India Today,04 News - English,OK,384x216,IndiaToday.in@SD
+NDTV 24x7,04 News - English,OK,640x360,NDTV.in@SD
+NDTV Profit,04 News - English,OK,1920x1080,NDTVProfit.in@SD
+GB News,04 News - English,Échec,Pas de vidéo décodable,GBNews.uk@SD
+United Nations Web TV,04 News - English,OK,1920x1080,UNWebTV.us@SD
+Newsmax 2,04 News - English,OK,640x360,Newsmax2.us@SD
+TeleSUR English,04 News - English,OK,1920x1080,Telesur.ve@EnglishHD
 France 24 Español,05 Español - Noticias y cultura,OK,1920x1080,France24.fr@Spanish
-DW Español,05 Español - Noticias y cultura,Échec,Pas de vidéo décodable,DW.de@Espanol
+DW Español,05 Español - Noticias y cultura,Échec,Délai dépassé,DW.de@Espanol
 RTVE Canal 24 Horas,05 Español - Noticias y cultura,OK,1280x720,24Horas.es@SD
 TVE Internacional América,05 Español - Noticias y cultura,OK,1920x1080,TVEInternacionalAmerica.es@HD
 Canal 26 Argentina,05 Español - Noticias y cultura,OK,1920x1080,Canal26.ar@SD
 CGTN Español,05 Español - Noticias y cultura,OK,1920x1080,CGTNSpanish.cn@SD
 Canal Once México,05 Español - Noticias y cultura,OK,1920x1080,CanalOnce.mx@HD
 Canal 22 México,05 Español - Noticias y cultura,OK,1920x1080,Canal22Nacional.mx@SD
-T13 Chile,05 Español - Noticias y cultura,Échec,Délai dépassé,T13EnVivo.cl@SD
+T13 Chile,05 Español - Noticias y cultura,Échec,Pas de vidéo décodable,T13EnVivo.cl@SD
 Canal Parlamento España,05 Español - Noticias y cultura,OK,640x360,CanalParlamento.es@SD
+CNN en Español (FAST),05 Español - Noticias y cultura,OK,640x360,CNNenEspanol.us@SD
+Telemundo Al Día,05 Español - Noticias y cultura,Échec,Pas de vidéo décodable,TelemundoAlDia.us@HD
+ADN40 México,05 Español - Noticias y cultura,OK,854x480,ADN40.mx@SD
+Imagen TV México,05 Español - Noticias y cultura,OK,1280x720,ImagenTV.mx@SD
+teleSUR Español,05 Español - Noticias y cultura,OK,1920x1080,Telesur.ve@HD
+Canal Sur Noticias,05 Español - Noticias y cultura,OK,1280x720,CanalSurNoticias.es@SD
 CGTN Documentary,06 Documentaires - Culture,OK,640x360,CGTNDocumentary.cn@SD
 WildEarth,06 Documentaires - Culture,OK,640x360,WildEarth.za@SD
 Nature Time Français,06 Documentaires - Culture,OK,640x360,NatureTime.ca@France
 INWILD,06 Documentaires - Culture,Échec,Pas de vidéo décodable,INWILD.nl@SD
 TV5MONDE Chefs,06 Documentaires - Culture,OK,1920x1080,TV5MONDEChefs.fr@SD
 Total Crime,06 Documentaires - Culture,Échec,Pas de vidéo décodable,TotalCrime.ca@CA
+Autentic History,06 Documentaires - Culture,OK,640x360,AutenticHistory.de@SD
+Autentic Travel,06 Documentaires - Culture,OK,640x360,AutenticTravel.de@SD
+Documentary+,06 Documentaires - Culture,OK,1920x1080,DocumentaryPlus.us@US
+PBS Nature,06 Documentaires - Culture,OK,640x360,PBSNature.us@SD
+PBS Travel,06 Documentaires - Culture,OK,640x360,PBSTravel.us@SD
+CNA Originals,06 Documentaires - Culture,OK,640x360,CNAOriginals.sg@SD
+CNN Originals,06 Documentaires - Culture,Échec,Pas de vidéo décodable,CNNOriginals.us@SD
+Space Science Now,06 Documentaires - Culture,Échec,Pas de vidéo décodable,SpaceScienceNow.us@SD
+Space Live,06 Documentaires - Culture,OK,1920x1080,SpaceLivepoweredbysen.uk@SD
+WaterBear,06 Documentaires - Culture,Échec,Pas de vidéo décodable,WaterBear.ch@SD
+Nature Time Español,06 Documentaires - Culture,Échec,Pas de vidéo décodable,NatureTime.ca@ES
 Qello Concerts,07 Musique - Concerts,OK,640x360,QelloConcertsbyStingray.ca@SD
 Stingray Classic Rock,07 Musique - Concerts,OK,768x432,StingrayClassicRock.ca@SD
 Stingray DJAZZ,07 Musique - Concerts,OK,640x360,StingrayDJAZZ.ca@SD
@@ -50,7 +94,70 @@ Stingray 80s,07 Musique - Concerts,OK,768x432,StingrayEverything80s.ca@SD
 Stingray 70s,07 Musique - Concerts,OK,768x432,StingrayFlashback70s.ca@SD
 Stingray Movie Music,07 Musique - Concerts,OK,640x360,MovieMusicbyStingray.ca@HD
 Stingray Karaoke,07 Musique - Concerts,OK,640x360,StingrayKaraoke.ca@SD
+Vevo Retro Rock,07 Musique - Concerts,Échec,Délai dépassé,VevoRetroRock.us@SD
+Vevo 70s,07 Musique - Concerts,Échec,Délai dépassé,Vevo70s.us@SD
+Vevo 80s,07 Musique - Concerts,Échec,Délai dépassé,Vevo80s.us@SD
+Vevo 90s,07 Musique - Concerts,Échec,Délai dépassé,Vevo90s.us@SD
+Vevo 2000s,07 Musique - Concerts,Échec,Délai dépassé,Vevo2K.us@SD
+Vevo R&B,07 Musique - Concerts,Échec,Délai dépassé,VevoRB.us@SD
+Vevo Hip Hop,07 Musique - Concerts,Échec,Délai dépassé,VevoHipHop.us@SD
+Vevo Latino,07 Musique - Concerts,OK,640x360,VevoLatino.us@SD
+Vevo Pop France,07 Musique - Concerts,Échec,Pas de vidéo décodable,VevoPop.us@SD
+Clubbing TV France,07 Musique - Concerts,Échec,Pas de vidéo décodable,ClubbingTV.us@France
+Trace Urban,07 Musique - Concerts,OK,640x360,TraceUrban.fr@SD
 FIFA+,08 Sports,OK,640x360,FIFAPlus.uk@UnitedStates
 FIFA+ Français,08 Sports,OK,640x360,FIFAPlus.uk@French
 Red Bull TV,08 Sports,OK,1280x720,RedBullTV.at@US
+FIFA+ Español,08 Sports,OK,384x216,FIFAPlus.uk@HispanicAmerica
+FIFA+ Women,08 Sports,OK,640x360,FIFAPlusWomen.uk@English
+Red Bull TV Español,08 Sports,OK,1920x1080,RedBullTV.at@ES
+FUEL TV,08 Sports,OK,426x240,FUELTV.pt@US
+Outside TV,08 Sports,OK,426x240,OutsideTV.us@SD
+SportsGrid,08 Sports,OK,720x404,SportsGrid.us@SD
+Billiard TV,08 Sports,OK,1280x720,BilliardTV.us@SD
+Motorvision,08 Sports,OK,1920x1080,Motorvision.de@SD
 Kidoodle TV,09 Jeunesse,Échec,Délai dépassé,KidoodleTV.ca@SD
+PBS Kids,09 Jeunesse,OK,1280x720,PBSKids.us@SD
+France 2,10 Télévision - Français,OK,960x540,France2.fr@SD
+France 3,10 Télévision - Français,OK,1280x720,France3.fr@National
+France 4,10 Télévision - Français,OK,960x540,France4.fr@SD
+France 5,10 Télévision - Français,OK,960x540,France5.fr@SD
+TV5MONDE France-Europe,10 Télévision - Français,OK,960x540,TV5MondeFranceBelgiumSwitzerlandMonaco.fr@SD
+RMC Découverte,10 Télévision - Français,OK,1920x1080,RMCDecouverte.fr@SD
+RMC Story,10 Télévision - Français,OK,1920x1080,RMCStory.fr@SD
+RMC Life,10 Télévision - Français,OK,1920x1080,RMCLife.fr@SD
+LCI,10 Télévision - Français,OK,960x540,LCI.fr@SD
+TVR Bretagne,10 Télévision - Français,Échec,Pas de vidéo décodable,TVR.fr@SD
+TV78,10 Télévision - Français,Échec,Pas de vidéo décodable,TV78.fr@SD
+Telemadrid Internacional,11 Televisión - Español,OK,640x360,TelemadridINT.es@SD
+Canal Sur Andalucía,11 Televisión - Español,OK,1920x1080,CanalSurAndalucia.es@SD
+Canal Extremadura,11 Televisión - Español,OK,1280x720,CanalExtremadura.es@SD
+Televisión Canaria,11 Televisión - Español,OK,1920x1080,TelevisionCanaria.es@SD
+RTVE La 2,11 Televisión - Español,Échec,Délai dépassé,La2.es@SD
+Canal 44 México,11 Televisión - Español,OK,1280x720,Canal44.mx@SD
+Color Visión Dominicana,11 Televisión - Español,OK,1920x1080,ColorVision.do@SD
+Telemicro Dominicana,11 Televisión - Español,OK,1920x1080,Telemicro.do@HD
+TeleAntillas Dominicana,11 Televisión - Español,Échec,Pas de vidéo décodable,TeleAntillas.do@SD
+RCN Novelas,11 Televisión - Español,OK,1920x1080,RCNNovelas.co@SD
+BBC Food,12 Cuisine - Voyages,OK,1920x1080,BBCFood.us@SD
+Bon Appétit,12 Cuisine - Voyages,OK,640x360,bonappetit.us@SD
+Tastemade,12 Cuisine - Voyages,Échec,Pas de vidéo décodable,Tastemade.us@US
+Tastemade en Español,12 Cuisine - Voyages,Échec,Pas de vidéo décodable,TastemadeenEspanol.us@SD
+Tastemade Travel,12 Cuisine - Voyages,OK,640x360,TastemadeTravel.us@SD
+Ciné Nanar,13 Cinéma - Français,OK,1920x1080,CineNanar.fr@SD
+Ciné Western,13 Cinéma - Français,Échec,Pas de vidéo décodable,CineWestern.fr@SD
+Sony One Blacklist,13 Cinéma - Français,OK,1920x1080,SonyOneBlacklist.fr@HD
+Sony One Favoris,13 Cinéma - Français,OK,1920x1080,SonyOneFavoris.fr@HD
+Sony One Action,13 Cinéma - Français,OK,1920x1080,SonyOneHitsAction.fr@HD
+Sony One Comédie,13 Cinéma - Français,OK,1920x1080,SonyOneHitsComedie.fr@HD
+DUST Science Fiction,14 Movies - English,OK,1920x1080,DUST.us@SD
+Gravitas Movies,14 Movies - English,OK,640x360,GravitasMovies.us@SD
+Hallmark Movies & More,14 Movies - English,Échec,Pas de vidéo décodable,HallmarkMoviesMore.us@SD
+Maverick Black Cinema,14 Movies - English,OK,640x360,MaverickBlackCinema.us@SD
+MovieSphere,14 Movies - English,OK,1920x1080,MovieSphere.us@US
+Shout! Factory TV,14 Movies - English,OK,640x360,ShoutFactoryTV.us@SD
+The Asylum,14 Movies - English,OK,1920x1080,TheAsylum.us@US
+BBC Drama Español,15 Cine - Español,OK,640x360,BBCDrama.uk@Spain
+Cine Romántico,15 Cine - Español,Échec,Pas de vidéo décodable,CineRomantico.us@SD
+Cine Friki,15 Cine - Español,OK,640x360,CineFriki.es@SD
+Cine Western Español,15 Cine - Español,OK,640x360,CineWestern.es@SD
