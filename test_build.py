@@ -13,3 +13,24 @@ class PlaylistTests(unittest.TestCase):
    self.assertEqual(list(parse(p.read_text()))[0]['id'],'test')
    self.assertIn('group-title="01 Québec"',p.read_text())
 if __name__=='__main__':unittest.main()
+
+class DiscoveryTests(unittest.TestCase):
+ def test_hosts_and_categories(self):
+  from build import fast_host,eligible,auto_group
+  self.assertTrue(fast_host('https://abc.playouts.now.amagi.tv/a.m3u8'))
+  self.assertFalse(fast_host('https://amagi.tv.evil.example/a'))
+  self.assertFalse(fast_host('https://123.cloudfront.net/a'))
+  self.assertFalse(eligible({'url':'https://abc.amagi.tv/a','name':'Film [Geo-blocked]'}))
+  self.assertEqual(auto_group('Movies','fra'),'13 Cinéma - Français')
+  self.assertEqual(auto_group('Series','spa'),'18 Series - Español')
+  self.assertIsNone(auto_group('Adult;Movies','eng'))
+  self.assertIsNone(auto_group('General','eng'))
+ def test_discovery_dedup_and_curated(self):
+  from build import discover
+  stream=dict(id='Movie.us@SD',name='Movie (1080p)',url='https://a.amagi.tv/a',genre='Movies',logo='')
+  found={stream['id']:{stream['url']:stream}}
+  languages={'fra':set(),'eng':{stream['id']},'spa':{stream['id']}}
+  result=discover(found,languages,[])
+  self.assertEqual(len(result),1)
+  self.assertEqual(result[0]['title'],'Movie')
+  self.assertEqual(discover(found,languages,[{'id':'Movie.us@HD'}]),[])
