@@ -21,6 +21,7 @@
       "tvalive-dai01.akamaized.net"
     ],
     "regional": true,
+    "local_confirmed": "2026-12-17",
     "direct": [
       "https://tvalive-dai01.akamaized.net/Content/HLS/Live/channel(575b93c5-be31-ee34-6285-14620fd14048)/index.m3u8"
     ],
