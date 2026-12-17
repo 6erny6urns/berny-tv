@@ -1,0 +1,497 @@
+[
+  {
+    "id": "IciRadioCanadaTele.ca@CBFTDT",
+    "title": "ICI Radio-Canada Montréal",
+    "group": "01 Québec - Montréal",
+    "hosts": [
+      "rcavlive-dai.akamaized.net"
+    ],
+    "regional": true
+  },
+  {
+    "id": "TVA.ca@CFTMDT",
+    "title": "TVA Montréal",
+    "group": "01 Québec - Montréal",
+    "hosts": [
+      "tvalive-dai01.akamaized.net"
+    ],
+    "regional": true
+  },
+  {
+    "id": "CBCTelevision.ca@CBMTDT",
+    "title": "CBC Montréal",
+    "group": "01 Québec - Montréal",
+    "hosts": [
+      "cbcrclinear-tor.akamaized.net"
+    ],
+    "regional": true
+  },
+  {
+    "id": "IciRadioCanadaTele.ca@CBVTDT",
+    "title": "ICI Radio-Canada Québec",
+    "group": "01 Québec - Montréal",
+    "hosts": [
+      "rcavlive.akamaized.net"
+    ],
+    "regional": true
+  },
+  {
+    "id": "Savoirmedia.ca@CFTUDT",
+    "title": "Savoir média",
+    "group": "01 Québec - Montréal",
+    "hosts": [
+      "hls.savoir.media"
+    ],
+    "regional": false
+  },
+  {
+    "id": "CityNewsToronto.ca@SD",
+    "title": "CityNews Toronto",
+    "group": "02 Canada - English",
+    "hosts": [
+      "citynewsregional.akamaized.net"
+    ],
+    "regional": false
+  },
+  {
+    "id": "CityNewsVancouver.ca@SD",
+    "title": "CityNews Vancouver",
+    "group": "02 Canada - English",
+    "hosts": [
+      "citynewsregional.akamaized.net"
+    ],
+    "regional": false
+  },
+  {
+    "id": "CityNewsCalgary.ca@SD",
+    "title": "CityNews Calgary",
+    "group": "02 Canada - English",
+    "hosts": [
+      "citynewsregional.akamaized.net"
+    ],
+    "regional": false
+  },
+  {
+    "id": "CPACEnglish.ca@SD",
+    "title": "CPAC English",
+    "group": "02 Canada - English",
+    "hosts": [
+      "d7z3qjdsxbwoq.cloudfront.net"
+    ],
+    "regional": false
+  },
+  {
+    "id": "CBCNewsNetwork.ca@SD",
+    "title": "CBC News (flux Roku)",
+    "group": "02 Canada - English",
+    "hosts": [
+      "aka-live1050.delivery.roku.com"
+    ],
+    "regional": false
+  },
+  {
+    "id": "CGTNFrench.cn@SD",
+    "title": "CGTN Français",
+    "group": "03 Actualités - Français",
+    "hosts": [
+      "francais-liveali.cgtn.com"
+    ],
+    "regional": false
+  },
+  {
+    "id": "Franceinfo.fr@SD",
+    "title": "franceinfo",
+    "group": "03 Actualités - Français",
+    "hosts": [
+      "r.eu.cdn-redge.media"
+    ],
+    "regional": false
+  },
+  {
+    "id": "EuronewsFrench.fr@SD",
+    "title": "Euronews Français",
+    "group": "03 Actualités - Français",
+    "hosts": [
+      "2f6c5bf4.wurl.com"
+    ],
+    "regional": false
+  },
+  {
+    "id": "LCP.fr@SD",
+    "title": "LCP",
+    "group": "03 Actualités - Français",
+    "hosts": [
+      "n-5-2.eu.cdn-redge.media"
+    ],
+    "regional": false
+  },
+  {
+    "id": "TVMonaco.mc@SD",
+    "title": "TV Monaco",
+    "group": "03 Actualités - Français",
+    "hosts": [
+      "production-fast-mcrtv.content.okast.tv"
+    ],
+    "regional": false
+  },
+  {
+    "id": "DW.de@English",
+    "title": "DW English",
+    "group": "04 News - English",
+    "hosts": [
+      "amg01644-amg01644c1-amgplt0343.playout.now3.amagi.tv"
+    ],
+    "regional": false
+  },
+  {
+    "id": "ABCNewsLive1.us@SD",
+    "title": "ABC News Live 1",
+    "group": "04 News - English",
+    "hosts": [
+      "abcnews-livestreams.akamaized.net"
+    ],
+    "regional": false
+  },
+  {
+    "id": "CBSNewsNewYork.us@SD",
+    "title": "CBS News New York",
+    "group": "04 News - English",
+    "hosts": [
+      "cbsn-ny.cbsnstream.cbsnews.com"
+    ],
+    "regional": false
+  },
+  {
+    "id": "CBSNewsBoston.us@SD",
+    "title": "CBS News Boston",
+    "group": "04 News - English",
+    "hosts": [
+      "cbsn-bos.cbsnstream.cbsnews.com"
+    ],
+    "regional": false
+  },
+  {
+    "id": "NBCNewsNOW.us@SD",
+    "title": "NBC News NOW",
+    "group": "04 News - English",
+    "hosts": [
+      "d1si3n1st4nkgb.cloudfront.net"
+    ],
+    "regional": false
+  },
+  {
+    "id": "BloombergOriginals.us@US",
+    "title": "Bloomberg Originals",
+    "group": "04 News - English",
+    "hosts": [
+      "bloomberg.com"
+    ],
+    "regional": false
+  },
+  {
+    "id": "CGTN.cn@SD",
+    "title": "CGTN English",
+    "group": "04 News - English",
+    "hosts": [
+      "amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv"
+    ],
+    "regional": false
+  },
+  {
+    "id": "ArirangUN.kr@SD",
+    "title": "Arirang",
+    "group": "04 News - English",
+    "hosts": [
+      "amdlive-ch02-ctnd-com.akamaized.net"
+    ],
+    "regional": false
+  },
+  {
+    "id": "France24.fr@Spanish",
+    "title": "France 24 Español",
+    "group": "05 Español - Noticias y cultura",
+    "hosts": [
+      "live.france24.com"
+    ],
+    "regional": false
+  },
+  {
+    "id": "DW.de@Espanol",
+    "title": "DW Español",
+    "group": "05 Español - Noticias y cultura",
+    "hosts": [
+      "dwamdstream104.akamaized.net"
+    ],
+    "regional": false
+  },
+  {
+    "id": "24Horas.es@SD",
+    "title": "RTVE Canal 24 Horas",
+    "group": "05 Español - Noticias y cultura",
+    "hosts": [
+      "rtvelivestream.rtve.es"
+    ],
+    "regional": false
+  },
+  {
+    "id": "TVEInternacionalAmerica.es@HD",
+    "title": "TVE Internacional América",
+    "group": "05 Español - Noticias y cultura",
+    "hosts": [
+      "rtvelivestream-rtveplayplus.rtve.es"
+    ],
+    "regional": false
+  },
+  {
+    "id": "Canal26.ar@SD",
+    "title": "Canal 26 Argentina",
+    "group": "05 Español - Noticias y cultura",
+    "hosts": [
+      "stream-gtlc.telecentro.net.ar"
+    ],
+    "regional": false
+  },
+  {
+    "id": "CGTNSpanish.cn@SD",
+    "title": "CGTN Español",
+    "group": "05 Español - Noticias y cultura",
+    "hosts": [
+      "espanol-liveali.cgtn.com"
+    ],
+    "regional": false
+  },
+  {
+    "id": "CanalOnce.mx@HD",
+    "title": "Canal Once México",
+    "group": "05 Español - Noticias y cultura",
+    "hosts": [
+      "vivo.canaloncelive.tv"
+    ],
+    "regional": false
+  },
+  {
+    "id": "Canal22Nacional.mx@SD",
+    "title": "Canal 22 México",
+    "group": "05 Español - Noticias y cultura",
+    "hosts": [
+      "5fc584f3f19c9.streamlock.net"
+    ],
+    "regional": false
+  },
+  {
+    "id": "T13EnVivo.cl@SD",
+    "title": "T13 Chile",
+    "group": "05 Español - Noticias y cultura",
+    "hosts": [
+      "redirector.dps.live"
+    ],
+    "regional": false
+  },
+  {
+    "id": "CanalParlamento.es@SD",
+    "title": "Canal Parlamento España",
+    "group": "05 Español - Noticias y cultura",
+    "hosts": [
+      "congresodirecto.akamaized.net"
+    ],
+    "regional": false
+  },
+  {
+    "id": "CGTNDocumentary.cn@SD",
+    "title": "CGTN Documentary",
+    "group": "06 Documentaires - Culture",
+    "hosts": [
+      "amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv"
+    ],
+    "regional": false
+  },
+  {
+    "id": "WildEarth.za@SD",
+    "title": "WildEarth",
+    "group": "06 Documentaires - Culture",
+    "hosts": [
+      "dqga3jatxofgx.cloudfront.net"
+    ],
+    "regional": false
+  },
+  {
+    "id": "NatureTime.ca@France",
+    "title": "Nature Time Français",
+    "group": "06 Documentaires - Culture",
+    "hosts": [
+      "bamusa-naturetime-emea-fra-rakuten.amagi.tv"
+    ],
+    "regional": false
+  },
+  {
+    "id": "INWILD.nl@SD",
+    "title": "INWILD",
+    "group": "06 Documentaires - Culture",
+    "hosts": [
+      "amg00861-terninternation-inwild-samsunguk-w5wic.amagi.tv"
+    ],
+    "regional": false
+  },
+  {
+    "id": "TV5MONDEChefs.fr@SD",
+    "title": "TV5MONDE Chefs",
+    "group": "06 Documentaires - Culture",
+    "hosts": [
+      "tvf-tv5ch.otteravision.com"
+    ],
+    "regional": false
+  },
+  {
+    "id": "TotalCrime.ca@CA",
+    "title": "Total Crime",
+    "group": "06 Documentaires - Culture",
+    "hosts": [
+      "aegis-cloudfront-1.tubi.video"
+    ],
+    "regional": false
+  },
+  {
+    "id": "QelloConcertsbyStingray.ca@SD",
+    "title": "Qello Concerts",
+    "group": "07 Musique - Concerts",
+    "hosts": [
+      "lotus.stingray.com"
+    ],
+    "regional": false
+  },
+  {
+    "id": "StingrayClassicRock.ca@SD",
+    "title": "Stingray Classic Rock",
+    "group": "07 Musique - Concerts",
+    "hosts": [
+      "lotus.stingray.com"
+    ],
+    "regional": false
+  },
+  {
+    "id": "StingrayDJAZZ.ca@SD",
+    "title": "Stingray DJAZZ",
+    "group": "07 Musique - Concerts",
+    "hosts": [
+      "lotus.stingray.com"
+    ],
+    "regional": false
+  },
+  {
+    "id": "StingrayClassica.ca@SD",
+    "title": "Stingray Classica",
+    "group": "07 Musique - Concerts",
+    "hosts": [
+      "lotus.stingray.com"
+    ],
+    "regional": false
+  },
+  {
+    "id": "StingraySmoothJazz.ca@SD",
+    "title": "Stingray Smooth Jazz",
+    "group": "07 Musique - Concerts",
+    "hosts": [
+      "lotus.stingray.com"
+    ],
+    "regional": false
+  },
+  {
+    "id": "StingrayRockAlternative.ca@SD",
+    "title": "Stingray Rock Alternative",
+    "group": "07 Musique - Concerts",
+    "hosts": [
+      "lotus.stingray.com"
+    ],
+    "regional": false
+  },
+  {
+    "id": "StingrayRomanceLatino.ca@SD",
+    "title": "Stingray Romance Latino",
+    "group": "07 Musique - Concerts",
+    "hosts": [
+      "lotus.stingray.com"
+    ],
+    "regional": false
+  },
+  {
+    "id": "StingrayTodaysLatinPop.ca@SD",
+    "title": "Stingray Latin Pop",
+    "group": "07 Musique - Concerts",
+    "hosts": [
+      "lotus.stingray.com"
+    ],
+    "regional": false
+  },
+  {
+    "id": "StingrayEverything80s.ca@SD",
+    "title": "Stingray 80s",
+    "group": "07 Musique - Concerts",
+    "hosts": [
+      "lotus.stingray.com"
+    ],
+    "regional": false
+  },
+  {
+    "id": "StingrayFlashback70s.ca@SD",
+    "title": "Stingray 70s",
+    "group": "07 Musique - Concerts",
+    "hosts": [
+      "lotus.stingray.com"
+    ],
+    "regional": false
+  },
+  {
+    "id": "MovieMusicbyStingray.ca@HD",
+    "title": "Stingray Movie Music",
+    "group": "07 Musique - Concerts",
+    "hosts": [
+      "lotus.stingray.com"
+    ],
+    "regional": false
+  },
+  {
+    "id": "StingrayKaraoke.ca@SD",
+    "title": "Stingray Karaoke",
+    "group": "07 Musique - Concerts",
+    "hosts": [
+      "lotus.stingray.com"
+    ],
+    "regional": false
+  },
+  {
+    "id": "FIFAPlus.uk@UnitedStates",
+    "title": "FIFA+",
+    "group": "08 Sports",
+    "hosts": [
+      "d2w9q46ikgrcwx.cloudfront.net"
+    ],
+    "regional": false
+  },
+  {
+    "id": "FIFAPlus.uk@French",
+    "title": "FIFA+ Français",
+    "group": "08 Sports",
+    "hosts": [
+      "37b4c228.wurl.com"
+    ],
+    "regional": false
+  },
+  {
+    "id": "RedBullTV.at@US",
+    "title": "Red Bull TV",
+    "group": "08 Sports",
+    "hosts": [
+      "0b73ace69ebb45eaa249bb87837cb958.mediatailor.us-west-2.amazonaws.com"
+    ],
+    "regional": false
+  },
+  {
+    "id": "KidoodleTV.ca@SD",
+    "title": "Kidoodle TV",
+    "group": "09 Jeunesse",
+    "hosts": [
+      "amg07653-apmc-amg07653c9-samsung-us-8740.playouts.now.amagi.tv"
+    ],
+    "regional": false
+  }
+]

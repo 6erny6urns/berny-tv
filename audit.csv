@@ -1,0 +1,56 @@
+﻿Chaîne,Groupe,Statut,Détail,ID
+ICI Radio-Canada Montréal,01 Québec - Montréal,À tester au Canada,Région Canada; validation locale requise,IciRadioCanadaTele.ca@CBFTDT
+TVA Montréal,01 Québec - Montréal,À tester au Canada,Région Canada; validation locale requise,TVA.ca@CFTMDT
+CBC Montréal,01 Québec - Montréal,À tester au Canada,Région Canada; validation locale requise,CBCTelevision.ca@CBMTDT
+ICI Radio-Canada Québec,01 Québec - Montréal,À tester au Canada,Région Canada; validation locale requise,IciRadioCanadaTele.ca@CBVTDT
+Savoir média,01 Québec - Montréal,OK,640x360,Savoirmedia.ca@CFTUDT
+CityNews Toronto,02 Canada - English,Échec,Délai dépassé,CityNewsToronto.ca@SD
+CityNews Vancouver,02 Canada - English,Échec,Délai dépassé,CityNewsVancouver.ca@SD
+CityNews Calgary,02 Canada - English,Échec,Délai dépassé,CityNewsCalgary.ca@SD
+CPAC English,02 Canada - English,Échec,Pas de vidéo décodable,CPACEnglish.ca@SD
+CBC News (flux Roku),02 Canada - English,Échec,Délai dépassé,CBCNewsNetwork.ca@SD
+CGTN Français,03 Actualités - Français,OK,1920x1080,CGTNFrench.cn@SD
+franceinfo,03 Actualités - Français,Échec,Délai dépassé,Franceinfo.fr@SD
+Euronews Français,03 Actualités - Français,Échec,Délai dépassé,EuronewsFrench.fr@SD
+LCP,03 Actualités - Français,Échec,Délai dépassé,LCP.fr@SD
+TV Monaco,03 Actualités - Français,Échec,Délai dépassé,TVMonaco.mc@SD
+DW English,04 News - English,Échec,Pas de vidéo décodable,DW.de@English
+ABC News Live 1,04 News - English,Échec,Délai dépassé,ABCNewsLive1.us@SD
+CBS News New York,04 News - English,Échec,Pas de vidéo décodable,CBSNewsNewYork.us@SD
+CBS News Boston,04 News - English,Échec,Pas de vidéo décodable,CBSNewsBoston.us@SD
+NBC News NOW,04 News - English,Échec,Délai dépassé,NBCNewsNOW.us@SD
+Bloomberg Originals,04 News - English,Échec,Délai dépassé,BloombergOriginals.us@US
+CGTN English,04 News - English,Échec,Délai dépassé,CGTN.cn@SD
+Arirang,04 News - English,Échec,Délai dépassé,ArirangUN.kr@SD
+France 24 Español,05 Español - Noticias y cultura,OK,1920x1080,France24.fr@Spanish
+DW Español,05 Español - Noticias y cultura,Échec,Délai dépassé,DW.de@Espanol
+RTVE Canal 24 Horas,05 Español - Noticias y cultura,Échec,Délai dépassé,24Horas.es@SD
+TVE Internacional América,05 Español - Noticias y cultura,OK,1920x1080,TVEInternacionalAmerica.es@HD
+Canal 26 Argentina,05 Español - Noticias y cultura,OK,1920x1080,Canal26.ar@SD
+CGTN Español,05 Español - Noticias y cultura,OK,1920x1080,CGTNSpanish.cn@SD
+Canal Once México,05 Español - Noticias y cultura,OK,1920x1080,CanalOnce.mx@HD
+Canal 22 México,05 Español - Noticias y cultura,Échec,Délai dépassé,Canal22Nacional.mx@SD
+T13 Chile,05 Español - Noticias y cultura,Échec,Délai dépassé,T13EnVivo.cl@SD
+Canal Parlamento España,05 Español - Noticias y cultura,Échec,Délai dépassé,CanalParlamento.es@SD
+CGTN Documentary,06 Documentaires - Culture,Échec,Délai dépassé,CGTNDocumentary.cn@SD
+WildEarth,06 Documentaires - Culture,Échec,Délai dépassé,WildEarth.za@SD
+Nature Time Français,06 Documentaires - Culture,Échec,Délai dépassé,NatureTime.ca@France
+INWILD,06 Documentaires - Culture,Échec,Pas de vidéo décodable,INWILD.nl@SD
+TV5MONDE Chefs,06 Documentaires - Culture,Échec,Délai dépassé,TV5MONDEChefs.fr@SD
+Total Crime,06 Documentaires - Culture,Échec,Pas de vidéo décodable,TotalCrime.ca@CA
+Qello Concerts,07 Musique - Concerts,Échec,Délai dépassé,QelloConcertsbyStingray.ca@SD
+Stingray Classic Rock,07 Musique - Concerts,Échec,Délai dépassé,StingrayClassicRock.ca@SD
+Stingray DJAZZ,07 Musique - Concerts,Échec,Délai dépassé,StingrayDJAZZ.ca@SD
+Stingray Classica,07 Musique - Concerts,Échec,Délai dépassé,StingrayClassica.ca@SD
+Stingray Smooth Jazz,07 Musique - Concerts,Échec,Délai dépassé,StingraySmoothJazz.ca@SD
+Stingray Rock Alternative,07 Musique - Concerts,OK,768x432,StingrayRockAlternative.ca@SD
+Stingray Romance Latino,07 Musique - Concerts,OK,768x432,StingrayRomanceLatino.ca@SD
+Stingray Latin Pop,07 Musique - Concerts,Échec,Délai dépassé,StingrayTodaysLatinPop.ca@SD
+Stingray 80s,07 Musique - Concerts,OK,768x432,StingrayEverything80s.ca@SD
+Stingray 70s,07 Musique - Concerts,OK,768x432,StingrayFlashback70s.ca@SD
+Stingray Movie Music,07 Musique - Concerts,Échec,Délai dépassé,MovieMusicbyStingray.ca@HD
+Stingray Karaoke,07 Musique - Concerts,Échec,Délai dépassé,StingrayKaraoke.ca@SD
+FIFA+,08 Sports,Échec,Délai dépassé,FIFAPlus.uk@UnitedStates
+FIFA+ Français,08 Sports,Échec,Délai dépassé,FIFAPlus.uk@French
+Red Bull TV,08 Sports,Échec,Délai dépassé,RedBullTV.at@US
+Kidoodle TV,09 Jeunesse,Échec,Délai dépassé,KidoodleTV.ca@SD
