@@ -63,7 +63,7 @@ class FluxoraTests(unittest.TestCase):
   entries[0]['status']='Panne temporaire'
   choices={'00 Favoris (Français)':[dict(id=str(i),location='Paris, France') for i in range(30)]}
   main,fav=favorite_groups(entries,choices)
-  self.assertEqual(len(main),30)
+  self.assertEqual(len(main),55)
   self.assertEqual(len({r['id'] for r in main}),30)
   self.assertEqual(len(fav),25)
   self.assertEqual(main[0]['id'],'1')
@@ -99,8 +99,8 @@ class DisplayGroupTests(unittest.TestCase):
   self.assertEqual(display_group(dict(group='10 Télévision - Français',id='6ter.fr@SD')),'03 France')
   self.assertEqual(display_group(dict(group='10 Télévision - Français',id='RTS.ch@SD')),'04 Francophonie mondiale')
   self.assertEqual(display_group(dict(group='01 Québec - FAST français')),'01 Québec')
-  self.assertEqual(display_group(dict(group='16 Séries - Français')),'08 Cinéma et séries (Français)')
-  self.assertGreater(group_rank(dict(group='100 Chaînes à tester')),group_rank(dict(group='15 Jeunesse')))
+  self.assertEqual(display_group(dict(group='16 Séries - Français')),'08 Cinéma et séries')
+  self.assertGreater(group_rank(dict(group='100 Chaînes à tester')),group_rank(dict(group='13 Jeunesse')))
 
 
 class MultiSourceTests(unittest.TestCase):
@@ -121,3 +121,14 @@ class MultiSourceTests(unittest.TestCase):
   found={}
   self.assertEqual(merge_tdt('',found,[c]),1)
   self.assertEqual(found[c['id']]['https://valid.example/main.m3u8']['source'],'TDTChannels (catalogue)')
+
+class FreeTVTests(unittest.TestCase):
+ def test_reviewed_alternatives_only(self):
+  from build import merge_free_tv
+  c=dict(id='Foo.ca@SD',title='Foo',group='02 Canada',hosts=['approved.example'])
+  body='#EXTM3U\n#EXTINF:-1 tvg-id="Foo.ca",Foo\nhttps://approved.example/a.m3u8\n#EXTINF:-1 tvg-id="Foo.ca",Foo\nhttps://unreviewed.example/a.m3u8\n#EXTINF:-1 tvg-id="6ter.fr",6ter\nhttps://unreviewed.example/6ter.m3u8\n'
+  found={}
+  n,review=merge_free_tv(body,found,[c])
+  self.assertEqual(n,1)
+  self.assertEqual(list(found['Foo.ca@SD']),['https://approved.example/a.m3u8'])
+  self.assertEqual(review[0][0],'6ter')

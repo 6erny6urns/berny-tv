@@ -8,6 +8,8 @@ from urllib.request import urlopen, Request
 BASE=Path(__file__).resolve().parent
 SOURCES=['cities/camtr','subdivisions/ca-qc','countries/ca','languages/fra','languages/eng','languages/spa']
 TDT_URL='https://www.tdtchannels.com/lists/tv.m3u8'
+FREE_TV_URL='https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8'
+MAX_CANDIDATES=6
 def load(source, cached):
     if cached:
         return (Path(cached)/(source.split('/')[-1]+'.m3u')).read_text(encoding='utf-8-sig')
@@ -21,7 +23,7 @@ def parse(body):
             attrs=dict(re.findall(r'([\w-]+)="([^"]*)"',line))
             entry=(attrs,line.rsplit('",',1)[-1] if '",' in line else line.split(',',1)[-1])
         elif entry and line.startswith(('https://','http://')):
-            yield dict(id=entry[0].get('tvg-id',''),logo=entry[0].get('tvg-logo',''),name=entry[1],url=line,genre=entry[0].get('x-fluxora-category',entry[0].get('group-title','')))
+            yield dict(id=entry[0].get('tvg-id',''),logo=entry[0].get('tvg-logo',''),name=entry[1],url=line,genre=entry[0].get('x-fluxora-category',entry[0].get('group-title','')),source=entry[0].get('x-fluxora-source',''))
             entry=None
 def load_tdt(cached):
     if cached:
@@ -70,13 +72,59 @@ def merge_tdt(body,found,config):
                 added+=1
     return added
 
+def load_free_tv(cached):
+    if cached:
+        return (Path(cached)/'free-tv.m3u').read_text(encoding='utf-8-sig')
+    with urlopen(Request(FREE_TV_URL,headers={'User-Agent':'Fluxora/1.0'}),timeout=25) as r:
+        body=r.read(12_000_000).decode('utf-8-sig')
+    if not body.lstrip().startswith('#EXTM3U'):raise ValueError('Liste Free-TV non M3U')
+    return body
+
+def merge_free_tv(body,found,config):
+    """Community discovery only: match canonical IDs and reviewed channel hosts.
+    Unknown channels/endpoints remain outside publication, in the review inventory.
+    """
+    by_root={}
+    for c in config:
+        root=c['id'].split('@')[0].casefold()
+        by_root.setdefault(root,[]).append(c)
+        for alias in c.get('free_tv_ids',[]):by_root.setdefault(alias.casefold(),[]).append(c)
+    reviewed=[]; added=0
+    known_roots={}
+    for ident in found:
+        known_roots.setdefault(ident.split('@')[0].casefold(),[]).append(ident)
+    for stream in parse(body):
+        root=stream['id'].split('@')[0].casefold()
+        if not root:continue
+        for c in by_root.get(root,[]):
+            host=urlparse(stream['url']).hostname
+            if not tdt_safe(stream['url'],c['hosts']) or re.search(r'geo.?block|not 24/7',stream['name'],re.I):continue
+            # Never merge a generic country list by name alone, or accept a new CDN.
+            if len(by_root[root])>1 and normalized_name(stream['name'])!=normalized_name(c['title']):continue
+            dest=found.setdefault(c['id'],{})
+            if stream['url'] not in dest:
+                dest[stream['url']]={**stream,'id':c['id'],'source':'Free-TV'}
+                added+=1
+        if root not in by_root and len(known_roots.get(root,[]))==1 and eligible(stream):
+            ident=known_roots[root][0]
+            dest=found[ident]
+            existing=next(iter(dest.values()))
+            if eligible(existing) and stream['url'] not in dest:
+                dest[stream['url']]={**stream,'id':ident,'genre':existing['genre'],'source':'Free-TV'}
+                added+=1
+        if re.search(r'6ter|télé.?québec|tele.?quebec|noovo|cpac|unis tv|tva',stream['name'],re.I):
+            reviewed.append((stream['name'],stream['id'],urlparse(stream['url']).hostname or '', 'Source communautaire — contrôle des droits et réception requis'))
+    return added,reviewed
+
 def probe(url):
     try:
-        p=subprocess.run(['ffprobe','-v','error','-rw_timeout','7000000','-analyzeduration','2500000','-probesize','1000000','-select_streams','v:0','-show_entries','stream=codec_name,width,height','-of','json',url],capture_output=True,text=True,timeout=15)
+        p=subprocess.run(['ffprobe','-v','error','-rw_timeout','7000000','-analyzeduration','2500000','-probesize','1000000','-show_entries','stream=codec_type,codec_name,width,height','-of','json',url],capture_output=True,text=True,timeout=15)
         streams=json.loads(p.stdout or '{}').get('streams',[])
-        if p.returncode==0 and streams and any(x.get('width',0)>0 and x.get('height',0)>0 for x in streams):
-            x=max(streams,key=lambda x:(x.get('height',0),x.get('width',0)));return ('OK',f"{x.get('width')}x{x.get('height')}")
-        return ('Échec','Pas de vidéo décodable')
+        video=[x for x in streams if x.get('codec_type')=='video' and x.get('width',0)>0 and x.get('height',0)>0]
+        audio=any(x.get('codec_type')=='audio' and x.get('codec_name') for x in streams)
+        if p.returncode==0 and video and audio:
+            x=max(video,key=lambda x:(x.get('height',0),x.get('width',0)));return ('OK',f"{x.get('width')}x{x.get('height')}")
+        return ('Échec','Pistes vidéo/audio non confirmées')
     except subprocess.TimeoutExpired:return ('Échec','Délai dépassé')
     except (ValueError,OSError):return ('Échec','Analyse impossible')
 def sd_variant(url,body):
@@ -110,8 +158,8 @@ def probe_reliable(url):
     except (OSError,ValueError):pass
     return status,detail,url
 # Keep the internal discovery taxonomy stable; expose only the approved group names.
-DISPLAY_GROUPS = {'00A Favoris - Français': '00 Favoris (Français)', '00B Favorites - English': '00 Favoris (Anglais)', '00C Favoritos - Español': '00 Favoris (Espagnol)', '01 Québec - À tester': '100 Chaînes à tester', '02 Canada - À tester': '100 Chaînes à tester', '03 Actualités - Français': '07 Actualités', '04 News - English': '07 Actualités', '05 Español - Noticias y cultura': '07 Actualités', '06 Documentaires - Culture': '12 Documentaires et culture', '07 Musique - Concerts': '13 Musique et concerts', '08 Sports': '11 Sports', '09 Jeunesse': '15 Jeunesse', '11 Televisión - Español': '06 Télévision (Espagnol)', '12 Cuisine - Voyages': '14 Cuisine et voyages', '13 Cinéma - Français': '08 Cinéma et séries (Français)', '14 Movies - English': '09 Cinéma et séries (Anglais)', '15 Cine - Español': '10 Cinéma et séries (Espagnol)', '16 Séries - Français': '08 Cinéma et séries (Français)', '17 Series - English': '09 Cinéma et séries (Anglais)', '18 Series - Español': '10 Cinéma et séries (Espagnol)', '19 Entertainment - English': '05 Télévision (Anglais)'}
-GROUP_ORDER = ['00 Favoris (Français)', '00 Favoris (Anglais)', '00 Favoris (Espagnol)', '01 Québec', '02 Canada', '03 France', '04 Francophonie mondiale', '05 Télévision (Anglais)', '06 Télévision (Espagnol)', '07 Actualités', '08 Cinéma et séries (Français)', '09 Cinéma et séries (Anglais)', '10 Cinéma et séries (Espagnol)', '11 Sports', '12 Documentaires et culture', '13 Musique et concerts', '14 Cuisine et voyages', '15 Jeunesse', '100 Chaînes à tester']
+DISPLAY_GROUPS = {'00A Favoris - Français': '00 Favoris (Français)', '00B Favorites - English': '00 Favoris (Anglais)', '00C Favoritos - Español': '00 Favoris (Espagnol)', '01 Québec - À tester': '100 Chaînes à tester', '02 Canada - À tester': '100 Chaînes à tester', '03 Actualités - Français': '07 Actualités', '04 News - English': '07 Actualités', '05 Español - Noticias y cultura': '07 Actualités', '06 Documentaires - Culture': '10 Documentaires et culture', '07 Musique - Concerts': '11 Musique et concerts', '08 Sports': '09 Sports', '09 Jeunesse': '13 Jeunesse', '11 Televisión - Español': '06 Monde hispanophone', '12 Cuisine - Voyages': '12 Cuisine et voyages', '13 Cinéma - Français': '08 Cinéma et séries', '14 Movies - English': '08 Cinéma et séries', '15 Cine - Español': '08 Cinéma et séries', '16 Séries - Français': '08 Cinéma et séries', '17 Series - English': '08 Cinéma et séries', '18 Series - Español': '08 Cinéma et séries', '19 Entertainment - English': '05 Monde anglophone', '05 Télévision (Anglais)': '05 Monde anglophone', '06 Télévision (Espagnol)': '06 Monde hispanophone', '08 Cinéma et séries (Français)': '08 Cinéma et séries', '09 Cinéma et séries (Anglais)': '08 Cinéma et séries', '10 Cinéma et séries (Espagnol)': '08 Cinéma et séries', '11 Sports': '09 Sports', '12 Documentaires et culture': '10 Documentaires et culture', '13 Musique et concerts': '11 Musique et concerts', '14 Cuisine et voyages': '12 Cuisine et voyages', '15 Jeunesse': '13 Jeunesse'}
+GROUP_ORDER = ['00 Favoris (Français)', '00 Favoris (Anglais)', '00 Favoris (Espagnol)', '01 Québec', '02 Canada', '03 France', '04 Francophonie mondiale', '05 Monde anglophone', '06 Monde hispanophone', '07 Actualités', '08 Cinéma et séries', '09 Sports', '10 Documentaires et culture', '11 Musique et concerts', '12 Cuisine et voyages', '13 Jeunesse', '100 Chaînes à tester']
 def display_group(r):
     group=r['group']
     if group in GROUP_ORDER:return group
@@ -150,7 +198,8 @@ def write_playlist(path, entries, epg):
         r={**r,'original_group':r.get('original_group') or (r['group'] if group!=r['group'] else ''),'group':group}
         original=f' x-fluxora-category="{quote(r["original_group"])}"' if r.get('original_group') else ''
         location=f' x-fluxora-location="{quote(r["location"])}"' if r.get('location') else ''
-        lines += [f'#EXTINF:-1 tvg-id="{quote(r["id"])}" tvg-name="{quote(r["title"])}" tvg-logo="{quote(r["logo"])}" group-title="{quote(r["group"])}"{original}{location},{quote(r["title"])}',r['url']]
+        source=f' x-fluxora-source="{quote(r["source"])}"' if r.get('source') else ''
+        lines += [f'#EXTINF:-1 tvg-id="{quote(r["id"])}" tvg-name="{quote(r["title"])}" tvg-logo="{quote(r["logo"])}" group-title="{quote(r["group"])}"{original}{location}{source},{quote(r["title"])}',r['url']]
     path.write_text('\n'.join(lines)+'\n',encoding='utf-8')
 # Registered FAST delivery platforms only; never trust an entire generic CDN,
 # link resolver, IP address, or paid IPTV host. Community sources can still be
@@ -172,7 +221,7 @@ EXTRA={
  'TodoNovelas.es@SD':('Todo Novelas','18 Series - Español','dtsszjrztq9ti.cloudfront.net'),
 }
 def favorite_groups(entries, preferences, limit=25):
-    """Move available priority channels to language groups without duplicate IDs."""
+    """Add shortcuts to favorites; keep full original categories. Same stable TVG ID for EPG."""
     by_id={r['id']:r for r in entries}
     selected=set(); front=[]; standalone=[]
     for group, choices in preferences.items():
@@ -186,7 +235,7 @@ def favorite_groups(entries, preferences, limit=25):
             standalone.append({**item,'title':r['title']+' — '+choice['location'].replace(',',' ·')})
             selected.add(ident); count+=1
             if count>=limit:break
-    return front+[r for r in entries if r['id'] not in selected],standalone
+    return front+list(entries),standalone
 
 def write_favorites(out, entries, epg):
     prefs=json.loads((BASE/'favorites.json').read_text(encoding='utf-8'))
@@ -310,7 +359,7 @@ def main():
             print('Source indisponible : '+source+' ('+type(exc).__name__+')');continue
         for stream in parse(body):
             if stream['id'] and stream['url'].startswith('https://'):
-                found.setdefault(stream['id'],{})[stream['url']]=stream
+                found.setdefault(stream['id'],{})[stream['url']]={**stream,'source':'IPTV-org'}
                 if source.startswith('languages/'):by_language[source.split('/')[-1]].add(stream['id'])
     if not loaded:sys.exit("Aucune source disponible : listes existantes conservées.")
     try:
@@ -320,6 +369,12 @@ def main():
         tdt_body=''
     tdt_variants=merge_tdt(tdt_body,found,config)
     print(f'TDTChannels : {tdt_variants} liens complémentaires candidats')
+    try:
+        free_body=load_free_tv(args.cached)
+    except (OSError,ValueError) as exc:
+        print('Free-TV indisponible : '+type(exc).__name__);free_body=''
+    free_variants,reviewed=merge_free_tv(free_body,found,config)
+    print(f'Free-TV : {free_variants} alternatives sur hôtes déjà approuvés')
     added=discover(found,by_language,config)
     config+=added
     out=Path(args.output)
@@ -337,6 +392,8 @@ def main():
         print(json.dumps(dict(total=len(config),automatic=len(added),tdt_variants=tdt_variants,groups=Counter(c['group'] for c in config)),ensure_ascii=False,indent=2))
         return
     out.mkdir(parents=True,exist_ok=True)
+    with (out/'discovery-review.csv').open('w',encoding='utf-8-sig',newline='') as f:
+        w=csv.writer(f);w.writerow(['Chaîne','ID source','Hôte','État']);w.writerows(reviewed)
     candidates=[]
     for c in config:
         available=[s for s in found.get(c['id'],{}).values() if (urlparse(s['url']).hostname in c['hosts'] and (not c.get('auto') or eligible(s))) or (not c.get('regional') and eligible(s))]
@@ -348,11 +405,11 @@ def main():
         if prev and (urlparse(prev['url']).hostname in c['hosts'] or (not c.get('regional') and eligible(prev))):
             if not any(a['url']==prev['url'] for a in available):available.append(prev)
             # Prefer local success, then advertised HD and previously working endpoint.
-        available.sort(key=lambda a:(local_report.get((c['id'],digest(a['url'])),{}).get('status')!='OK',a['url']!=(prev or {}).get('url'),not a.get('source','').startswith('TDTChannels'),advertised(a['name']) or 720))
-        if len(available)>2:
-            # Keep previous endpoint, then strongest candidate; do not exhaust every variant.
-            available[1:]=sorted(available[1:],key=lambda a:(local_report.get((c['id'],digest(a['url'])),{}).get('status')!='OK',not a.get('source','').startswith('TDTChannels'),advertised(a['name']) or 720))
-        candidates.append({**c,'available':available[:2]})
+        available.sort(key=lambda a:(local_report.get((c['id'],digest(a['url'])),{}).get('status')!='OK',a['url']!=(prev or {}).get('url'),not a.get('source','').startswith(('TDTChannels','Free-TV')),advertised(a['name']) or 720))
+        if len(available)>MAX_CANDIDATES:
+            # Keep previous endpoint, then strongest candidate; try up to six reviewed variants.
+            available[1:]=sorted(available[1:],key=lambda a:(local_report.get((c['id'],digest(a['url'])),{}).get('status')!='OK',not a.get('source','').startswith(('TDTChannels','Free-TV')),advertised(a['name']) or 720))
+        candidates.append({**c,'available':available[:MAX_CANDIDATES]})
     def check(c):
         if not c['available']:return {**c,'status':'Absent','detail':'Source non trouvée ou hôte modifié'}
         tested=[]
@@ -389,9 +446,11 @@ def main():
         ident=r['id']; old=prior.get(ident)
         r['failures']=0 if r['status'] in ('OK','Confirmé localement','À tester au Canada') else counts.get(ident,0)+1
         if not args.local and r['failures'] and r['failures']<=2 and old and (urlparse(old['url']).hostname in r['hosts'] or (not r.get('regional') and eligible(old))):
-            r.update(url=old['url'],logo=old['logo'],status='Panne temporaire',detail='Ancien flux conservé : '+str(r['failures'])+'/2 échecs')
+            r.update(url=old['url'],logo=old['logo'],source=old.get('source') or r.get('source',''),status='Panne temporaire',detail='Ancien flux conservé : '+str(r['failures'])+'/2 échecs')
     regional=[r for r in results if r.get('regional') and r.get('url')]
     verified=publication_entries(results)
+    if not args.local and prior and len(verified)<len(prior)*0.75:
+        sys.exit('Trop grande baisse de couverture : publication annulée, listes précédentes conservées.')
     epg,guide_matches=verify_epg(os.environ.get('EPG_URL',GUIDE_URL),[r['id'] for r in verified])
     # Do not manufacture schedules or rename stable channel identifiers.
     # Preserve last verified guide link on transient guide outage.

@@ -11,7 +11,7 @@ Playlist M3U gratuite pour Formuler Z10 / MYTVOnline 2 : chaînes locales priori
 - [Favoris FLUXORA](https://raw.githubusercontent.com/6erny6urns/berny-tv/main/BERNY-TV-FAVORIS.m3u) : jusqu'à 25 chaînes prioritaires par langue (FR/EN/ES), avec ville ou zone éditoriale indiquée dans le nom.
 - [Cinéma gratuit à la demande](CINEMA-GRATUIT.md) : annuaire des applications et catalogues officiels.
 
-La liste principale présente les trois groupes de favoris en tête, sans duplication ni suppression des chaînes existantes. Les favoris sont choisis dans une présélection éditoriale (notoriété, diversité des régions, genres et disponibilité), non un classement mondial d'audience. Les flux temporairement en panne ne figurent pas dans ces groupes; le prochain contrôle utilise les candidats de remplacement, et les chaînes prioritaires réintègrent le groupe après validation. Les groupes M3U ne sont pas les étoiles/favoris natifs du lecteur; ceux-ci restent sous le contrôle de l'utilisateur. Les logos de chaînes et identifiants EPG existants sont conservés. Si la ville n'est pas pertinente ou connue, la région/pays de l'édition est indiqué. La version séparée ajoute cette région au nom visible.
+La liste principale présente les trois groupes de favoris en tête, avec des raccourcis vers les chaînes également présentes dans leur catégorie. Les favoris sont choisis dans une présélection éditoriale (notoriété, diversité des régions, genres et disponibilité), non un classement mondial d'audience. Les flux temporairement en panne ne figurent pas dans ces groupes; le prochain contrôle utilise les candidats de remplacement, et les chaînes prioritaires réintègrent le groupe après validation. Les groupes M3U ne sont pas les étoiles/favoris natifs du lecteur; ceux-ci restent sous le contrôle de l'utilisateur. Les logos de chaînes et identifiants EPG existants sont conservés. Si la ville n'est pas pertinente ou connue, la région/pays de l'édition est indiqué. La version séparée ajoute cette région au nom visible.
 
 ## Organisation des groupes
 
@@ -22,17 +22,15 @@ La liste principale présente les trois groupes de favoris en tête, sans duplic
 - 02 Canada
 - 03 France
 - 04 Francophonie mondiale
-- 05 Télévision (Anglais)
-- 06 Télévision (Espagnol)
+- 05 Monde anglophone
+- 06 Monde hispanophone
 - 07 Actualités
-- 08 Cinéma et séries (Français)
-- 09 Cinéma et séries (Anglais)
-- 10 Cinéma et séries (Espagnol)
-- 11 Sports
-- 12 Documentaires et culture
-- 13 Musique et concerts
-- 14 Cuisine et voyages
-- 15 Jeunesse
+- 08 Cinéma et séries
+- 09 Sports
+- 10 Documentaires et culture
+- 11 Musique et concerts
+- 12 Cuisine et voyages
+- 13 Jeunesse
 - 100 Chaînes à tester
 
 Les groupes vides ne sont pas affichés. Les chaînes non confirmées au Canada sont regroupées sous 100 Chaînes à tester; les catégories internes restent conservées pour le générateur.
@@ -71,8 +69,8 @@ La playlist facultative `BERNY-TV-TOUTES-TEST.m3u` contient toute la présélect
 ## BERNY TV Optimum — évolution automatique
 
 - La playlist principale conserve la sélection locale et internationale, et découvre chaque jour les chaînes des trois langues distribuées par des plateformes FAST identifiées (Amagi, Wurl, Ottera, Frequency, Stingray et Tubi).
-- Les films, séries, musique, sports, documentaires et actualités sont classés dans des groupes stables. Les entrées adultes, religieuses, shopping, indéfinies, les flux signalés géobloqués et les chaînes généralistes découvertes automatiquement sont exclus pour limiter le fouillis.
-- Les nouvelles chaînes passent un test vidéo avant leur ajout. Les adresses alternatives provenant d'un hôte approuvé ou d'une plateforme FAST identifiée sont essayées (maximum deux par chaîne).
+- Les films, séries, musique, sports, documentaires et actualités sont classés dans des groupes stables. Les entrées adultes, religieuses, shopping, indéfinies, les flux signalés géobloqués sont exclus pour limiter le fouillis.
+- Les nouvelles chaînes passent un test vidéo avant leur ajout. Les adresses alternatives provenant d'un hôte approuvé ou d'une plateforme FAST identifiée sont essayées (maximum six par chaîne).
 - Une chaîne anciennement disponible est conservée pendant deux contrôles consécutifs infructueux, puis retirée au troisième. Les flux de nouveau disponibles dans les sources peuvent être réintégrés. L'audit indique l'origine et le nombre d'échecs.
 - Une chaîne confirmée localement n'est pas réputée contrôlée quotidiennement depuis Montréal. Le test régional inclut également cette chaîne.
 - Les sources communautaires et les tests distants ne garantissent ni les droits de diffusion ni la réception canadienne : aucun contournement ou abonnement détourné. Les logos et noms proviennent des sources; le guide XMLTV demeure facultatif et doit être autorisé et avoir les mêmes identifiants.
@@ -81,7 +79,7 @@ La playlist facultative `BERNY-TV-TOUTES-TEST.m3u` contient toute la présélect
 
 ## BERNY TV Ultimate — résolution, guide et Montréal
 
-- À chaque actualisation, deux liens candidats au maximum sont testés par chaîne. Une réception locale récente prime, puis la résolution mesurée du premier flux vidéo détecté (hauteur, largeur) ; on conserve le flux précédent en cas d'égalité. Le lecteur peut choisir une autre qualité dans un manifeste adaptatif.
+- À chaque actualisation, six liens candidats au maximum sont testés par chaîne. Une réception locale récente prime, puis la résolution mesurée du premier flux vidéo détecté (hauteur, largeur) ; on conserve le flux précédent en cas d'égalité. Le lecteur peut choisir une autre qualité dans un manifeste adaptatif.
 - Enrichissement automatique limité aux hôtes publics identifiés, notamment Trace, Publica, RTVE, Tubi, Samsung TV Plus, France 24 et Africa 24 ; aucun contournement de restrictions.
 - Guide : `https://epg.kanya.io/us/guide.xml` est une source XMLTV publique communautaire. Le constructeur vérifie les identifiants et horaires futurs, ajoute le lien à la playlist si des correspondances sont trouvées, sans recopier le catalogue. La couverture est partielle ; consulter la colonne EPG vérifié. Dans MYTVOnline 2, renseigner également cette URL XML dans la connexion M3U si nécessaire.
 - Depuis le Dell Windows, télécharger le ZIP du dépôt, l'extraire, installer Python 3 et FFmpeg depuis les sites officiels si absents puis double-cliquer `TESTER-MONTREAL.cmd`. Le test à six workers produit le dossier MONTREAL, sans toucher le dépôt GitHub.
@@ -96,4 +94,14 @@ La playlist facultative `BERNY-TV-TOUTES-TEST.m3u` contient toute la présélect
 - Les liens supplémentaires et les liens de secours répertoriés par TDTChannels sont testés avant publication. Les flux non confirmés restent uniquement dans le fichier facultatif de test. Aucun accès protégé, jeton temporaire, flux géobloqué signalé ou hôte inconnu n'est ajouté automatiquement.
 - La source TDTChannels est facultative : une panne n'interrompt pas la collecte IPTV-org. Les anciens flux validés restent prioritaires, les nouvelles alternatives sont essayées en cas d'échec.
 - Déploiement initial : une sélection de chaînes et d'alternatives en anglais, espagnol et français ; aucune promesse de réception au Canada. Les autres annuaires et services FAST sont des pistes de découverte, pas des sources M3U automatiquement intégrées.
-- Aucun changement de lien utilisateur, d'ordre des groupes ni de fichier de favoris. L'audit mentionne TDTChannels lorsque le flux provient de cette source.
+- Le lien utilisateur reste inchangé. L'audit mentionne TDTChannels lorsque le flux provient de cette source.
+
+
+## FLUXORA Discovery — nouvelle organisation
+
+- Les trois groupes de favoris contiennent les 25 chaînes prioritaires disponibles chacun, en plus de leur catégorie d'origine (raccourcis, mêmes identifiants EPG). Le nombre d'entrées n'est donc pas le nombre de chaînes uniques. Certains lecteurs peuvent fusionner ces entrées.
+- Les sections cinéma et séries sont fusionnées. 01 Québec et 02 Canada restent visibles si au moins une chaîne y est validée.
+- Free-TV est consultée chaque jour en complément de TDTChannels et IPTV-org. Le rapprochement se fait par identifiants stables et hôtes déjà approuvés, pas par nom approximatif. Les candidats québécois et 6ter non validés figurent dans discovery-review.csv, sans liens non autorisés. Le 6ter de M6+ est restreint géographiquement ; pas de contournement.
+- Six alternatives au maximum par chaîne, avec priorité à la réception et aux anciens flux fonctionnels, vérification ffprobe des pistes audio/vidéo, recours SD en cas d'échec. La présence de pistes ne prouve pas que tout le contenu est décodable ou visible à Montréal.
+- Protection contre une baisse brutale : si la couverture chute de plus de 25 %, la publication est annulée et l'ancienne liste est conservée. Les contrôles GitHub ne simulent pas une connexion québécoise.
+- Annuaire légal VOD : voir CINEMA-GRATUIT.md. Le moteur de découverte séparé consulte les films référencés par Wikidata et les fichiers Wikimedia Commons explicitement sous licence libre. Une playlist VOD n'est publiée que si plus de 50 films longs ont été vérifiés. Aucun lien d'application ni lien protégé n'est converti en faux flux vidéo.

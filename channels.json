@@ -2313,5 +2313,16 @@
     "tdt_direct": [
       "https://buzzrota-ono.amagi.tv/playlist.m3u8"
     ]
+  },
+  {
+    "id": "CPACFrench.ca@SD",
+    "title": "CPAC Français",
+    "group": "02 Canada",
+    "hosts": [
+      "bcsecurelivehls-i.akamaihd.net"
+    ],
+    "free_tv_ids": [
+      "CPACFrench.ca"
+    ]
   }
 ]
