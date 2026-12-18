@@ -179,9 +179,21 @@
     "title": "BFM TV",
     "group": "03 Actualités - Français",
     "hosts": [
+      "live-cdn-stream-euw1.bfmtv.bct.nextradiotv.com",
       "n-5-2.eu.cdn-redge.media"
     ],
-    "regional": false
+    "regional": false,
+    "tdt_hosts": [
+      "live-cdn-stream-euw1.bfmtv.bct.nextradiotv.com"
+    ],
+    "tdt_names": [
+      "BFM TV Francia",
+      "BFM TV"
+    ],
+    "tdt_epg": null,
+    "tdt_direct": [
+      "https://live-cdn-stream-euw1.bfmtv.bct.nextradiotv.com/master.m3u8"
+    ]
   },
   {
     "id": "BFM2.fr@HD",
@@ -269,9 +281,21 @@
     "title": "DW English",
     "group": "04 News - English",
     "hosts": [
-      "amg01644-amg01644c1-amgplt0343.playout.now3.amagi.tv"
+      "amg01644-amg01644c1-amgplt0343.playout.now3.amagi.tv",
+      "dwamdstream102.akamaized.net"
     ],
-    "regional": false
+    "regional": false,
+    "tdt_hosts": [
+      "dwamdstream102.akamaized.net"
+    ],
+    "tdt_names": [
+      "DW Alemania",
+      "DW English"
+    ],
+    "tdt_epg": "DW.TV",
+    "tdt_direct": [
+      "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8"
+    ]
   },
   {
     "id": "ABCNewsLive1.us@SD",
@@ -354,9 +378,21 @@
     "title": "Al Jazeera English",
     "group": "04 News - English",
     "hosts": [
-      "live-hls-apps-aje-fa.getaj.net"
+      "live-hls-apps-aje-fa.getaj.net",
+      "live-hls-web-aje-gcp.thehlive.com"
     ],
-    "regional": false
+    "regional": false,
+    "tdt_hosts": [
+      "live-hls-web-aje-gcp.thehlive.com"
+    ],
+    "tdt_names": [
+      "Al Jazeera Catar",
+      "Al Jazeera English"
+    ],
+    "tdt_epg": "AlJQ.TV",
+    "tdt_direct": [
+      "https://live-hls-web-aje-gcp.thehlive.com/AJE/index.m3u8"
+    ]
   },
   {
     "id": "AfricanewsEnglish.fr@SD",
@@ -491,7 +527,18 @@
     "hosts": [
       "dwamdstream104.akamaized.net"
     ],
-    "regional": false
+    "regional": false,
+    "tdt_hosts": [
+      "dwamdstream104.akamaized.net"
+    ],
+    "tdt_names": [
+      "DW Alemania",
+      "DW Español"
+    ],
+    "tdt_epg": "DW.TV",
+    "tdt_direct": [
+      "https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/index.m3u8"
+    ]
   },
   {
     "id": "24Horas.es@SD",
@@ -536,7 +583,18 @@
     "hosts": [
       "vivo.canaloncelive.tv"
     ],
-    "regional": false
+    "regional": false,
+    "tdt_hosts": [
+      "vivo.canaloncelive.tv"
+    ],
+    "tdt_names": [
+      "Canal Once México",
+      "Canal Once México"
+    ],
+    "tdt_epg": null,
+    "tdt_direct": [
+      "https://vivo.canaloncelive.tv/secureoncedos/oncedigital/playlist.m3u8"
+    ]
   },
   {
     "id": "Canal22Nacional.mx@SD",
@@ -590,7 +648,18 @@
     "hosts": [
       "mdstrm.com"
     ],
-    "regional": false
+    "regional": false,
+    "tdt_hosts": [
+      "mdstrm.com"
+    ],
+    "tdt_names": [
+      "ADN Noticias México",
+      "ADN40 México"
+    ],
+    "tdt_epg": "ADN40.TV",
+    "tdt_direct": [
+      "https://mdstrm.com/live-stream-playlist/60b578b060947317de7b57ac.m3u8"
+    ]
   },
   {
     "id": "ImagenTV.mx@SD",
@@ -615,9 +684,21 @@
     "title": "Canal Sur Noticias",
     "group": "05 Español - Noticias y cultura",
     "hosts": [
-      "cdnlive.codev8.net"
+      "cdnlive.codev8.net",
+      "rtva-channel42.flumotion.cloud"
     ],
-    "regional": false
+    "regional": false,
+    "tdt_hosts": [
+      "rtva-channel42.flumotion.cloud"
+    ],
+    "tdt_names": [
+      "Canal Sur Más Noticias",
+      "Canal Sur Noticias"
+    ],
+    "tdt_epg": null,
+    "tdt_direct": [
+      "https://rtva-channel42.flumotion.cloud/playlist.m3u8"
+    ]
   },
   {
     "id": "CGTNDocumentary.cn@SD",
@@ -1209,9 +1290,23 @@
     "title": "Canal Sur Andalucía",
     "group": "11 Televisión - Español",
     "hosts": [
+      "dfk2a268yviz9.cloudfront.net",
+      "live-24-canalsur.interactvty.pro"
+    ],
+    "regional": false,
+    "tdt_hosts": [
+      "live-24-canalsur.interactvty.pro",
       "dfk2a268yviz9.cloudfront.net"
     ],
-    "regional": false
+    "tdt_names": [
+      "Canal Sur Andalucía",
+      "Canal Sur Andalucía"
+    ],
+    "tdt_epg": "CanalSurA.TV",
+    "tdt_direct": [
+      "https://live-24-canalsur.interactvty.pro/9bb0f4edcb8946e79f5017ddca6c02b0/74cdbd1b401a7598ab8f3e9b5652c9909daa60dd4f6f96f28396a3f1cfd926f2.m3u8",
+      "https://dfk2a268yviz9.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ddiii1m6jt6of/CanalSurAndaluciaES.m3u8"
+    ]
   },
   {
     "id": "CanalExtremadura.es@SD",
@@ -1937,5 +2032,286 @@
     ],
     "logo": "",
     "regional": true
+  },
+  {
+    "id": "BomCine.es@SD",
+    "title": "BOM Cine",
+    "group": "15 Cine - Español",
+    "hosts": [
+      "squirrel.cdn.plenitas.pro"
+    ],
+    "regional": false,
+    "tdt_hosts": [
+      "squirrel.cdn.plenitas.pro"
+    ],
+    "tdt_names": [
+      "BOM Cine",
+      "BOM Cine"
+    ],
+    "tdt_epg": "BOM.TV",
+    "tdt_direct": [
+      "https://squirrel.cdn.plenitas.pro/bomcine/hls/master.m3u8"
+    ]
+  },
+  {
+    "id": "Squirrel.es@SD",
+    "title": "Squirrel",
+    "group": "11 Televisión - Español",
+    "hosts": [
+      "squirrel.cdn.plenitas.pro"
+    ],
+    "regional": false,
+    "tdt_hosts": [
+      "squirrel.cdn.plenitas.pro"
+    ],
+    "tdt_names": [
+      "Squirrel",
+      "Squirrel"
+    ],
+    "tdt_epg": "Squirrel.TV",
+    "tdt_direct": [
+      "https://squirrel.cdn.plenitas.pro/squirrel-es/hls/master.m3u8"
+    ]
+  },
+  {
+    "id": "Squirrel2.es@SD",
+    "title": "Squirrel 2",
+    "group": "11 Televisión - Español",
+    "hosts": [
+      "squirrel.cdn.plenitas.pro"
+    ],
+    "regional": false,
+    "tdt_hosts": [
+      "squirrel.cdn.plenitas.pro"
+    ],
+    "tdt_names": [
+      "Squirrel2",
+      "Squirrel 2"
+    ],
+    "tdt_epg": "Squirrel2.TV",
+    "tdt_direct": [
+      "https://squirrel.cdn.plenitas.pro/squirreldos/hls/master.m3u8"
+    ]
+  },
+  {
+    "id": "ElConfidencialTV.es@SD",
+    "title": "El Confidencial TV",
+    "group": "05 Español - Noticias y cultura",
+    "hosts": [
+      "sis-global.prod.samsungtv.plus"
+    ],
+    "regional": false,
+    "tdt_hosts": [
+      "sis-global.prod.samsungtv.plus"
+    ],
+    "tdt_names": [
+      "El Confidencial",
+      "El Confidencial TV"
+    ],
+    "tdt_epg": "ElConfidencial.TV",
+    "tdt_direct": [
+      "https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-bmo0niz694whx.m3u8"
+    ]
+  },
+  {
+    "id": "NegociosTV.es@SD",
+    "title": "Negocios TV",
+    "group": "05 Español - Noticias y cultura",
+    "hosts": [
+      "negociostv-negociostv-samsunges.amagi.tv"
+    ],
+    "regional": false,
+    "tdt_hosts": [
+      "negociostv-negociostv-samsunges.amagi.tv"
+    ],
+    "tdt_names": [
+      "Negocios TV",
+      "Negocios TV"
+    ],
+    "tdt_epg": "Negocios.TV",
+    "tdt_direct": [
+      "https://negociostv-negociostv-samsunges.amagi.tv/hls/amagi_hls_data_negociost-negociostv-samsunges/CDN/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "WIPRTV61.pr@HD",
+    "title": "WIPR Puerto Rico",
+    "group": "11 Televisión - Español",
+    "hosts": [
+      "streamwipr.pr"
+    ],
+    "regional": false,
+    "tdt_hosts": [
+      "streamwipr.pr"
+    ],
+    "tdt_names": [
+      "WIPR Puerto Rico",
+      "WIPR Puerto Rico"
+    ],
+    "tdt_epg": null,
+    "tdt_direct": [
+      "https://streamwipr.pr/hls/stream/index.m3u8"
+    ]
+  },
+  {
+    "id": "OromarTV.ec@SD",
+    "title": "Oromar TV",
+    "group": "11 Televisión - Español",
+    "hosts": [
+      "stream.oromar.tv"
+    ],
+    "regional": false,
+    "tdt_hosts": [
+      "stream.oromar.tv"
+    ],
+    "tdt_names": [
+      "Oromar TV Ecuador",
+      "Oromar TV"
+    ],
+    "tdt_epg": null,
+    "tdt_direct": [
+      "https://stream.oromar.tv/hls/oromartv_hi/index.m3u8"
+    ]
+  },
+  {
+    "id": "TRTWorld.tr@SD",
+    "title": "TRT World",
+    "group": "04 News - English",
+    "hosts": [
+      "tv-trtworld.medya.trt.com.tr"
+    ],
+    "regional": false,
+    "tdt_hosts": [
+      "tv-trtworld.medya.trt.com.tr"
+    ],
+    "tdt_names": [
+      "TRT World Turquía",
+      "TRT World"
+    ],
+    "tdt_epg": null,
+    "tdt_direct": [
+      "https://tv-trtworld.medya.trt.com.tr/master.m3u8"
+    ]
+  },
+  {
+    "id": "ClassicArtsShowcase.us@SD",
+    "title": "Classic Arts Showcase",
+    "group": "06 Documentaires - Culture",
+    "hosts": [
+      "classicarts.akamaized.net"
+    ],
+    "regional": false,
+    "tdt_hosts": [
+      "classicarts.akamaized.net"
+    ],
+    "tdt_names": [
+      "Classic Arts Showcase",
+      "Classic Arts Showcase"
+    ],
+    "tdt_epg": null,
+    "tdt_direct": [
+      "https://classicarts.akamaized.net/hls/live/1024257/CAS/master.m3u8"
+    ]
+  },
+  {
+    "id": "AKCTV.us@SD",
+    "title": "AKC TV",
+    "group": "06 Documentaires - Culture",
+    "hosts": [
+      "install.akctvcontrol.com"
+    ],
+    "regional": false,
+    "tdt_hosts": [
+      "install.akctvcontrol.com"
+    ],
+    "tdt_names": [
+      "AKC TV Dogs",
+      "AKC TV"
+    ],
+    "tdt_epg": null,
+    "tdt_direct": [
+      "https://install.akctvcontrol.com/speed/broadcast/138/desktop-playlist.m3u8",
+      "https://install.akctvcontrol.com/speed/broadcast/141/desktop-playlist.m3u8"
+    ]
+  },
+  {
+    "id": "WeatherNation.us@SD",
+    "title": "WeatherNation",
+    "group": "04 News - English",
+    "hosts": [
+      "d2ferbiwcx1539.cloudfront.net"
+    ],
+    "regional": false,
+    "tdt_hosts": [
+      "d2ferbiwcx1539.cloudfront.net"
+    ],
+    "tdt_names": [
+      "WeatherNation USA",
+      "WeatherNation"
+    ],
+    "tdt_epg": null,
+    "tdt_direct": [
+      "https://d2ferbiwcx1539.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-8zd06wicndthf-ssai-prd/WNNationalSamsung/WNNationalSamsung.m3u8"
+    ]
+  },
+  {
+    "id": "CourtTV.us@SD",
+    "title": "Court TV",
+    "group": "04 News - English",
+    "hosts": [
+      "content.uplynk.com"
+    ],
+    "regional": false,
+    "tdt_hosts": [
+      "content.uplynk.com"
+    ],
+    "tdt_names": [
+      "Court TV USA",
+      "Court TV"
+    ],
+    "tdt_epg": null,
+    "tdt_direct": [
+      "https://content.uplynk.com/channel/6c0bd0f94b1d4526a98676e9699a10ef.m3u8"
+    ]
+  },
+  {
+    "id": "LiveNOWfromFOX.us@SD",
+    "title": "LiveNOW from FOX",
+    "group": "04 News - English",
+    "hosts": [
+      "fox-foxnewsnow-samsungus.amagi.tv"
+    ],
+    "regional": false,
+    "tdt_hosts": [
+      "fox-foxnewsnow-samsungus.amagi.tv"
+    ],
+    "tdt_names": [
+      "LiveNOW from FOX USA",
+      "LiveNOW from FOX"
+    ],
+    "tdt_epg": null,
+    "tdt_direct": [
+      "https://fox-foxnewsnow-samsungus.amagi.tv/playlist.m3u8"
+    ]
+  },
+  {
+    "id": "Buzzr.us@SD",
+    "title": "Buzzr",
+    "group": "19 Entertainment - English",
+    "hosts": [
+      "buzzrota-ono.amagi.tv"
+    ],
+    "regional": false,
+    "tdt_hosts": [
+      "buzzrota-ono.amagi.tv"
+    ],
+    "tdt_names": [
+      "BUZZR TV USA",
+      "Buzzr"
+    ],
+    "tdt_epg": null,
+    "tdt_direct": [
+      "https://buzzrota-ono.amagi.tv/playlist.m3u8"
+    ]
   }
 ]

@@ -87,3 +87,13 @@ La playlist facultative `BERNY-TV-TOUTES-TEST.m3u` contient toute la présélect
 - Depuis le Dell Windows, télécharger le ZIP du dépôt, l'extraire, installer Python 3 et FFmpeg depuis les sites officiels si absents puis double-cliquer `TESTER-MONTREAL.cmd`. Le test à six workers produit le dossier MONTREAL, sans toucher le dépôt GitHub.
 - Transmettre seulement `MONTREAL/montreal-local.csv` à ChatGPT pour intégration au dépôt si souhaitée. Le fichier contient identifiants de chaînes, hash des URL, dates UTC, résultats et résolutions ; aucun identifiant d'appareil ni adresse IP. Le générateur reconnaît ce rapport à la racine (validité 14 jours) pour prioriser les flux réellement reçus localement. Aucun échec local ponctuel ne déclenche une exclusion permanente. L'exécution sur le Dell doit être lancée par l'utilisateur ; le serveur distant ne peut pas tester sa connexion à sa place.
 
+
+
+
+## FLUXORA multisource — essai contrôlé
+
+- Source M3U supplémentaire : https://www.tdtchannels.com/lists/tv.m3u8 (catalogue public). Les entrées sont reliées aux identifiants IPTV-org existants grâce à une sélection nom/hôte explicite dans channels.json.
+- Les liens supplémentaires et les liens de secours répertoriés par TDTChannels sont testés avant publication. Les flux non confirmés restent uniquement dans le fichier facultatif de test. Aucun accès protégé, jeton temporaire, flux géobloqué signalé ou hôte inconnu n'est ajouté automatiquement.
+- La source TDTChannels est facultative : une panne n'interrompt pas la collecte IPTV-org. Les anciens flux validés restent prioritaires, les nouvelles alternatives sont essayées en cas d'échec.
+- Déploiement initial : une sélection de chaînes et d'alternatives en anglais, espagnol et français ; aucune promesse de réception au Canada. Les autres annuaires et services FAST sont des pistes de découverte, pas des sources M3U automatiquement intégrées.
+- Aucun changement de lien utilisateur, d'ordre des groupes ni de fichier de favoris. L'audit mentionne TDTChannels lorsque le flux provient de cette source.

@@ -101,3 +101,23 @@ class DisplayGroupTests(unittest.TestCase):
   self.assertEqual(display_group(dict(group='01 Québec - FAST français')),'01 Québec')
   self.assertEqual(display_group(dict(group='16 Séries - Français')),'08 Cinéma et séries (Français)')
   self.assertGreater(group_rank(dict(group='100 Chaînes à tester')),group_rank(dict(group='15 Jeunesse')))
+
+
+class MultiSourceTests(unittest.TestCase):
+ def test_tdt_mapping_and_duplicate(self):
+  from build import merge_tdt
+  c=dict(id='Canonical.es@SD',title='La Prueba',group='11 Televisión - Español',tdt_names=['La Prueba'],tdt_epg='Prueba.TV',tdt_hosts=['valid.example'],tdt_direct=[])
+  body='#EXTM3U\n#EXTINF:-1 tvg-id="Prueba.TV",La Prueba\nhttps://valid.example/main.m3u8\n#EXTINF:-1 tvg-id="Prueba.TV",La Prueba\nhttps://evil.example/main.m3u8\n#EXTINF:-1,Other\nhttps://valid.example/other.m3u8\n#EXTINF:-1,La Prueba [Geo-blocked]\nhttps://valid.example/geo.m3u8\n'
+  found={}
+  self.assertEqual(merge_tdt(body,found,[c]),1)
+  self.assertEqual(list(found['Canonical.es@SD']),['https://valid.example/main.m3u8'])
+  self.assertEqual(merge_tdt(body,found,[c]),0)
+ def test_tdt_fallback_and_security(self):
+  from build import merge_tdt,tdt_safe
+  host=['valid.example']
+  for v in ['http://valid.example/test.m3u8','https://valid.example@evil.example/a.m3u8','https://valid.example:8080/a.m3u8','https://valid.example/a.m3u8?token=secret','https://valid.example/a.m3u8?ip=[IP]']:
+   self.assertFalse(tdt_safe(v,host))
+  c=dict(id='Canonical.es@SD',title='La Prueba',group='11 Televisión - Español',tdt_hosts=host,tdt_direct=['https://valid.example/main.m3u8'])
+  found={}
+  self.assertEqual(merge_tdt('',found,[c]),1)
+  self.assertEqual(found[c['id']]['https://valid.example/main.m3u8']['source'],'TDTChannels (catalogue)')

@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
 """Build curated M3U files from public streams; never proxy or bypass access."""
-import argparse, concurrent.futures, csv, json, os, re, subprocess, sys, hashlib, gzip, io, xml.etree.ElementTree as ET
+import argparse, concurrent.futures, csv, json, os, re, subprocess, sys, hashlib, gzip, io, unicodedata, xml.etree.ElementTree as ET
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 from urllib.parse import urlparse, urljoin
 from urllib.request import urlopen, Request
 BASE=Path(__file__).resolve().parent
 SOURCES=['cities/camtr','subdivisions/ca-qc','countries/ca','languages/fra','languages/eng','languages/spa']
+TDT_URL='https://www.tdtchannels.com/lists/tv.m3u8'
 def load(source, cached):
     if cached:
         return (Path(cached)/(source.split('/')[-1]+'.m3u')).read_text(encoding='utf-8-sig')
@@ -22,6 +23,53 @@ def parse(body):
         elif entry and line.startswith(('https://','http://')):
             yield dict(id=entry[0].get('tvg-id',''),logo=entry[0].get('tvg-logo',''),name=entry[1],url=line,genre=entry[0].get('x-fluxora-category',entry[0].get('group-title','')))
             entry=None
+def load_tdt(cached):
+    if cached:
+        return (Path(cached)/'tdtchannels.m3u').read_text(encoding='utf-8-sig')
+    with urlopen(Request(TDT_URL,headers={'User-Agent':'Fluxora/1.0'}),timeout=25) as r:
+        body=r.read(12_000_000).decode('utf-8-sig')
+    if not body.lstrip().startswith('#EXTM3U'):
+        raise ValueError('Flux TDT non M3U')
+    return body
+
+def normalized_name(value):
+    value=unicodedata.normalize('NFKD',value.casefold())
+    value=''.join(c for c in value if not unicodedata.combining(c))
+    value=re.sub(r'\(\d{3,4}p\)|\b(?:hd|sd|1080p|720p)\b','',value)
+    return re.sub(r'[^a-z0-9]','',value)
+
+def tdt_safe(url,hosts):
+    try:
+        u=urlparse(url)
+        return (u.scheme=='https' and u.hostname in hosts and not u.username and not u.password
+                and u.port in (None,443) and '.m3u8' in u.path.lower()
+                and not re.search(r'\[|\]|%5b|%5d|token=|signature=|authorization=',url,re.I))
+    except ValueError:return False
+
+def merge_tdt(body,found,config):
+    # Explicit channel-to-host mappings; never import entire unreviewed catalog.
+    # TDT EPG identifiers differ from IPTV-org IDs, so retain canonical IDs.
+    entries=list(parse(body)); added=0
+    for c in config:
+        if not c.get('tdt_hosts'):continue
+        aliases={normalized_name(x) for x in c.get('tdt_names',[])}
+        dest=found.setdefault(c['id'],{})
+        for stream in entries:
+            if not tdt_safe(stream['url'],c['tdt_hosts']):continue
+            if re.search(r'geo.?block|geo.?restrict|not 24/7|\b(?:GEO|adult|xxx)\b',stream['name']+' '+stream['genre'],re.I):continue
+            if (normalized_name(stream['name']) not in aliases and
+                not (c.get('tdt_epg') and stream['id']==c['tdt_epg']) and
+                stream['url'] not in c.get('tdt_direct',[])):continue
+            if stream['url'] not in dest:
+                dest[stream['url']]={**stream,'id':c['id'],'source':'TDTChannels'}
+                added+=1
+        # Individually reviewed public catalog fallbacks, independently probed.
+        for url in c.get('tdt_direct',[]):
+            if tdt_safe(url,c['tdt_hosts']) and url not in dest:
+                dest[url]=dict(id=c['id'],name=c['title'],url=url,logo=c.get('logo',''),genre=c['group'],source='TDTChannels (catalogue)')
+                added+=1
+    return added
+
 def probe(url):
     try:
         p=subprocess.run(['ffprobe','-v','error','-rw_timeout','7000000','-analyzeduration','2500000','-probesize','1000000','-select_streams','v:0','-show_entries','stream=codec_name,width,height','-of','json',url],capture_output=True,text=True,timeout=15)
@@ -265,6 +313,13 @@ def main():
                 found.setdefault(stream['id'],{})[stream['url']]=stream
                 if source.startswith('languages/'):by_language[source.split('/')[-1]].add(stream['id'])
     if not loaded:sys.exit("Aucune source disponible : listes existantes conservées.")
+    try:
+        tdt_body=load_tdt(args.cached)
+    except (OSError,ValueError) as exc:
+        print('TDTChannels indisponible : '+type(exc).__name__+' ; catalogue revu en secours')
+        tdt_body=''
+    tdt_variants=merge_tdt(tdt_body,found,config)
+    print(f'TDTChannels : {tdt_variants} liens complémentaires candidats')
     added=discover(found,by_language,config)
     config+=added
     out=Path(args.output)
@@ -279,7 +334,7 @@ def main():
     config.sort(key=lambda c:(c['group'][:2], bool(c.get('auto')), c['title'].casefold() if c.get('auto') else ''))
     if args.plan:
         from collections import Counter
-        print(json.dumps(dict(total=len(config),automatic=len(added),groups=Counter(c['group'] for c in config)),ensure_ascii=False,indent=2))
+        print(json.dumps(dict(total=len(config),automatic=len(added),tdt_variants=tdt_variants,groups=Counter(c['group'] for c in config)),ensure_ascii=False,indent=2))
         return
     out.mkdir(parents=True,exist_ok=True)
     candidates=[]
@@ -293,10 +348,10 @@ def main():
         if prev and (urlparse(prev['url']).hostname in c['hosts'] or (not c.get('regional') and eligible(prev))):
             if not any(a['url']==prev['url'] for a in available):available.append(prev)
             # Prefer local success, then advertised HD and previously working endpoint.
-        available.sort(key=lambda a:(local_report.get((c['id'],digest(a['url'])),{}).get('status')!='OK',a['url']!=(prev or {}).get('url'),advertised(a['name']) or 720))
+        available.sort(key=lambda a:(local_report.get((c['id'],digest(a['url'])),{}).get('status')!='OK',a['url']!=(prev or {}).get('url'),not a.get('source','').startswith('TDTChannels'),advertised(a['name']) or 720))
         if len(available)>2:
             # Keep previous endpoint, then strongest candidate; do not exhaust every variant.
-            available[1:]=sorted(available[1:],key=lambda a:(local_report.get((c['id'],digest(a['url'])),{}).get('status')!='OK',advertised(a['name']) or 720))
+            available[1:]=sorted(available[1:],key=lambda a:(local_report.get((c['id'],digest(a['url'])),{}).get('status')!='OK',not a.get('source','').startswith('TDTChannels'),advertised(a['name']) or 720))
         candidates.append({**c,'available':available[:2]})
     def check(c):
         if not c['available']:return {**c,'status':'Absent','detail':'Source non trouvée ou hôte modifié'}
@@ -357,9 +412,10 @@ def main():
     write_playlist(out/'BERNY-TV-TOUTES-TEST.m3u',trial,epg)
     with (out/'audit.csv').open('w',encoding='utf-8-sig',newline='') as f:
         w=csv.writer(f);w.writerow(['Chaîne','Groupe','Statut','Détail','ID','Échecs consécutifs','Origine','EPG vérifié','Test Montréal'])
-        w.writerows((r['title'],display_group({**r,'group':'100 Chaînes à tester'}) if r['status']=='À tester au Canada' else display_group(r),r['status'],r['detail'],r['id'],r['failures'],'Découverte FAST' if r.get('auto') else 'Sélection','Oui' if r['id'] in guide_matches else 'Non confirmé',r.get('local','Non testé')) for r in results)
+        w.writerows((r['title'],display_group({**r,'group':'100 Chaînes à tester'}) if r['status']=='À tester au Canada' else display_group(r),r['status'],r['detail'],r['id'],r['failures'],r.get('source') or ('Découverte FAST' if r.get('auto') else 'Sélection'),'Oui' if r['id'] in guide_matches else 'Non confirmé',r.get('local','Non testé')) for r in results)
     from collections import Counter
     print(dict(Counter(r['status'] for r in results)))
     print(f'{len(verified)} chaînes dans BERNY-TV.m3u; {len(added)} découvertes / ajouts; {len(results)} candidates.')
 if __name__=='__main__':main()
+
 
