@@ -61,6 +61,25 @@ def probe_reliable(url):
             if st=='OK':return st,dt,alternative
     except (OSError,ValueError):pass
     return status,detail,url
+# Keep the internal discovery taxonomy stable; expose only the approved group names.
+DISPLAY_GROUPS = {'00A Favoris - Français': '00 Favoris (Français)', '00B Favorites - English': '00 Favoris (Anglais)', '00C Favoritos - Español': '00 Favoris (Espagnol)', '01 Québec - À tester': '100 Chaînes à tester', '02 Canada - À tester': '100 Chaînes à tester', '03 Actualités - Français': '07 Actualités', '04 News - English': '07 Actualités', '05 Español - Noticias y cultura': '07 Actualités', '06 Documentaires - Culture': '12 Documentaires et culture', '07 Musique - Concerts': '13 Musique et concerts', '08 Sports': '11 Sports', '09 Jeunesse': '15 Jeunesse', '11 Televisión - Español': '06 Télévision (Espagnol)', '12 Cuisine - Voyages': '14 Cuisine et voyages', '13 Cinéma - Français': '08 Cinéma et séries (Français)', '14 Movies - English': '09 Cinéma et séries (Anglais)', '15 Cine - Español': '10 Cinéma et séries (Espagnol)', '16 Séries - Français': '08 Cinéma et séries (Français)', '17 Series - English': '09 Cinéma et séries (Anglais)', '18 Series - Español': '10 Cinéma et séries (Espagnol)', '19 Entertainment - English': '05 Télévision (Anglais)'}
+GROUP_ORDER = ['00 Favoris (Français)', '00 Favoris (Anglais)', '00 Favoris (Espagnol)', '01 Québec', '02 Canada', '03 France', '04 Francophonie mondiale', '05 Télévision (Anglais)', '06 Télévision (Espagnol)', '07 Actualités', '08 Cinéma et séries (Français)', '09 Cinéma et séries (Anglais)', '10 Cinéma et séries (Espagnol)', '11 Sports', '12 Documentaires et culture', '13 Musique et concerts', '14 Cuisine et voyages', '15 Jeunesse', '100 Chaînes à tester']
+def display_group(r):
+    group=r['group']
+    if group in GROUP_ORDER:return group
+    if group in DISPLAY_GROUPS:return DISPLAY_GROUPS[group]
+    if group.startswith('01 Québec'):return '01 Québec'
+    if group.startswith('02 Canada'):return '02 Canada'
+    if group=='10 Télévision - Français':
+        country=r.get('id','').split('@')[0].rsplit('.',1)[-1].lower()
+        if country=='ca':return '01 Québec'
+        if country=='fr' and not r.get('id','').lower().startswith('tv5monde'):return '03 France'
+        return '04 Francophonie mondiale'
+    return group
+def group_rank(r):
+    group=display_group(r)
+    return GROUP_ORDER.index(group) if group in GROUP_ORDER else len(GROUP_ORDER)
+
 def publication_entries(results):
     """Geographic access cannot be verified by a foreign GitHub runner."""
     entries=[]; seen=set()
@@ -69,7 +88,7 @@ def publication_entries(results):
         if r['status'] in ('OK','Confirmé localement','Panne temporaire'):
             entries.append(r)
         elif r.get('regional') and r['status']=='À tester au Canada':
-            group='01 Québec - À tester' if r['group'].startswith('01') else '02 Canada - À tester'
+            group='100 Chaînes à tester'
             entries.append({**r,'group':group,'original_group':r['group']})
         else:continue
         seen.add(r['url'])
@@ -78,7 +97,9 @@ def quote(s):return str(s).replace('"',"'").replace('\r',' ').replace('\n',' ')
 def write_playlist(path, entries, epg):
     header='#EXTM3U'+(f' x-tvg-url="{quote(epg)}"' if epg else '')
     lines=[header]
-    for r in entries:
+    for r in sorted(entries,key=group_rank):
+        group=display_group(r)
+        r={**r,'original_group':r.get('original_group') or (r['group'] if group!=r['group'] else ''),'group':group}
         original=f' x-fluxora-category="{quote(r["original_group"])}"' if r.get('original_group') else ''
         location=f' x-fluxora-location="{quote(r["location"])}"' if r.get('location') else ''
         lines += [f'#EXTINF:-1 tvg-id="{quote(r["id"])}" tvg-name="{quote(r["title"])}" tvg-logo="{quote(r["logo"])}" group-title="{quote(r["group"])}"{original}{location},{quote(r["title"])}',r['url']]
@@ -336,8 +357,9 @@ def main():
     write_playlist(out/'BERNY-TV-TOUTES-TEST.m3u',trial,epg)
     with (out/'audit.csv').open('w',encoding='utf-8-sig',newline='') as f:
         w=csv.writer(f);w.writerow(['Chaîne','Groupe','Statut','Détail','ID','Échecs consécutifs','Origine','EPG vérifié','Test Montréal'])
-        w.writerows((r['title'],r['group'],r['status'],r['detail'],r['id'],r['failures'],'Découverte FAST' if r.get('auto') else 'Sélection','Oui' if r['id'] in guide_matches else 'Non confirmé',r.get('local','Non testé')) for r in results)
+        w.writerows((r['title'],display_group({**r,'group':'100 Chaînes à tester'}) if r['status']=='À tester au Canada' else display_group(r),r['status'],r['detail'],r['id'],r['failures'],'Découverte FAST' if r.get('auto') else 'Sélection','Oui' if r['id'] in guide_matches else 'Non confirmé',r.get('local','Non testé')) for r in results)
     from collections import Counter
     print(dict(Counter(r['status'] for r in results)))
     print(f'{len(verified)} chaînes dans BERNY-TV.m3u; {len(added)} découvertes / ajouts; {len(results)} candidates.')
 if __name__=='__main__':main()
+

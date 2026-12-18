@@ -13,6 +13,30 @@ Playlist M3U gratuite pour Formuler Z10 / MYTVOnline 2 : chaînes locales priori
 
 La liste principale présente les trois groupes de favoris en tête, sans duplication ni suppression des chaînes existantes. Les favoris sont choisis dans une présélection éditoriale (notoriété, diversité des régions, genres et disponibilité), non un classement mondial d'audience. Les flux temporairement en panne ne figurent pas dans ces groupes; le prochain contrôle utilise les candidats de remplacement, et les chaînes prioritaires réintègrent le groupe après validation. Les groupes M3U ne sont pas les étoiles/favoris natifs du lecteur; ceux-ci restent sous le contrôle de l'utilisateur. Les logos de chaînes et identifiants EPG existants sont conservés. Si la ville n'est pas pertinente ou connue, la région/pays de l'édition est indiqué. La version séparée ajoute cette région au nom visible.
 
+## Organisation des groupes
+
+- 00 Favoris (Français)
+- 00 Favoris (Anglais)
+- 00 Favoris (Espagnol)
+- 01 Québec
+- 02 Canada
+- 03 France
+- 04 Francophonie mondiale
+- 05 Télévision (Anglais)
+- 06 Télévision (Espagnol)
+- 07 Actualités
+- 08 Cinéma et séries (Français)
+- 09 Cinéma et séries (Anglais)
+- 10 Cinéma et séries (Espagnol)
+- 11 Sports
+- 12 Documentaires et culture
+- 13 Musique et concerts
+- 14 Cuisine et voyages
+- 15 Jeunesse
+- 100 Chaînes à tester
+
+Les groupes vides ne sont pas affichés. Les chaînes non confirmées au Canada sont regroupées sous 100 Chaînes à tester; les catégories internes restent conservées pour le générateur.
+
 ## Mise en service
 
 1. Créer un dépôt GitHub public **berny-tv** (aucun mot de passe, MAC, adresse personnelle ou jeton dans les fichiers).
@@ -62,3 +86,4 @@ La playlist facultative `BERNY-TV-TOUTES-TEST.m3u` contient toute la présélect
 - Guide : `https://epg.kanya.io/us/guide.xml` est une source XMLTV publique communautaire. Le constructeur vérifie les identifiants et horaires futurs, ajoute le lien à la playlist si des correspondances sont trouvées, sans recopier le catalogue. La couverture est partielle ; consulter la colonne EPG vérifié. Dans MYTVOnline 2, renseigner également cette URL XML dans la connexion M3U si nécessaire.
 - Depuis le Dell Windows, télécharger le ZIP du dépôt, l'extraire, installer Python 3 et FFmpeg depuis les sites officiels si absents puis double-cliquer `TESTER-MONTREAL.cmd`. Le test à six workers produit le dossier MONTREAL, sans toucher le dépôt GitHub.
 - Transmettre seulement `MONTREAL/montreal-local.csv` à ChatGPT pour intégration au dépôt si souhaitée. Le fichier contient identifiants de chaînes, hash des URL, dates UTC, résultats et résolutions ; aucun identifiant d'appareil ni adresse IP. Le générateur reconnaît ce rapport à la racine (validité 14 jours) pour prioriser les flux réellement reçus localement. Aucun échec local ponctuel ne déclenche une exclusion permanente. L'exécution sur le Dell doit être lancée par l'utilisateur ; le serveur distant ne peut pas tester sa connexion à sa place.
+

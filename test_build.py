@@ -61,13 +61,13 @@ class FluxoraTests(unittest.TestCase):
   from build import favorite_groups
   entries=[dict(id=str(i),title='Name '+str(i),group='04 Info',logo='https://example.org/logo.png',url='https://example.org/'+str(i),status='OK') for i in range(30)]
   entries[0]['status']='Panne temporaire'
-  choices={'00A Favoris - Français':[dict(id=str(i),location='Paris, France') for i in range(30)]}
+  choices={'00 Favoris (Français)':[dict(id=str(i),location='Paris, France') for i in range(30)]}
   main,fav=favorite_groups(entries,choices)
   self.assertEqual(len(main),30)
   self.assertEqual(len({r['id'] for r in main}),30)
   self.assertEqual(len(fav),25)
   self.assertEqual(main[0]['id'],'1')
-  self.assertEqual(main[0]['group'],'00A Favoris - Français')
+  self.assertEqual(main[0]['group'],'00 Favoris (Français)')
   self.assertNotIn('0',{r['id'] for r in fav})
   with tempfile.TemporaryDirectory() as tmp:
    p=Path(tmp)/'test.m3u';write_playlist(p,main,'')
@@ -81,7 +81,7 @@ class QuebecCoverageTests(unittest.TestCase):
   from build import publication_entries, favorite_groups
   r=dict(id='tva',title='TVA Montréal',group='01 Québec - Montréal',logo='',url='https://example.org/live',regional=True,status='À tester au Canada')
   entries=publication_entries([r])
-  self.assertEqual(entries[0]['group'],'01 Québec - À tester')
+  self.assertEqual(entries[0]['group'],'100 Chaînes à tester')
   self.assertEqual(entries[0]['original_group'],r['group'])
   self.assertEqual(favorite_groups(entries,{'FR':[{'id':'tva','location':'Montréal'}]})[1],[])
  def test_nonregional_pending_excluded(self):
@@ -91,3 +91,13 @@ class QuebecCoverageTests(unittest.TestCase):
   from build import sd_variant
   body='#EXTM3U\n#EXT-X-STREAM-INF:BANDWIDTH=1000,RESOLUTION=640x360\nlow.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=500,RESOLUTION=320x180\nhttps://other.example/foo.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=5000,RESOLUTION=1920x1080\nhigh.m3u8'
   self.assertEqual(sd_variant('https://example.org/master.m3u8',body),'https://example.org/low.m3u8')
+
+
+class DisplayGroupTests(unittest.TestCase):
+ def test_display_groups_and_order(self):
+  from build import display_group,group_rank
+  self.assertEqual(display_group(dict(group='10 Télévision - Français',id='6ter.fr@SD')),'03 France')
+  self.assertEqual(display_group(dict(group='10 Télévision - Français',id='RTS.ch@SD')),'04 Francophonie mondiale')
+  self.assertEqual(display_group(dict(group='01 Québec - FAST français')),'01 Québec')
+  self.assertEqual(display_group(dict(group='16 Séries - Français')),'08 Cinéma et séries (Français)')
+  self.assertGreater(group_rank(dict(group='100 Chaînes à tester')),group_rank(dict(group='15 Jeunesse')))

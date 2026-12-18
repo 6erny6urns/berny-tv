@@ -1,5 +1,5 @@
 {
-  "00A Favoris - Français": [
+  "00 Favoris (Français)": [
     {
       "id": "TVA.ca@CFTMDT",
       "location": "Montréal, Québec"
@@ -153,7 +153,7 @@
       "location": "International"
     }
   ],
-  "00B Favorites - English": [
+  "00 Favoris (Anglais)": [
     {
       "id": "CBCTelevision.ca@CBMTDT",
       "location": "Montréal, Québec"
@@ -299,7 +299,7 @@
       "location": "India"
     }
   ],
-  "00C Favoritos - Español": [
+  "00 Favoris (Espagnol)": [
     {
       "id": "CNNenEspanol.us@SD",
       "location": "Estados Unidos"
