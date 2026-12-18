@@ -67,7 +67,7 @@ class FluxoraTests(unittest.TestCase):
   self.assertEqual(len({r['id'] for r in main}),30)
   self.assertEqual(len(fav),25)
   self.assertEqual(main[0]['id'],'1')
-  self.assertEqual(main[0]['group'],'00 Favoris (Français)')
+  self.assertEqual(main[0]['group'],'00 Favoris')
   self.assertNotIn('0',{r['id'] for r in fav})
   with tempfile.TemporaryDirectory() as tmp:
    p=Path(tmp)/'test.m3u';write_playlist(p,main,'')
@@ -99,7 +99,7 @@ class DisplayGroupTests(unittest.TestCase):
   self.assertEqual(display_group(dict(group='10 Télévision - Français',id='6ter.fr@SD')),'03 France')
   self.assertEqual(display_group(dict(group='10 Télévision - Français',id='RTS.ch@SD')),'04 Francophonie mondiale')
   self.assertEqual(display_group(dict(group='01 Québec - FAST français')),'01 Québec')
-  self.assertEqual(display_group(dict(group='16 Séries - Français')),'08 Cinéma et séries')
+  self.assertEqual(display_group(dict(group='16 Séries - Français')),'08 Cinéma et séries - Autres sources')
   self.assertGreater(group_rank(dict(group='100 Chaînes à tester')),group_rank(dict(group='13 Jeunesse')))
 
 
@@ -132,3 +132,21 @@ class FreeTVTests(unittest.TestCase):
   self.assertEqual(n,1)
   self.assertEqual(list(found['Foo.ca@SD']),['https://approved.example/a.m3u8'])
   self.assertEqual(review[0][0],'6ter')
+
+class CinemaSourceTests(unittest.TestCase):
+ def test_actual_source_groups(self):
+  from build import display_group
+  base=dict(group='14 Movies - English',title='Classic Movies')
+  self.assertEqual(display_group({**base,'url':'https://network-movies-rakuten.amagi.tv/a.m3u8'}),'08 Cinéma et séries - Rakuten')
+  self.assertEqual(display_group({**base,'url':'https://network-movies.roku.wurl.tv/a.m3u8'}),'08 Cinéma et séries - Roku')
+  self.assertEqual(display_group({**base,'url':'https://random.example/rakuten/a.m3u8'}),'08 Cinéma et séries - Autres sources')
+ def test_regional_shortcuts(self):
+  from build import regional_shortcuts
+  entries=[dict(id='x',group='100 Chaînes à tester',original_group='01 Québec - Régions',title='Test')]
+  self.assertEqual(regional_shortcuts(entries)[0]['title'],'Test — À tester')
+ def test_free_tv_alias_no_dup(self):
+  from build import merge_free_tv
+  found={}
+  c=dict(id='CPACFrench.ca@SD',title='CPAC Français',group='02 Canada',hosts=['valid.example'],free_tv_ids=['CPACFrench.ca'])
+  body='#EXTM3U\n#EXTINF:-1 tvg-id="CPACFrench.ca",CPAC (FR)\nhttps://valid.example/a.m3u8\n'
+  self.assertEqual(merge_free_tv(body,found,[c])[0],1)

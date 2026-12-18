@@ -88,7 +88,9 @@ def merge_free_tv(body,found,config):
     for c in config:
         root=c['id'].split('@')[0].casefold()
         by_root.setdefault(root,[]).append(c)
-        for alias in c.get('free_tv_ids',[]):by_root.setdefault(alias.casefold(),[]).append(c)
+        for alias in c.get('free_tv_ids',[]):
+            bucket=by_root.setdefault(alias.casefold(),[])
+            if not any(x['id']==c['id'] for x in bucket):bucket.append(c)
     reviewed=[]; added=0
     known_roots={}
     for ident in found:
@@ -112,7 +114,7 @@ def merge_free_tv(body,found,config):
             if eligible(existing) and stream['url'] not in dest:
                 dest[stream['url']]={**stream,'id':ident,'genre':existing['genre'],'source':'Free-TV'}
                 added+=1
-        if re.search(r'6ter|télé.?québec|tele.?quebec|noovo|cpac|unis tv|tva',stream['name'],re.I):
+        if re.search(r'^(?:6ter|télé.?québec|tele.?quebec|noovo|cpac|unis tv|tva)(?:\b|$)',stream['name'],re.I) and (root.endswith(('.ca','.fr')) or 'noovo' in stream['name'].casefold()):
             reviewed.append((stream['name'],stream['id'],urlparse(stream['url']).hostname or '', 'Source communautaire — contrôle des droits et réception requis'))
     return added,reviewed
 
@@ -159,11 +161,31 @@ def probe_reliable(url):
     return status,detail,url
 # Keep the internal discovery taxonomy stable; expose only the approved group names.
 DISPLAY_GROUPS = {'00A Favoris - Français': '00 Favoris (Français)', '00B Favorites - English': '00 Favoris (Anglais)', '00C Favoritos - Español': '00 Favoris (Espagnol)', '01 Québec - À tester': '100 Chaînes à tester', '02 Canada - À tester': '100 Chaînes à tester', '03 Actualités - Français': '07 Actualités', '04 News - English': '07 Actualités', '05 Español - Noticias y cultura': '07 Actualités', '06 Documentaires - Culture': '10 Documentaires et culture', '07 Musique - Concerts': '11 Musique et concerts', '08 Sports': '09 Sports', '09 Jeunesse': '13 Jeunesse', '11 Televisión - Español': '06 Monde hispanophone', '12 Cuisine - Voyages': '12 Cuisine et voyages', '13 Cinéma - Français': '08 Cinéma et séries', '14 Movies - English': '08 Cinéma et séries', '15 Cine - Español': '08 Cinéma et séries', '16 Séries - Français': '08 Cinéma et séries', '17 Series - English': '08 Cinéma et séries', '18 Series - Español': '08 Cinéma et séries', '19 Entertainment - English': '05 Monde anglophone', '05 Télévision (Anglais)': '05 Monde anglophone', '06 Télévision (Espagnol)': '06 Monde hispanophone', '08 Cinéma et séries (Français)': '08 Cinéma et séries', '09 Cinéma et séries (Anglais)': '08 Cinéma et séries', '10 Cinéma et séries (Espagnol)': '08 Cinéma et séries', '11 Sports': '09 Sports', '12 Documentaires et culture': '10 Documentaires et culture', '13 Musique et concerts': '11 Musique et concerts', '14 Cuisine et voyages': '12 Cuisine et voyages', '15 Jeunesse': '13 Jeunesse'}
-GROUP_ORDER = ['00 Favoris (Français)', '00 Favoris (Anglais)', '00 Favoris (Espagnol)', '01 Québec', '02 Canada', '03 France', '04 Francophonie mondiale', '05 Monde anglophone', '06 Monde hispanophone', '07 Actualités', '08 Cinéma et séries', '09 Sports', '10 Documentaires et culture', '11 Musique et concerts', '12 Cuisine et voyages', '13 Jeunesse', '100 Chaînes à tester']
+CINEMA_PROVIDERS=['Rakuten','Roku','Samsung TV Plus','Sony One','Xumo','Vizio','Plex','Pluto TV','Tubi','Publica','RTVE','Autres sources']
+GROUP_ORDER = ['00 Favoris','01 Québec','02 Canada','03 France','04 Francophonie mondiale','05 Monde anglophone','06 Monde hispanophone','07 Actualités'] + ['08 Cinéma et séries - '+n for n in CINEMA_PROVIDERS] + ['09 Sports','10 Documentaires et culture','11 Musique et concerts','12 Cuisine et voyages','13 Jeunesse','100 Chaînes à tester']
+def cinema_provider(r):
+    # Endpoint labels are distribution evidence, not proof of Canadian catalogue availability.
+    host=(urlparse(r.get('url','')).hostname or '').lower()
+    title=r.get('title',r.get('name',''))
+    if re.match(r'Sony (?:One|Canal)\b',title,re.I):return 'Sony One'
+    if host.endswith('.delivery.roku.com'):return 'Roku'
+    if host.endswith('.tubi.video'):return 'Tubi'
+    if host.endswith('.samsungtv.plus'):return 'Samsung TV Plus'
+    if host.endswith('.pluto.tv'):return 'Pluto TV'
+    if host.endswith('.plex.tv'):return 'Plex'
+    if host.endswith('.rtve.es'):return 'RTVE'
+    if host.endswith('.getpublica.com'):return 'Publica'
+    if host.endswith(('.amagi.tv','.wurl.tv','.wurl.com','.otteravision.com')):
+        for token,provider in [('rakuten','Rakuten'),('roku','Roku'),('samsung','Samsung TV Plus'),('xumo','Xumo'),('vizio','Vizio'),('plex','Plex'),('pluto','Pluto TV'),('tubi','Tubi')]:
+            if re.search(r'(?:^|[.-])'+token+r'(?:[.-]|au|mexico|uk|us|ca|gb|es|fr|de|$)',host):return provider
+    return 'Autres sources'
 def display_group(r):
     group=r['group']
+    if group.startswith('00') and ('Favoris' in group or 'Favorites' in group or 'Favoritos' in group):return '00 Favoris'
     if group in GROUP_ORDER:return group
-    if group in DISPLAY_GROUPS:return DISPLAY_GROUPS[group]
+    mapped=DISPLAY_GROUPS.get(group,group)
+    if mapped=='08 Cinéma et séries':return '08 Cinéma et séries - '+cinema_provider(r)
+    if mapped!=group:return mapped
     if group.startswith('01 Québec'):return '01 Québec'
     if group.startswith('02 Canada'):return '02 Canada'
     if group=='10 Télévision - Français':
@@ -230,17 +252,26 @@ def favorite_groups(entries, preferences, limit=25):
             ident=choice['id']; r=by_id.get(ident)
             if not r or ident in selected or r.get('status') not in ('OK','Confirmé localement'):
                 continue
-            item={**r,'original_group':r['group'],'group':group,'location':choice['location']}
+            item={**r,'original_group':r['group'],'group':'00 Favoris','location':choice['location']}
             front.append(item)
             standalone.append({**item,'title':r['title']+' — '+choice['location'].replace(',',' ·')})
             selected.add(ident); count+=1
             if count>=limit:break
     return front+list(entries),standalone
 
+def regional_shortcuts(entries):
+    items=[]
+    for r in entries:
+        if r['group']!='100 Chaînes à tester':continue
+        origin=r.get('original_group','')
+        if origin.startswith(('01 Québec','02 Canada')):
+            items.append({**r,'group':origin,'title':r['title']+' — À tester'})
+    return items
+
 def write_favorites(out, entries, epg):
     prefs=json.loads((BASE/'favorites.json').read_text(encoding='utf-8'))
     main, fav=favorite_groups(entries,prefs)
-    write_playlist(out/'BERNY-TV.m3u',main,epg)
+    write_playlist(out/'BERNY-TV.m3u',main+regional_shortcuts(entries),epg)
     write_playlist(out/'BERNY-TV-FAVORIS.m3u',fav,epg)
     return fav
 

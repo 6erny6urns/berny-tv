@@ -11,13 +11,11 @@ Playlist M3U gratuite pour Formuler Z10 / MYTVOnline 2 : chaînes locales priori
 - [Favoris FLUXORA](https://raw.githubusercontent.com/6erny6urns/berny-tv/main/BERNY-TV-FAVORIS.m3u) : jusqu'à 25 chaînes prioritaires par langue (FR/EN/ES), avec ville ou zone éditoriale indiquée dans le nom.
 - [Cinéma gratuit à la demande](CINEMA-GRATUIT.md) : annuaire des applications et catalogues officiels.
 
-La liste principale présente les trois groupes de favoris en tête, avec des raccourcis vers les chaînes également présentes dans leur catégorie. Les favoris sont choisis dans une présélection éditoriale (notoriété, diversité des régions, genres et disponibilité), non un classement mondial d'audience. Les flux temporairement en panne ne figurent pas dans ces groupes; le prochain contrôle utilise les candidats de remplacement, et les chaînes prioritaires réintègrent le groupe après validation. Les groupes M3U ne sont pas les étoiles/favoris natifs du lecteur; ceux-ci restent sous le contrôle de l'utilisateur. Les logos de chaînes et identifiants EPG existants sont conservés. Si la ville n'est pas pertinente ou connue, la région/pays de l'édition est indiqué. La version séparée ajoute cette région au nom visible.
+La liste principale présente le groupe unique 00 Favoris en tête, avec des raccourcis vers les chaînes également présentes dans leur catégorie. Les favoris sont choisis dans une présélection éditoriale (notoriété, diversité des régions, genres et disponibilité), non un classement mondial d'audience. Les flux temporairement en panne ne figurent pas dans ces groupes; le prochain contrôle utilise les candidats de remplacement, et les chaînes prioritaires réintègrent le groupe après validation. Les groupes M3U ne sont pas les étoiles/favoris natifs du lecteur; ceux-ci restent sous le contrôle de l'utilisateur. Les logos de chaînes et identifiants EPG existants sont conservés. Si la ville n'est pas pertinente ou connue, la région/pays de l'édition est indiqué. La version séparée ajoute cette région au nom visible.
 
 ## Organisation des groupes
 
-- 00 Favoris (Français)
-- 00 Favoris (Anglais)
-- 00 Favoris (Espagnol)
+- 00 Favoris
 - 01 Québec
 - 02 Canada
 - 03 France
@@ -25,7 +23,18 @@ La liste principale présente les trois groupes de favoris en tête, avec des ra
 - 05 Monde anglophone
 - 06 Monde hispanophone
 - 07 Actualités
-- 08 Cinéma et séries
+- 08 Cinéma et séries - Rakuten
+- 08 Cinéma et séries - Roku
+- 08 Cinéma et séries - Samsung TV Plus
+- 08 Cinéma et séries - Sony One
+- 08 Cinéma et séries - Xumo
+- 08 Cinéma et séries - Vizio
+- 08 Cinéma et séries - Plex
+- 08 Cinéma et séries - Pluto TV
+- 08 Cinéma et séries - Tubi
+- 08 Cinéma et séries - Publica
+- 08 Cinéma et séries - RTVE
+- 08 Cinéma et séries - Autres sources
 - 09 Sports
 - 10 Documentaires et culture
 - 11 Musique et concerts
@@ -99,9 +108,13 @@ La playlist facultative `BERNY-TV-TOUTES-TEST.m3u` contient toute la présélect
 
 ## FLUXORA Discovery — nouvelle organisation
 
-- Les trois groupes de favoris contiennent les 25 chaînes prioritaires disponibles chacun, en plus de leur catégorie d'origine (raccourcis, mêmes identifiants EPG). Le nombre d'entrées n'est donc pas le nombre de chaînes uniques. Certains lecteurs peuvent fusionner ces entrées.
+- Le groupe unique 00 Favoris contient jusqu’à 25 chaînes prioritaires par langue, en plus de leur catégorie d'origine (raccourcis, mêmes identifiants EPG). Le nombre d'entrées n'est donc pas le nombre de chaînes uniques. Certains lecteurs peuvent fusionner ces entrées.
 - Les sections cinéma et séries sont fusionnées. 01 Québec et 02 Canada restent visibles si au moins une chaîne y est validée.
 - Free-TV est consultée chaque jour en complément de TDTChannels et IPTV-org. Le rapprochement se fait par identifiants stables et hôtes déjà approuvés, pas par nom approximatif. Les candidats québécois et 6ter non validés figurent dans discovery-review.csv, sans liens non autorisés. Le 6ter de M6+ est restreint géographiquement ; pas de contournement.
 - Six alternatives au maximum par chaîne, avec priorité à la réception et aux anciens flux fonctionnels, vérification ffprobe des pistes audio/vidéo, recours SD en cas d'échec. La présence de pistes ne prouve pas que tout le contenu est décodable ou visible à Montréal.
 - Protection contre une baisse brutale : si la couverture chute de plus de 25 %, la publication est annulée et l'ancienne liste est conservée. Les contrôles GitHub ne simulent pas une connexion québécoise.
 - Annuaire légal VOD : voir CINEMA-GRATUIT.md. Le moteur de découverte séparé consulte les films référencés par Wikidata et les fichiers Wikimedia Commons explicitement sous licence libre. Une playlist VOD n'est publiée que si plus de 50 films longs ont été vérifiés. Aucun lien d'application ni lien protégé n'est converti en faux flux vidéo.
+
+
+## Bibliothèque par source
+Un seul groupe 00 Favoris garde la sélection initiale (jusqu'à 25 par langue). Les sections 08 classent les flux existants selon le fournisseur identifiable dans leur adresse ou leur marque ; les autres restent dans Autres sources. Un nom Rakuten/Roku/Samsung indique une provenance technique, pas un abonnement ni un accès au catalogue officiel canadien. Les chaînes régionales non validées sont également accessibles dans Québec/Canada avec le suffixe À tester. Télé-Québec et CPAC font l'objet d'un contrôle du flux candidat public ; le direct de Télé-Québec est aussi disponible sur telequebec.tv, avec DRM sur certains contenus. Aucune garantie de lecture M3U. 6ter demeure non intégrée sans flux canadien autorisé.

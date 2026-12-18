@@ -2324,5 +2324,35 @@
     "free_tv_ids": [
       "CPACFrench.ca"
     ]
+  },
+  {
+    "id": "ICITelevision.ca@CFHDDT",
+    "title": "ICI Télévision Montréal (multiculturelle)",
+    "group": "01 Québec - Montréal",
+    "hosts": [
+      "amdici.akamaized.net"
+    ],
+    "direct": [
+      "https://amdici.akamaized.net/hls/live/873426/ICI-Live-Stream/master.m3u8"
+    ]
+  },
+  {
+    "id": "CIVMDT.ca@SD",
+    "title": "Télé-Québec",
+    "group": "01 Québec - Montréal",
+    "hosts": [
+      "bcovlive-a.akamaihd.net"
+    ],
+    "free_tv_ids": [
+      "CIVMDT.ca"
+    ]
+  },
+  {
+    "id": "CityNewsEdmonton.ca@SD",
+    "title": "CityNews Edmonton",
+    "group": "02 Canada - English",
+    "hosts": [
+      "citynewsregional.akamaized.net"
+    ]
   }
 ]
