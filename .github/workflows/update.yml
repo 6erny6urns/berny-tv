@@ -7,6 +7,8 @@ on:
     paths:
       - build.py
       - channels.json
+      - test_build.py
+      - discover_vod.py
       - .github/workflows/update.yml
 permissions:
   contents: write
@@ -16,7 +18,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - name: Installer ffprobe
@@ -29,7 +31,19 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add BERNY-TV*.m3u audit.csv
+          git add BERNY-TV*.m3u audit.csv discovery-review.csv
           if git diff --cached --quiet; then exit 0; fi
           git commit -m 'Actualisation IPTV'
+          git push
+      - name: Découvrir les films libres (facultatif)
+        timeout-minutes: 8
+        continue-on-error: true
+        run: python3 discover_vod.py
+      - name: Enregistrer le catalogue VOD
+        if: always()
+        run: |
+          if [ -f vod-review.csv ]; then git add vod-review.csv; fi
+          if [ -f BERNY-TV-VOD.m3u ]; then git add BERNY-TV-VOD.m3u; fi
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Actualisation VOD libre'
           git push
