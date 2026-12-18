@@ -115,8 +115,6 @@ https://live.telemadrid.cross-media.es/6389768804112/eu-central-1/6416060453001/
 https://dfk2a268yviz9.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ddiii1m6jt6of/CanalSurAndaluciaES.m3u8
 #EXTINF:-1 tvg-id="Canal26.ar@SD" tvg-name="Canal 26 Argentina — Buenos Aires · Argentina" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Canal_26_logo_%282022%29.svg/500px-Canal_26_logo_%282022%29.svg.png" group-title="00 Favoris (Espagnol)" x-fluxora-category="05 Español - Noticias y cultura" x-fluxora-location="Buenos Aires, Argentina",Canal 26 Argentina — Buenos Aires · Argentina
 https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8
-#EXTINF:-1 tvg-id="T13EnVivo.cl@SD" tvg-name="T13 Chile — Santiago · Chile" tvg-logo="https://i.imgur.com/2Vlkl2x.png" group-title="00 Favoris (Espagnol)" x-fluxora-category="05 Español - Noticias y cultura" x-fluxora-location="Santiago, Chile",T13 Chile — Santiago · Chile
-https://redirector.dps.live/hls/t13/playlist.m3u8
 #EXTINF:-1 tvg-id="CanalOnce.mx@HD" tvg-name="Canal Once México — Ciudad de México" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2b/Canal_Once_logo_2025.png" group-title="00 Favoris (Espagnol)" x-fluxora-category="05 Español - Noticias y cultura" x-fluxora-location="Ciudad de México",Canal Once México — Ciudad de México
 https://vivo.canaloncelive.tv/securepkgr3/oncemexico/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal22Nacional.mx@SD" tvg-name="Canal 22 México — Ciudad de México" tvg-logo="https://i.imgur.com/6qiYvhe.png" group-title="00 Favoris (Espagnol)" x-fluxora-category="05 Español - Noticias y cultura" x-fluxora-location="Ciudad de México",Canal 22 México — Ciudad de México
@@ -149,3 +147,5 @@ https://5e50264bd6766.streamlock.net/canal442/videocanal442/playlist.m3u8
 https://congresodirecto.akamaized.net/hls/live/2037973/canalparlamento/master.m3u8
 #EXTINF:-1 tvg-id="Clan.es@SD" tvg-name="Clan — España" tvg-logo="https://i.ibb.co/vv3FC2Nv/clan.png" group-title="00 Favoris (Espagnol)" x-fluxora-category="09 Jeunesse" x-fluxora-location="España",Clan — España
 https://lge-lgla2.otteravision.com/lge/lgcla/lgcla.m3u8
+#EXTINF:-1 tvg-id="TelevisionCanaria.es@SD" tvg-name="Televisión Canaria — Canarias · España" tvg-logo="https://rtvc.es/archivos/2020/03/logo-mobilretina.png" group-title="00 Favoris (Espagnol)" x-fluxora-category="11 Televisión - Español" x-fluxora-location="Canarias, España",Televisión Canaria — Canarias · España
+https://rtvclive.flumotion.cloud/rtvc1live/smil:channel1PRG.smil/playlist.m3u8
