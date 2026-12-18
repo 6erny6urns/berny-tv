@@ -12,10 +12,12 @@ ICI Radio-Canada Ottawa / Gatineau,100 Chaînes à tester,À tester au Canada,R�
 Noovo Cinéma,100 Chaînes à tester,À tester au Canada,Région Canada; validation locale requise,NoovoCinema.ca@FAST,0,Sélection,Non confirmé,Non testé
 Noovo Comédies,100 Chaînes à tester,À tester au Canada,Région Canada; validation locale requise,NoovoComedies.ca@FAST,0,Sélection,Non confirmé,Non testé
 Noovo Téléréalités,100 Chaînes à tester,À tester au Canada,Région Canada; validation locale requise,NoovoTelerealites.ca@FAST,0,Sélection,Non confirmé,Non testé
-CityNews Toronto,02 Canada,Panne temporaire,Ancien flux conservé : 1/2 échecs,CityNewsToronto.ca@SD,1,IPTV-org,Non confirmé,Non testé
+ICI Télévision Montréal (multiculturelle),01 Québec,OK,1280x720,ICITelevision.ca@CFHDDT,0,Sélection,Non confirmé,Non testé
+Télé-Québec,01 Québec,Échec,Pistes vidéo/audio non confirmées,CIVMDT.ca@SD,1,Free-TV,Non confirmé,Non testé
+CityNews Toronto,02 Canada,OK,960x540,CityNewsToronto.ca@SD,0,IPTV-org,Non confirmé,Non testé
 CityNews Vancouver,02 Canada,OK,1280x720,CityNewsVancouver.ca@SD,0,IPTV-org,Non confirmé,Non testé
 CityNews Calgary,02 Canada,OK,1280x720,CityNewsCalgary.ca@SD,0,IPTV-org,Non confirmé,Non testé
-CPAC English,02 Canada,Échec,Pistes vidéo/audio non confirmées,CPACEnglish.ca@SD,8,IPTV-org,Non confirmé,Non testé
+CPAC English,02 Canada,Échec,Pistes vidéo/audio non confirmées,CPACEnglish.ca@SD,9,IPTV-org,Non confirmé,Non testé
 CBC News (flux Roku),02 Canada,OK,1920x1080,CBCNewsNetwork.ca@SD,0,IPTV-org,Oui,Non testé
 ICI Radio-Canada Ontario,100 Chaînes à tester,À tester au Canada,Région Canada; validation locale requise,IciRadioCanadaTele.ca@CBLFTDT,0,IPTV-org,Non confirmé,Non testé
 ICI Radio-Canada Alberta,100 Chaînes à tester,À tester au Canada,Région Canada; validation locale requise,IciRadioCanadaTele.ca@CBXFTDT,0,IPTV-org,Non confirmé,Non testé
@@ -44,7 +46,8 @@ CBC News BC,100 Chaînes à tester,À tester au Canada,Région Canada; validatio
 CBC News Explore,100 Chaînes à tester,À tester au Canada,Région Canada; validation locale requise,CBCNewsExplore.ca@FAST,0,Sélection,Non confirmé,Non testé
 CBC News Toronto,100 Chaînes à tester,À tester au Canada,Région Canada; validation locale requise,CBCNewsToronto.ca@FAST,0,Sélection,Non confirmé,Non testé
 Schitt’s Creek Channel,100 Chaînes à tester,À tester au Canada,Région Canada; validation locale requise,SchittsCreek.ca@FAST,0,Sélection,Non confirmé,Non testé
-CPAC Français,02 Canada,Absent,Source non trouvée ou hôte modifié,CPACFrench.ca@SD,1,Sélection,Non confirmé,Non testé
+CPAC Français,02 Canada,Échec,Pistes vidéo/audio non confirmées,CPACFrench.ca@SD,2,Free-TV,Non confirmé,Non testé
+CityNews Edmonton,02 Canada,OK,960x540,CityNewsEdmonton.ca@SD,0,IPTV-org,Non confirmé,Non testé
 CGTN Français,07 Actualités,OK,1920x1080,CGTNFrench.cn@SD,0,IPTV-org,Non confirmé,Non testé
 franceinfo,07 Actualités,OK,1280x720,Franceinfo.fr@SD,0,IPTV-org,Non confirmé,Non testé
 Euronews Français,07 Actualités,OK,1280x720,EuronewsFrench.fr@SD,0,IPTV-org,Non confirmé,Non testé
@@ -54,19 +57,19 @@ France 24 Français,07 Actualités,OK,1920x1080,France24.fr@French,0,Sélection,
 Africanews Français,07 Actualités,OK,1280x720,AfricanewsFrench.fr@SD,0,IPTV-org,Non confirmé,Non testé
 BFM TV,07 Actualités,OK,1920x1080,BFMTV.fr@SD,0,IPTV-org,Non confirmé,Non testé
 BFM 2,07 Actualités,OK,1920x1080,BFM2.fr@HD,0,IPTV-org,Non confirmé,Non testé
-RTS Info Suisse,07 Actualités,Échec,Pistes vidéo/audio non confirmées,RTSInfo.ch@SD,8,IPTV-org,Non confirmé,Non testé
+RTS Info Suisse,07 Actualités,Échec,Pistes vidéo/audio non confirmées,RTSInfo.ch@SD,9,IPTV-org,Non confirmé,Non testé
 Medi 1 TV Afrique,07 Actualités,OK,426x240,Medi1TVAfrique.ma@SD,0,Sélection,Non confirmé,Non testé
 Medi 1 TV Maghreb,07 Actualités,OK,1920x1080,Medi1TVMaghreb.ma@SD,0,IPTV-org,Non confirmé,Non testé
-Canal 9 Suisse,07 Actualités,Échec,Pistes vidéo/audio non confirmées,Canal9.ch@SD,8,IPTV-org,Non confirmé,Non testé
-BX1 Bruxelles,07 Actualités,Panne temporaire,Ancien flux conservé : 1/2 échecs,BX1.be@SD,1,Sélection,Non confirmé,Non testé
+Canal 9 Suisse,07 Actualités,Échec,Pistes vidéo/audio non confirmées,Canal9.ch@SD,9,IPTV-org,Non confirmé,Non testé
+BX1 Bruxelles,07 Actualités,Panne temporaire,Ancien flux conservé : 2/2 échecs,BX1.be@SD,2,Sélection,Non confirmé,Non testé
 Matélé Belgique,07 Actualités,OK,1920x1080,Matele.be@SD,0,IPTV-org,Non confirmé,Non testé
-Télé MB Belgique,07 Actualités,Échec,Pistes vidéo/audio non confirmées,TeleMB.be@SD,8,IPTV-org,Non confirmé,Non testé
-RTB Burkina Faso,07 Actualités,Échec,Pistes vidéo/audio non confirmées,RTB.bf@SD,8,IPTV-org,Non confirmé,Non testé
+Télé MB Belgique,07 Actualités,Échec,Pistes vidéo/audio non confirmées,TeleMB.be@SD,9,IPTV-org,Non confirmé,Non testé
+RTB Burkina Faso,07 Actualités,Échec,Pistes vidéo/audio non confirmées,RTB.bf@SD,9,IPTV-org,Non confirmé,Non testé
 Africa 24,07 Actualités,OK,1920x1080,Africa24.fr@SD,0,IPTV-org,Non confirmé,Non testé
 DW English,07 Actualités,OK,1920x1080,DW.de@English,0,TDTChannels,Non confirmé,Non testé
 ABC News Live 1,07 Actualités,OK,1920x1080,ABCNewsLive1.us@SD,0,IPTV-org,Non confirmé,Non testé
-CBS News New York,07 Actualités,Échec,Pistes vidéo/audio non confirmées,CBSNewsNewYork.us@SD,8,IPTV-org,Non confirmé,Non testé
-CBS News Boston,07 Actualités,Échec,Pistes vidéo/audio non confirmées,CBSNewsBoston.us@SD,8,IPTV-org,Non confirmé,Non testé
+CBS News New York,07 Actualités,Échec,Pistes vidéo/audio non confirmées,CBSNewsNewYork.us@SD,9,IPTV-org,Non confirmé,Non testé
+CBS News Boston,07 Actualités,Échec,Pistes vidéo/audio non confirmées,CBSNewsBoston.us@SD,9,IPTV-org,Non confirmé,Non testé
 NBC News NOW,07 Actualités,OK,1920x1080,NBCNewsNOW.us@SD,0,IPTV-org,Oui,Non testé
 Bloomberg Originals,07 Actualités,OK,1920x1080,BloombergOriginals.us@US,0,IPTV-org,Non confirmé,Non testé
 CGTN English,07 Actualités,OK,1920x1080,CGTN.cn@SD,0,IPTV-org,Non confirmé,Non testé
@@ -74,15 +77,15 @@ Arirang,07 Actualités,OK,1920x1080,ArirangUN.kr@SD,0,IPTV-org,Non confirmé,Non
 France 24 English,07 Actualités,OK,1280x720,France24.fr@English,0,Sélection,Non confirmé,Non testé
 Al Jazeera English,07 Actualités,OK,426x240,AlJazeera.qa@English,0,Sélection,Non confirmé,Non testé
 Africanews English,07 Actualités,OK,1280x720,AfricanewsEnglish.fr@SD,0,IPTV-org,Non confirmé,Non testé
-NHK World Japan,07 Actualités,Panne temporaire,Ancien flux conservé : 1/2 échecs,NHKWorldJapan.jp@SD,1,Sélection,Non confirmé,Non testé
+NHK World Japan,07 Actualités,OK,1920x1080,NHKWorldJapan.jp@SD,0,IPTV-org,Non confirmé,Non testé
 ABC News Australia,07 Actualités,OK,1280x720,ABCNews.au@Sydney,0,IPTV-org,Non confirmé,Non testé
 Scripps News,07 Actualités,OK,1280x720,ScrippsNews.us@SD,0,IPTV-org,Oui,Non testé
-CNN Headlines,07 Actualités,Échec,Pistes vidéo/audio non confirmées,CNNHeadlines.us@SD,8,IPTV-org,Non confirmé,Non testé
+CNN Headlines,07 Actualités,Échec,Pistes vidéo/audio non confirmées,CNNHeadlines.us@SD,9,IPTV-org,Non confirmé,Non testé
 CNN News 18 India,07 Actualités,OK,1920x1080,CNNNews18.in@SD,0,IPTV-org,Non confirmé,Non testé
 India Today,07 Actualités,OK,1920x1080,IndiaToday.in@SD,0,IPTV-org,Non confirmé,Non testé
 NDTV 24x7,07 Actualités,OK,640x360,NDTV.in@SD,0,Sélection,Non confirmé,Non testé
 NDTV Profit,07 Actualités,OK,1920x1080,NDTVProfit.in@SD,0,IPTV-org,Non confirmé,Non testé
-GB News,07 Actualités,Échec,Pistes vidéo/audio non confirmées,GBNews.uk@SD,8,IPTV-org,Non confirmé,Non testé
+GB News,07 Actualités,Échec,Pistes vidéo/audio non confirmées,GBNews.uk@SD,9,IPTV-org,Non confirmé,Non testé
 United Nations Web TV,07 Actualités,OK,1920x1080,UNWebTV.us@SD,0,IPTV-org,Non confirmé,Non testé
 Newsmax 2,07 Actualités,OK,1920x1080,Newsmax2.us@SD,0,IPTV-org,Oui,Non testé
 TeleSUR English,07 Actualités,OK,1920x1080,Telesur.ve@EnglishHD,0,IPTV-org,Non confirmé,Non testé
@@ -90,26 +93,26 @@ TRT World,07 Actualités,OK,2560x1440,TRTWorld.tr@SD,0,TDTChannels,Non confirmé
 WeatherNation,07 Actualités,OK,1280x720,WeatherNation.us@SD,0,TDTChannels,Non confirmé,Non testé
 Court TV,07 Actualités,OK,1920x1080,CourtTV.us@SD,0,TDTChannels,Oui,Non testé
 LiveNOW from FOX,07 Actualités,OK,640x360,LiveNOWfromFOX.us@SD,0,Sélection,Oui,Non testé
-Abante TV,07 Actualités,Échec,Pistes vidéo/audio non confirmées,AbanteTV.ph@HD,8,IPTV-org,Non confirmé,Non testé
-AccuWeather NOW,07 Actualités,Échec,Pistes vidéo/audio non confirmées,AccuWeatherNOW.us@SD,8,IPTV-org,Non confirmé,Non testé
+Abante TV,07 Actualités,Échec,Pistes vidéo/audio non confirmées,AbanteTV.ph@HD,9,IPTV-org,Non confirmé,Non testé
+AccuWeather NOW,07 Actualités,Échec,Pistes vidéo/audio non confirmées,AccuWeatherNOW.us@SD,9,IPTV-org,Non confirmé,Non testé
 Bloomberg TV +,07 Actualités,OK,3840x2160,BloombergTV.us@Plus,0,IPTV-org,Oui,Non testé
 Business Rockstars,07 Actualités,OK,1280x720,BusinessRockstars.us@SD,0,IPTV-org,Non confirmé,Non testé
 CNBC UK,07 Actualités,OK,1920x1080,CNBCUK.uk@SD,0,IPTV-org,Non confirmé,Non testé
 DeFiance Media,07 Actualités,OK,1920x1080,DeFianceMedia.pr@SD,0,IPTV-org,Non confirmé,Non testé
 EntrepreneurTV,07 Actualités,OK,1280x720,EntrepreneurTV.us@SD,0,IPTV-org,Non confirmé,Non testé
-Fox Weather KTVU,07 Actualités,Échec,Pistes vidéo/audio non confirmées,FoxWeather.us@KTVU,8,IPTV-org,Non confirmé,Non testé
+Fox Weather KTVU,07 Actualités,Échec,Pistes vidéo/audio non confirmées,FoxWeather.us@KTVU,9,IPTV-org,Non confirmé,Non testé
 News12 New York,07 Actualités,OK,1920x1080,News12NewYork.us@SD,0,IPTV-org,Oui,Non testé
 News9Live,07 Actualités,OK,1920x1080,News9Live.in@SD,0,IPTV-org,Non confirmé,Non testé
-NewsWorld,07 Actualités,Échec,Pistes vidéo/audio non confirmées,NewsWorld.hk@FAST,8,IPTV-org,Non confirmé,Non testé
-NTD TV English,07 Actualités,Échec,Pistes vidéo/audio non confirmées,NTDTVEnglish.us@USA,8,IPTV-org,Non confirmé,Non testé
+NewsWorld,07 Actualités,Échec,Pistes vidéo/audio non confirmées,NewsWorld.hk@FAST,9,IPTV-org,Non confirmé,Non testé
+NTD TV English,07 Actualités,Échec,Pistes vidéo/audio non confirmées,NTDTVEnglish.us@USA,9,IPTV-org,Non confirmé,Non testé
 OAN Plus,07 Actualités,OK,1920x1080,OANPlus.us@SD,0,IPTV-org,Oui,Non testé
-Republic TV,07 Actualités,Échec,Pistes vidéo/audio non confirmées,RepublicTV.in@SD,8,IPTV-org,Non confirmé,Non testé
-Reuters TV,07 Actualités,Échec,Pistes vidéo/audio non confirmées,ReutersTV.us@SD,8,Free-TV,Non confirmé,Non testé
-Salem News Channel,07 Actualités,Échec,Pistes vidéo/audio non confirmées,SalemNewsChannel.us@SD,8,IPTV-org,Non confirmé,Non testé
+Republic TV,07 Actualités,Échec,Pistes vidéo/audio non confirmées,RepublicTV.in@SD,9,IPTV-org,Non confirmé,Non testé
+Reuters TV,07 Actualités,Échec,Pistes vidéo/audio non confirmées,ReutersTV.us@SD,9,Free-TV,Non confirmé,Non testé
+Salem News Channel,07 Actualités,Échec,Pistes vidéo/audio non confirmées,SalemNewsChannel.us@SD,9,IPTV-org,Non confirmé,Non testé
 The First TV,07 Actualités,OK,1920x1080,TheFirstTV.us@SD,0,IPTV-org,Oui,Non testé
 The Young Turks,07 Actualités,OK,1280x720,TheYoungTurks.us@SD,0,IPTV-org,Non confirmé,Non testé
-Trailers UK,07 Actualités,Échec,Pistes vidéo/audio non confirmées,Trailers.es@UK,8,IPTV-org,Non confirmé,Non testé
-USA TODAY,07 Actualités,Échec,Pistes vidéo/audio non confirmées,USATODAY.us@SD,8,IPTV-org,Non confirmé,Non testé
+Trailers UK,07 Actualités,Échec,Pistes vidéo/audio non confirmées,Trailers.es@UK,9,IPTV-org,Non confirmé,Non testé
+USA TODAY,07 Actualités,Échec,Pistes vidéo/audio non confirmées,USATODAY.us@SD,9,IPTV-org,Non confirmé,Non testé
 WeatherSpy (Australia),07 Actualités,OK,1280x720,WeatherSpy.au@SD,0,IPTV-org,Non confirmé,Non testé
 WFTS-TV 32.1,07 Actualités,OK,1920x1080,WFTSTV321.us@HD,0,IPTV-org,Non confirmé,Non testé
 France 24 Español,07 Actualités,OK,1920x1080,France24.fr@Spanish,0,IPTV-org,Non confirmé,Non testé
@@ -120,16 +123,16 @@ Canal 26 Argentina,07 Actualités,OK,1920x1080,Canal26.ar@SD,0,IPTV-org,Non conf
 CGTN Español,07 Actualités,OK,1920x1080,CGTNSpanish.cn@SD,0,IPTV-org,Non confirmé,Non testé
 Canal Once México,07 Actualités,OK,1920x1080,CanalOnce.mx@HD,0,IPTV-org,Non confirmé,Non testé
 Canal 22 México,07 Actualités,OK,1920x1080,Canal22Nacional.mx@SD,0,IPTV-org,Non confirmé,Non testé
-T13 Chile,07 Actualités,Panne temporaire,Ancien flux conservé : 2/2 échecs,T13EnVivo.cl@SD,2,IPTV-org,Non confirmé,Non testé
+T13 Chile,07 Actualités,OK,1280x720,T13EnVivo.cl@SD,0,IPTV-org,Non confirmé,Non testé
 Canal Parlamento España,07 Actualités,OK,640x360,CanalParlamento.es@SD,0,IPTV-org,Non confirmé,Non testé
 CNN en Español (FAST),07 Actualités,OK,1920x1080,CNNenEspanol.us@SD,0,IPTV-org,Non confirmé,Non testé
-Telemundo Al Día,07 Actualités,Échec,Pistes vidéo/audio non confirmées,TelemundoAlDia.us@HD,8,IPTV-org,Non confirmé,Non testé
+Telemundo Al Día,07 Actualités,Échec,Pistes vidéo/audio non confirmées,TelemundoAlDia.us@HD,9,IPTV-org,Non confirmé,Non testé
 ADN40 México,07 Actualités,OK,1280x720,ADN40.mx@SD,0,IPTV-org,Non confirmé,Non testé
 Imagen TV México,07 Actualités,OK,1280x720,ImagenTV.mx@SD,0,IPTV-org,Non confirmé,Non testé
 teleSUR Español,07 Actualités,OK,1920x1080,Telesur.ve@HD,0,IPTV-org,Non confirmé,Non testé
 Canal Sur Noticias,07 Actualités,OK,1280x720,CanalSurNoticias.es@SD,0,IPTV-org,Non confirmé,Non testé
 El Confidencial TV,07 Actualités,OK,1920x1080,ElConfidencialTV.es@SD,0,IPTV-org,Non confirmé,Non testé
-Negocios TV,07 Actualités,Échec,Pistes vidéo/audio non confirmées,NegociosTV.es@SD,2,TDTChannels,Non confirmé,Non testé
+Negocios TV,07 Actualités,Échec,Pistes vidéo/audio non confirmées,NegociosTV.es@SD,3,TDTChannels,Non confirmé,Non testé
 24 Horas Catalunya,07 Actualités,OK,1280x720,24HorasCatalunya.es@SD,0,IPTV-org,Non confirmé,Non testé
 Estrella News,07 Actualités,OK,1920x1080,EstrellaNews.us@SD,0,IPTV-org,Oui,Non testé
 Mirame TV,07 Actualités,OK,1920x1080,MirameTV.es@SD,0,IPTV-org,Non confirmé,Non testé
@@ -137,37 +140,37 @@ WeatherSpy (Mexico),07 Actualités,OK,1280x720,WeatherSpy.mx@SD,0,IPTV-org,Non c
 CGTN Documentary,10 Documentaires et culture,OK,1920x1080,CGTNDocumentary.cn@SD,0,IPTV-org,Non confirmé,Non testé
 WildEarth,10 Documentaires et culture,OK,1920x1080,WildEarth.za@SD,0,IPTV-org,Non confirmé,Non testé
 Nature Time Français,10 Documentaires et culture,OK,1920x1080,NatureTime.ca@France,0,IPTV-org,Non confirmé,Non testé
-INWILD,10 Documentaires et culture,Échec,Pistes vidéo/audio non confirmées,INWILD.nl@SD,8,IPTV-org,Non confirmé,Non testé
+INWILD,10 Documentaires et culture,Échec,Pistes vidéo/audio non confirmées,INWILD.nl@SD,9,IPTV-org,Non confirmé,Non testé
 TV5MONDE Chefs,10 Documentaires et culture,OK,1920x1080,TV5MONDEChefs.fr@SD,0,IPTV-org,Non confirmé,Non testé
-Total Crime,10 Documentaires et culture,Absent,Source non trouvée ou hôte modifié,TotalCrime.ca@CA,8,Sélection,Non confirmé,Non testé
+Total Crime,10 Documentaires et culture,Absent,Source non trouvée ou hôte modifié,TotalCrime.ca@CA,9,Sélection,Non confirmé,Non testé
 Autentic History,10 Documentaires et culture,OK,1920x1080,AutenticHistory.de@SD,0,IPTV-org,Non confirmé,Non testé
 Autentic Travel,10 Documentaires et culture,OK,1920x1080,AutenticTravel.de@SD,0,IPTV-org,Non confirmé,Non testé
 Documentary+,10 Documentaires et culture,OK,1920x1080,DocumentaryPlus.us@US,0,IPTV-org,Oui,Non testé
 PBS Nature,10 Documentaires et culture,OK,1920x1080,PBSNature.us@SD,0,IPTV-org,Oui,Non testé
 PBS Travel,10 Documentaires et culture,OK,1920x1080,PBSTravel.us@SD,0,IPTV-org,Oui,Non testé
 CNA Originals,10 Documentaires et culture,OK,1920x1080,CNAOriginals.sg@SD,0,IPTV-org,Non confirmé,Non testé
-CNN Originals,10 Documentaires et culture,Échec,Pistes vidéo/audio non confirmées,CNNOriginals.us@SD,8,IPTV-org,Non confirmé,Non testé
-Space Science Now,10 Documentaires et culture,Échec,Pistes vidéo/audio non confirmées,SpaceScienceNow.us@SD,8,IPTV-org,Non confirmé,Non testé
-Space Live,10 Documentaires et culture,Panne temporaire,Ancien flux conservé : 1/2 échecs,SpaceLivepoweredbysen.uk@SD,1,IPTV-org,Non confirmé,Non testé
-WaterBear,10 Documentaires et culture,Échec,Pistes vidéo/audio non confirmées,WaterBear.ch@SD,8,IPTV-org,Non confirmé,Non testé
-Nature Time Español,10 Documentaires et culture,Échec,Pistes vidéo/audio non confirmées,NatureTime.ca@ES,8,IPTV-org,Non confirmé,Non testé
+CNN Originals,10 Documentaires et culture,Échec,Pistes vidéo/audio non confirmées,CNNOriginals.us@SD,9,IPTV-org,Non confirmé,Non testé
+Space Science Now,10 Documentaires et culture,Échec,Pistes vidéo/audio non confirmées,SpaceScienceNow.us@SD,9,IPTV-org,Non confirmé,Non testé
+Space Live,10 Documentaires et culture,OK,1920x1080,SpaceLivepoweredbysen.uk@SD,0,IPTV-org,Non confirmé,Non testé
+WaterBear,10 Documentaires et culture,Échec,Pistes vidéo/audio non confirmées,WaterBear.ch@SD,9,IPTV-org,Non confirmé,Non testé
+Nature Time Español,10 Documentaires et culture,Échec,Pistes vidéo/audio non confirmées,NatureTime.ca@ES,9,IPTV-org,Non confirmé,Non testé
 Classic Arts Showcase,10 Documentaires et culture,OK,1280x720,ClassicArtsShowcase.us@SD,0,IPTV-org,Non confirmé,Non testé
 AKC TV,10 Documentaires et culture,OK,1920x1080,AKCTV.us@SD,0,TDTChannels,Non confirmé,Non testé
-Mythbusters,10 Documentaires et culture,Échec,Pistes vidéo/audio non confirmées,Mythbusters.us@UK,8,IPTV-org,Non confirmé,Non testé
-BBC Earth US,10 Documentaires et culture,Échec,Pistes vidéo/audio non confirmées,BBCEarth.uk@US,8,IPTV-org,Non confirmé,Non testé
+Mythbusters,10 Documentaires et culture,Échec,Pistes vidéo/audio non confirmées,Mythbusters.us@UK,9,IPTV-org,Non confirmé,Non testé
+BBC Earth US,10 Documentaires et culture,Échec,Pistes vidéo/audio non confirmées,BBCEarth.uk@US,9,IPTV-org,Non confirmé,Non testé
 BritBox Mysteries,10 Documentaires et culture,OK,1920x1080,BritBoxMysteries.us@SD,0,IPTV-org,Oui,Non testé
 Crime 360,10 Documentaires et culture,OK,1920x1080,Crime360.us@SD,0,IPTV-org,Oui,Non testé
 Curiosity NOW EN,10 Documentaires et culture,OK,1920x1080,CuriosityNOW.de@EN,0,IPTV-org,Oui,Non testé
 Fox Soul,10 Documentaires et culture,OK,1920x1080,FoxSoul.us@SD,0,IPTV-org,Non confirmé,Non testé
 History Hit,10 Documentaires et culture,OK,1920x1080,HistoryHit.uk@SD,0,IPTV-org,Oui,Non testé
 Into Crime,10 Documentaires et culture,OK,1920x1080,IntoCrime.fr@SD,0,IPTV-org,Non confirmé,Non testé
-InWonder,10 Documentaires et culture,Échec,Pistes vidéo/audio non confirmées,InWonder.nl@SD,8,IPTV-org,Non confirmé,Non testé
-Love Pets,10 Documentaires et culture,Échec,Pistes vidéo/audio non confirmées,LovePets.ca@US,8,IPTV-org,Non confirmé,Non testé
-Love The Planet,10 Documentaires et culture,Échec,Pistes vidéo/audio non confirmées,LoveThePlanet.es@EN,8,IPTV-org,Non confirmé,Non testé
-MagellanTV Now,10 Documentaires et culture,Échec,Pistes vidéo/audio non confirmées,MagellanTVNow.us@SD,8,IPTV-org,Non confirmé,Non testé
+InWonder,10 Documentaires et culture,Échec,Pistes vidéo/audio non confirmées,InWonder.nl@SD,9,IPTV-org,Non confirmé,Non testé
+Love Pets,10 Documentaires et culture,Échec,Pistes vidéo/audio non confirmées,LovePets.ca@US,9,IPTV-org,Non confirmé,Non testé
+Love The Planet,10 Documentaires et culture,Échec,Pistes vidéo/audio non confirmées,LoveThePlanet.es@EN,9,IPTV-org,Non confirmé,Non testé
+MagellanTV Now,10 Documentaires et culture,Échec,Pistes vidéo/audio non confirmées,MagellanTVNow.us@SD,9,IPTV-org,Non confirmé,Non testé
 Radio 3,10 Documentaires et culture,OK,1280x720,Radio3.es@SD,0,IPTV-org,Non confirmé,Non testé
 Reelz Famous & Infamous,10 Documentaires et culture,OK,1920x1080,ReelzFamousInfamous.us@HD,0,IPTV-org,Non confirmé,Non testé
-wedotv Big Stories,10 Documentaires et culture,Échec,Pistes vidéo/audio non confirmées,wedotvBigStories.ch@INT,8,IPTV-org,Non confirmé,Non testé
+wedotv Big Stories,10 Documentaires et culture,Échec,Pistes vidéo/audio non confirmées,wedotvBigStories.ch@INT,9,IPTV-org,Non confirmé,Non testé
 Wonder,10 Documentaires et culture,OK,1920x1080,Wonder.uk@SD,0,IPTV-org,Oui,Non testé
 Qello Concerts,11 Musique et concerts,OK,1920x1080,QelloConcertsbyStingray.ca@SD,0,IPTV-org,Oui,Non testé
 Stingray Classic Rock,11 Musique et concerts,OK,1920x1080,StingrayClassicRock.ca@SD,0,IPTV-org,Non confirmé,Non testé
@@ -181,24 +184,24 @@ Stingray 80s,11 Musique et concerts,OK,1920x1080,StingrayEverything80s.ca@SD,0,I
 Stingray 70s,11 Musique et concerts,OK,1920x1080,StingrayFlashback70s.ca@SD,0,IPTV-org,Non confirmé,Non testé
 Stingray Movie Music,11 Musique et concerts,OK,1920x1080,MovieMusicbyStingray.ca@HD,0,IPTV-org,Non confirmé,Non testé
 Stingray Karaoke,11 Musique et concerts,OK,1280x720,StingrayKaraoke.ca@SD,0,IPTV-org,Oui,Non testé
-Vevo Retro Rock,11 Musique et concerts,Échec,Délai dépassé,VevoRetroRock.us@SD,8,IPTV-org,Non confirmé,Non testé
-Vevo 70s,11 Musique et concerts,Échec,Délai dépassé,Vevo70s.us@SD,8,IPTV-org,Non confirmé,Non testé
-Vevo 80s,11 Musique et concerts,Échec,Délai dépassé,Vevo80s.us@SD,8,IPTV-org,Non confirmé,Non testé
-Vevo 90s,11 Musique et concerts,Échec,Délai dépassé,Vevo90s.us@SD,8,IPTV-org,Non confirmé,Non testé
-Vevo 2000s,11 Musique et concerts,Échec,Délai dépassé,Vevo2K.us@SD,8,IPTV-org,Non confirmé,Non testé
-Vevo R&B,11 Musique et concerts,Échec,Délai dépassé,VevoRB.us@SD,8,IPTV-org,Non confirmé,Non testé
-Vevo Hip Hop,11 Musique et concerts,Échec,Délai dépassé,VevoHipHop.us@SD,8,IPTV-org,Non confirmé,Non testé
+Vevo Retro Rock,11 Musique et concerts,Échec,Délai dépassé,VevoRetroRock.us@SD,9,IPTV-org,Non confirmé,Non testé
+Vevo 70s,11 Musique et concerts,Échec,Délai dépassé,Vevo70s.us@SD,9,IPTV-org,Non confirmé,Non testé
+Vevo 80s,11 Musique et concerts,Échec,Délai dépassé,Vevo80s.us@SD,9,IPTV-org,Non confirmé,Non testé
+Vevo 90s,11 Musique et concerts,Échec,Délai dépassé,Vevo90s.us@SD,9,IPTV-org,Non confirmé,Non testé
+Vevo 2000s,11 Musique et concerts,Échec,Délai dépassé,Vevo2K.us@SD,9,IPTV-org,Non confirmé,Non testé
+Vevo R&B,11 Musique et concerts,Échec,Délai dépassé,VevoRB.us@SD,9,IPTV-org,Non confirmé,Non testé
+Vevo Hip Hop,11 Musique et concerts,Échec,Délai dépassé,VevoHipHop.us@SD,9,IPTV-org,Non confirmé,Non testé
 Vevo Latino,11 Musique et concerts,OK,1920x1080,VevoLatino.us@SD,0,IPTV-org,Non confirmé,Non testé
-Vevo Pop France,11 Musique et concerts,Échec,Pistes vidéo/audio non confirmées,VevoPop.us@SD,8,IPTV-org,Non confirmé,Non testé
-Clubbing TV France,11 Musique et concerts,Échec,Pistes vidéo/audio non confirmées,ClubbingTV.us@France,8,IPTV-org,Non confirmé,Non testé
+Vevo Pop France,11 Musique et concerts,Échec,Pistes vidéo/audio non confirmées,VevoPop.us@SD,9,IPTV-org,Non confirmé,Non testé
+Clubbing TV France,11 Musique et concerts,Échec,Pistes vidéo/audio non confirmées,ClubbingTV.us@France,9,IPTV-org,Non confirmé,Non testé
 Trace Urban,11 Musique et concerts,OK,1920x1080,TraceUrban.fr@SD,0,IPTV-org,Non confirmé,Non testé
 California Music Channel,11 Musique et concerts,OK,1920x1080,CaliforniaMusicChannel.us@SD,0,IPTV-org,Non confirmé,Non testé
 Now 70s,11 Musique et concerts,OK,1280x720,Now70s.uk@SD,0,IPTV-org,Non confirmé,Non testé
 Now 80s,11 Musique et concerts,OK,1920x1080,Now80s.uk@SD,0,IPTV-org,Non confirmé,Non testé
-Now 90s00s,11 Musique et concerts,Échec,Pistes vidéo/audio non confirmées,Now90s00s.uk@Poland,8,IPTV-org,Non confirmé,Non testé
+Now 90s00s,11 Musique et concerts,Échec,Pistes vidéo/audio non confirmées,Now90s00s.uk@Poland,9,IPTV-org,Non confirmé,Non testé
 NOW Rock,11 Musique et concerts,OK,1920x1080,NOWRock.uk@SD,0,IPTV-org,Non confirmé,Non testé
-Qwest TV,11 Musique et concerts,Échec,Pistes vidéo/audio non confirmées,QwestTV.fr@SD,8,IPTV-org,Non confirmé,Non testé
-Qwest TV Jazz & Beyond,11 Musique et concerts,Échec,Pistes vidéo/audio non confirmées,QwestTVJazzBeyond.fr@SD,8,IPTV-org,Non confirmé,Non testé
+Qwest TV,11 Musique et concerts,Échec,Pistes vidéo/audio non confirmées,QwestTV.fr@SD,9,IPTV-org,Non confirmé,Non testé
+Qwest TV Jazz & Beyond,11 Musique et concerts,Échec,Pistes vidéo/audio non confirmées,QwestTVJazzBeyond.fr@SD,9,IPTV-org,Non confirmé,Non testé
 Stingray Easy Listening,11 Musique et concerts,OK,1920x1080,StingrayEasyListening.ca@SD,0,IPTV-org,Non confirmé,Non testé
 Stingray Hit List,11 Musique et concerts,OK,1920x1080,StingrayHitList.ca@SD,0,IPTV-org,Non confirmé,Non testé
 Stingray Holiday Hits,11 Musique et concerts,OK,1920x1080,StingrayHolidayHits.ca@SD,0,IPTV-org,Non confirmé,Non testé
@@ -210,21 +213,21 @@ Stingray Soul Storm,11 Musique et concerts,OK,1920x1080,StingraySoulStorm.ca@SD,
 Stingray The Spa,11 Musique et concerts,OK,1920x1080,StingrayTheSpa.ca@SD,0,IPTV-org,Non confirmé,Non testé
 Stingray Today's K-Pop,11 Musique et concerts,OK,1920x1080,StingrayTodaysKPop.ca@SD,0,IPTV-org,Non confirmé,Non testé
 The Country Network,11 Musique et concerts,OK,1920x1080,TheCountryNetwork.us@SD,0,IPTV-org,Non confirmé,Non testé
-Trace Africa,11 Musique et concerts,Échec,Pistes vidéo/audio non confirmées,TraceAfrica.fr@SD,7,IPTV-org,Non confirmé,Non testé
-Trace Afrikora,11 Musique et concerts,Échec,Pistes vidéo/audio non confirmées,TraceAfrikora.fr@SD,7,IPTV-org,Non confirmé,Non testé
-Trace Ayiti,11 Musique et concerts,Échec,Pistes vidéo/audio non confirmées,TraceAyiti.fr@SD,7,IPTV-org,Non confirmé,Non testé
-Trace Caribbean,11 Musique et concerts,Échec,Pistes vidéo/audio non confirmées,TraceCaribbean.fr@SD,7,IPTV-org,Non confirmé,Non testé
-Trace Ivoire,11 Musique et concerts,Échec,Pistes vidéo/audio non confirmées,TraceIvoire.fr@SD,7,IPTV-org,Non confirmé,Non testé
-Trace Jama,11 Musique et concerts,Échec,Pistes vidéo/audio non confirmées,TraceJama.fr@SD,7,IPTV-org,Non confirmé,Non testé
-Trace Kitoko,11 Musique et concerts,Échec,Pistes vidéo/audio non confirmées,TraceKitoko.fr@SD,7,IPTV-org,Non confirmé,Non testé
-Trace Latina,11 Musique et concerts,Échec,Pistes vidéo/audio non confirmées,TraceLatina.fr@SD,7,Free-TV,Non confirmé,Non testé
-Trace Mboa,11 Musique et concerts,Échec,Pistes vidéo/audio non confirmées,TraceMboa.fr@SD,7,IPTV-org,Non confirmé,Non testé
-Trace Muzika,11 Musique et concerts,Échec,Pistes vidéo/audio non confirmées,TraceMuzika.fr@SD,7,IPTV-org,Non confirmé,Non testé
-Trace Mziki,11 Musique et concerts,Échec,Pistes vidéo/audio non confirmées,TraceMziki.fr@SD,7,IPTV-org,Non confirmé,Non testé
-Trace Naija,11 Musique et concerts,Échec,Pistes vidéo/audio non confirmées,TraceNaija.fr@SD,7,IPTV-org,Non confirmé,Non testé
-Trace Ngoma,11 Musique et concerts,Échec,Pistes vidéo/audio non confirmées,TraceNgoma.fr@SD,7,IPTV-org,Non confirmé,Non testé
-Trace UK,11 Musique et concerts,Échec,Pistes vidéo/audio non confirmées,TraceUK.uk@HD,7,IPTV-org,Non confirmé,Non testé
-Trace Vanilla Islands,11 Musique et concerts,Échec,Pistes vidéo/audio non confirmées,TraceVanillaIslands.fr@SD,7,IPTV-org,Non confirmé,Non testé
+Trace Africa,11 Musique et concerts,Échec,Pistes vidéo/audio non confirmées,TraceAfrica.fr@SD,8,IPTV-org,Non confirmé,Non testé
+Trace Afrikora,11 Musique et concerts,Échec,Pistes vidéo/audio non confirmées,TraceAfrikora.fr@SD,8,IPTV-org,Non confirmé,Non testé
+Trace Ayiti,11 Musique et concerts,Échec,Pistes vidéo/audio non confirmées,TraceAyiti.fr@SD,8,IPTV-org,Non confirmé,Non testé
+Trace Caribbean,11 Musique et concerts,Échec,Pistes vidéo/audio non confirmées,TraceCaribbean.fr@SD,8,IPTV-org,Non confirmé,Non testé
+Trace Ivoire,11 Musique et concerts,Échec,Pistes vidéo/audio non confirmées,TraceIvoire.fr@SD,8,IPTV-org,Non confirmé,Non testé
+Trace Jama,11 Musique et concerts,Échec,Pistes vidéo/audio non confirmées,TraceJama.fr@SD,8,IPTV-org,Non confirmé,Non testé
+Trace Kitoko,11 Musique et concerts,Échec,Pistes vidéo/audio non confirmées,TraceKitoko.fr@SD,8,IPTV-org,Non confirmé,Non testé
+Trace Latina,11 Musique et concerts,Échec,Pistes vidéo/audio non confirmées,TraceLatina.fr@SD,8,Free-TV,Non confirmé,Non testé
+Trace Mboa,11 Musique et concerts,Échec,Pistes vidéo/audio non confirmées,TraceMboa.fr@SD,8,IPTV-org,Non confirmé,Non testé
+Trace Muzika,11 Musique et concerts,Échec,Pistes vidéo/audio non confirmées,TraceMuzika.fr@SD,8,IPTV-org,Non confirmé,Non testé
+Trace Mziki,11 Musique et concerts,Échec,Pistes vidéo/audio non confirmées,TraceMziki.fr@SD,8,IPTV-org,Non confirmé,Non testé
+Trace Naija,11 Musique et concerts,Échec,Pistes vidéo/audio non confirmées,TraceNaija.fr@SD,8,IPTV-org,Non confirmé,Non testé
+Trace Ngoma,11 Musique et concerts,Échec,Pistes vidéo/audio non confirmées,TraceNgoma.fr@SD,8,IPTV-org,Non confirmé,Non testé
+Trace UK,11 Musique et concerts,Échec,Pistes vidéo/audio non confirmées,TraceUK.uk@HD,8,IPTV-org,Non confirmé,Non testé
+Trace Vanilla Islands,11 Musique et concerts,Échec,Pistes vidéo/audio non confirmées,TraceVanillaIslands.fr@SD,8,IPTV-org,Non confirmé,Non testé
 FIFA+,09 Sports,OK,1280x720,FIFAPlus.uk@UnitedStates,0,IPTV-org,Oui,Non testé
 FIFA+ Français,09 Sports,OK,1280x720,FIFAPlus.uk@French,0,IPTV-org,Non confirmé,Non testé
 Red Bull TV,09 Sports,OK,1920x1080,RedBullTV.at@US,0,IPTV-org,Non confirmé,Non testé
@@ -240,7 +243,7 @@ ACC Digital Network,09 Sports,OK,1920x1080,ACCDigitalNetwork.us@SD,0,IPTV-org,Ou
 ACL Cornhole TV,09 Sports,OK,1920x1080,ACLCornholeTV.us@SD,0,IPTV-org,Oui,Non testé
 Africa 24 Sport,09 Sports,OK,1920x1080,Africa24Sport.fr@SD,0,IPTV-org,Non confirmé,Non testé
 beIN SPORTS XTRA,09 Sports,OK,1920x1080,beINSPORTSXTRA.us@SD,0,IPTV-org,Oui,Non testé
-Eurovision Sport,09 Sports,Échec,Pistes vidéo/audio non confirmées,EurovisionSport.uk@Europe,8,IPTV-org,Non confirmé,Non testé
+Eurovision Sport,09 Sports,Échec,Pistes vidéo/audio non confirmées,EurovisionSport.uk@Europe,9,IPTV-org,Non confirmé,Non testé
 FloHockey,09 Sports,OK,426x240,FloHockey.us@HD,0,Découverte FAST,Non confirmé,Non testé
 FloRacing,09 Sports,OK,1920x1080,FloRacing.us@HD,0,IPTV-org,Non confirmé,Non testé
 Fox Deportes,09 Sports,OK,1280x720,FoxDeportes.us@SD,0,IPTV-org,Non confirmé,Non testé
@@ -249,31 +252,31 @@ InTrouble,09 Sports,OK,1920x1080,InTrouble.nl@SD,0,IPTV-org,Non confirmé,Non te
 ITV Deportes,09 Sports,OK,1280x720,ITVDeportes.mx@SD,0,IPTV-org,Non confirmé,Non testé
 NHL Network,09 Sports,OK,1920x1080,NHLNetwork.us@SD,0,IPTV-org,Oui,Non testé
 Pac-12 Insider,09 Sports,OK,1920x1080,Pac12Insider.us@SD,0,IPTV-org,Non confirmé,Non testé
-Premier Sports,09 Sports,Échec,Pistes vidéo/audio non confirmées,PremierSports.ph@SD,8,IPTV-org,Non confirmé,Non testé
-Premier Sports 2,09 Sports,Échec,Pistes vidéo/audio non confirmées,PremierSports2.ph@SD,8,IPTV-org,Non confirmé,Non testé
-RACER International,09 Sports,Échec,Pistes vidéo/audio non confirmées,RACERInternational.pl@FAST,8,IPTV-org,Non confirmé,Non testé
-Racer Network,09 Sports,Échec,Pistes vidéo/audio non confirmées,RacerNetwork.us@SD,8,IPTV-org,Non confirmé,Non testé
+Premier Sports,09 Sports,Échec,Pistes vidéo/audio non confirmées,PremierSports.ph@SD,9,IPTV-org,Non confirmé,Non testé
+Premier Sports 2,09 Sports,Échec,Pistes vidéo/audio non confirmées,PremierSports2.ph@SD,9,IPTV-org,Non confirmé,Non testé
+RACER International,09 Sports,Échec,Pistes vidéo/audio non confirmées,RACERInternational.pl@FAST,9,IPTV-org,Non confirmé,Non testé
+Racer Network,09 Sports,Échec,Pistes vidéo/audio non confirmées,RacerNetwork.us@SD,9,IPTV-org,Non confirmé,Non testé
 Racer Select,09 Sports,OK,1920x1080,RacerSelect.us@SD,0,IPTV-org,Oui,Non testé
 Slopes TV,09 Sports,OK,1280x720,SlopesTV.us@SD,0,IPTV-org,Non confirmé,Non testé
 Strongman Champions League,09 Sports,OK,1920x1080,StrongmanChampionsLeague.uk@SD,0,IPTV-org,Non confirmé,Non testé
 Strongman UK,09 Sports,OK,1280x720,Strongman.us@UK,0,IPTV-org,Non confirmé,Non testé
 Swerve Combat,09 Sports,OK,1920x1080,SwerveCombat.us@SD,0,IPTV-org,Non confirmé,Non testé
 talkSPORT,09 Sports,OK,640x360,talkSPORT.uk@SD,0,IPTV-org,Non confirmé,Non testé
-Tennis Channel,09 Sports,Échec,Pistes vidéo/audio non confirmées,TennisChannel.us@SD,8,IPTV-org,Non confirmé,Non testé
+Tennis Channel,09 Sports,Échec,Pistes vidéo/audio non confirmées,TennisChannel.us@SD,9,IPTV-org,Non confirmé,Non testé
 Trace Sport Stars,09 Sports,OK,1920x1080,TraceSportStars.fr@HD,0,IPTV-org,Non confirmé,Non testé
-TyC Sports,09 Sports,Échec,Pistes vidéo/audio non confirmées,TyCSports.ar@SD,8,IPTV-org,Non confirmé,Non testé
-World Poker Tour UK,09 Sports,Échec,Pistes vidéo/audio non confirmées,WorldPokerTour.us@UK,8,IPTV-org,Non confirmé,Non testé
+TyC Sports,09 Sports,Échec,Pistes vidéo/audio non confirmées,TyCSports.ar@SD,9,IPTV-org,Non confirmé,Non testé
+World Poker Tour UK,09 Sports,Échec,Pistes vidéo/audio non confirmées,WorldPokerTour.us@UK,9,IPTV-org,Non confirmé,Non testé
 XFC TV,09 Sports,OK,1280x720,XFCTV.us@SD,0,IPTV-org,Oui,Non testé
-Kidoodle TV,13 Jeunesse,Échec,Délai dépassé,KidoodleTV.ca@SD,8,IPTV-org,Non confirmé,Non testé
+Kidoodle TV,13 Jeunesse,Échec,Délai dépassé,KidoodleTV.ca@SD,9,IPTV-org,Non confirmé,Non testé
 PBS Kids,13 Jeunesse,OK,1280x720,PBSKids.us@SD,0,IPTV-org,Non confirmé,Non testé
 Baby Shark TV,13 Jeunesse,OK,1920x1080,BabySharkTV.us@SD,0,IPTV-org,Oui,Non testé
 Clan,13 Jeunesse,OK,1920x1080,Clan.es@SD,0,IPTV-org,Non confirmé,Non testé
 Dove Channel,13 Jeunesse,OK,1920x1080,DoveChannel.us@SD,0,IPTV-org,Non confirmé,Non testé
-Estrella Games,13 Jeunesse,Échec,Pistes vidéo/audio non confirmées,EstrellaGames.us@SD,8,IPTV-org,Non confirmé,Non testé
+Estrella Games,13 Jeunesse,Échec,Pistes vidéo/audio non confirmées,EstrellaGames.us@SD,9,IPTV-org,Non confirmé,Non testé
 Gong,13 Jeunesse,OK,1920x1080,Gong.fr@SD,0,IPTV-org,Non confirmé,Non testé
 Kartoon Channel!,13 Jeunesse,OK,1920x1080,KartoonChannel.us@SD,0,IPTV-org,Oui,Non testé
 Moonbug Kids,13 Jeunesse,OK,1920x1080,MoonbugKids.uk@SD,0,IPTV-org,Non confirmé,Non testé
-Mr Bean Animated FR,13 Jeunesse,Échec,Pistes vidéo/audio non confirmées,MrBeanAnimated.uk@FR,8,IPTV-org,Non confirmé,Non testé
+Mr Bean Animated FR,13 Jeunesse,Échec,Pistes vidéo/audio non confirmées,MrBeanAnimated.uk@FR,9,IPTV-org,Non confirmé,Non testé
 Mr Bean Live Action,13 Jeunesse,OK,1920x1080,MrBeanLiveAction.uk@SD,0,IPTV-org,Oui,Non testé
 Ninja Kidz TV,13 Jeunesse,OK,1920x1080,NinjaKidzTV.us@SD,0,IPTV-org,Oui,Non testé
 Ryan and Friends,13 Jeunesse,OK,1920x1080,RyanandFriends.us@SD,0,IPTV-org,Oui,Non testé
@@ -281,11 +284,11 @@ Skwad Play,13 Jeunesse,OK,1024x576,SkwadPlay.us@SD,0,IPTV-org,Non confirmé,Non 
 Sonic TV,13 Jeunesse,OK,654x480,SonicTV.us@SD,0,IPTV-org,Non confirmé,Non testé
 Super Simple Songs,13 Jeunesse,OK,1920x1080,SuperSimpleSongs.us@SD,0,IPTV-org,Non confirmé,Non testé
 The Pet Collective Australia,13 Jeunesse,OK,1280x720,ThePetCollective.us@Australia,0,IPTV-org,Non confirmé,Non testé
-Tiny Pop,13 Jeunesse,Échec,Pistes vidéo/audio non confirmées,TinyPop.uk@SD,8,IPTV-org,Non confirmé,Non testé
-ToonGoggles,13 Jeunesse,Échec,Pistes vidéo/audio non confirmées,ToonGoggles.us@SD,8,IPTV-org,Non confirmé,Non testé
+Tiny Pop,13 Jeunesse,Échec,Pistes vidéo/audio non confirmées,TinyPop.uk@SD,9,IPTV-org,Non confirmé,Non testé
+ToonGoggles,13 Jeunesse,Échec,Pistes vidéo/audio non confirmées,ToonGoggles.us@SD,9,IPTV-org,Non confirmé,Non testé
 Watch it KID!,13 Jeunesse,OK,194x144,WatchitKID.us@SD,0,Découverte FAST,Oui,Non testé
-Yu-Gi-Oh!,13 Jeunesse,Échec,Pistes vidéo/audio non confirmées,YuGiOh.us@SD,8,IPTV-org,Non confirmé,Non testé
-Yu-Gi-Oh! en espanol,13 Jeunesse,Échec,Pistes vidéo/audio non confirmées,YuGiOhenespanol.us@SD,3,IPTV-org,Non confirmé,Non testé
+Yu-Gi-Oh!,13 Jeunesse,Échec,Pistes vidéo/audio non confirmées,YuGiOh.us@SD,9,IPTV-org,Non confirmé,Non testé
+Yu-Gi-Oh! en espanol,13 Jeunesse,Échec,Pistes vidéo/audio non confirmées,YuGiOhenespanol.us@SD,4,IPTV-org,Non confirmé,Non testé
 ZooMoo,13 Jeunesse,OK,1920x1080,ZooMoo.sg@SD,0,IPTV-org,Non confirmé,Non testé
 France 2,03 France,OK,1920x1080,France2.fr@SD,0,IPTV-org,Non confirmé,Non testé
 France 3,03 France,OK,1920x1080,France3.fr@National,0,IPTV-org,Non confirmé,Non testé
@@ -296,18 +299,18 @@ RMC Découverte,03 France,OK,1920x1080,RMCDecouverte.fr@SD,0,IPTV-org,Non confir
 RMC Story,03 France,OK,640x360,RMCStory.fr@SD,0,IPTV-org,Non confirmé,Non testé
 RMC Life,03 France,OK,1920x1080,RMCLife.fr@SD,0,IPTV-org,Non confirmé,Non testé
 LCI,03 France,OK,1920x1080,LCI.fr@SD,0,IPTV-org,Non confirmé,Non testé
-TVR Bretagne,03 France,Échec,Pistes vidéo/audio non confirmées,TVR.fr@SD,8,IPTV-org,Non confirmé,Non testé
-TV78,03 France,Échec,Pistes vidéo/audio non confirmées,TV78.fr@SD,8,IPTV-org,Non confirmé,Non testé
+TVR Bretagne,03 France,Échec,Pistes vidéo/audio non confirmées,TVR.fr@SD,9,IPTV-org,Non confirmé,Non testé
+TV78,03 France,Échec,Pistes vidéo/audio non confirmées,TV78.fr@SD,9,IPTV-org,Non confirmé,Non testé
 Zee One French,04 Francophonie mondiale,OK,1280x720,ZeeOne.uk@French,0,IPTV-org,Non confirmé,Non testé
 Telemadrid Internacional,06 Monde hispanophone,OK,1280x720,TelemadridINT.es@SD,0,IPTV-org,Non confirmé,Non testé
 Canal Sur Andalucía,06 Monde hispanophone,OK,1920x1080,CanalSurAndalucia.es@SD,0,IPTV-org,Non confirmé,Non testé
-Canal Extremadura,06 Monde hispanophone,OK,1280x720,CanalExtremadura.es@SD,0,IPTV-org,Non confirmé,Non testé
+Canal Extremadura,06 Monde hispanophone,OK,1920x1080,CanalExtremadura.es@SD,0,IPTV-org,Non confirmé,Non testé
 Televisión Canaria,06 Monde hispanophone,OK,1920x1080,TelevisionCanaria.es@SD,0,IPTV-org,Non confirmé,Non testé
-RTVE La 2,06 Monde hispanophone,Échec,Délai dépassé,La2.es@SD,3,IPTV-org,Non confirmé,Non testé
+RTVE La 2,06 Monde hispanophone,Échec,Délai dépassé,La2.es@SD,4,Free-TV,Non confirmé,Non testé
 Canal 44 México,06 Monde hispanophone,OK,1280x720,Canal44.mx@SD,0,IPTV-org,Non confirmé,Non testé
 Color Visión Dominicana,06 Monde hispanophone,OK,1920x1080,ColorVision.do@SD,0,IPTV-org,Non confirmé,Non testé
 Telemicro Dominicana,06 Monde hispanophone,OK,1920x1080,Telemicro.do@HD,0,IPTV-org,Non confirmé,Non testé
-TeleAntillas Dominicana,06 Monde hispanophone,Absent,Source non trouvée ou hôte modifié,TeleAntillas.do@SD,8,Sélection,Non confirmé,Non testé
+TeleAntillas Dominicana,06 Monde hispanophone,Absent,Source non trouvée ou hôte modifié,TeleAntillas.do@SD,9,Sélection,Non confirmé,Non testé
 RCN Novelas,06 Monde hispanophone,OK,1920x1080,RCNNovelas.co@SD,0,IPTV-org,Non confirmé,Non testé
 Squirrel,06 Monde hispanophone,OK,720x576,Squirrel.es@SD,0,IPTV-org,Non confirmé,Non testé
 Squirrel 2,06 Monde hispanophone,OK,720x576,Squirrel2.es@SD,0,IPTV-org,Non confirmé,Non testé
@@ -316,13 +319,13 @@ Oromar TV,06 Monde hispanophone,OK,1920x1080,OromarTV.ec@SD,0,IPTV-org,Non confi
 AMC en Espanol,06 Monde hispanophone,OK,1920x1080,AMCenEspanol.us@SD,0,IPTV-org,Oui,Non testé
 Azteca Uno +1,06 Monde hispanophone,OK,1280x720,AztecaUno.mx@Plus1,0,IPTV-org,Non confirmé,Non testé
 Estrella TV,06 Monde hispanophone,OK,1920x1080,EstrellaTV.us@SD,0,IPTV-org,Oui,Non testé
-La 2 Canarias,06 Monde hispanophone,Échec,Délai dépassé,La2Canarias.es@SD,3,IPTV-org,Non confirmé,Non testé
-La 2 Catalunya,06 Monde hispanophone,Échec,Délai dépassé,La2Catalunya.es@SD,5,Free-TV,Non confirmé,Non testé
+La 2 Canarias,06 Monde hispanophone,Échec,Délai dépassé,La2Canarias.es@SD,4,IPTV-org,Non confirmé,Non testé
+La 2 Catalunya,06 Monde hispanophone,Échec,Délai dépassé,La2Catalunya.es@SD,6,Free-TV,Non confirmé,Non testé
 RNE para todos,06 Monde hispanophone,OK,1280x720,RNEparatodos.es@SD,0,IPTV-org,Non confirmé,Non testé
 BBC Food,12 Cuisine et voyages,OK,1920x1080,BBCFood.us@SD,0,IPTV-org,Oui,Non testé
 Bon Appétit,12 Cuisine et voyages,OK,1920x1080,bonappetit.us@SD,0,IPTV-org,Non confirmé,Non testé
-Tastemade,12 Cuisine et voyages,Échec,Pistes vidéo/audio non confirmées,Tastemade.us@US,8,IPTV-org,Non confirmé,Non testé
-Tastemade en Español,12 Cuisine et voyages,Échec,Pistes vidéo/audio non confirmées,TastemadeenEspanol.us@SD,8,IPTV-org,Non confirmé,Non testé
+Tastemade,12 Cuisine et voyages,Échec,Pistes vidéo/audio non confirmées,Tastemade.us@US,9,IPTV-org,Non confirmé,Non testé
+Tastemade en Español,12 Cuisine et voyages,Échec,Pistes vidéo/audio non confirmées,TastemadeenEspanol.us@SD,9,IPTV-org,Non confirmé,Non testé
 Tastemade Travel,12 Cuisine et voyages,OK,1920x1080,TastemadeTravel.us@SD,0,IPTV-org,Non confirmé,Non testé
 Antiques Road Trip,12 Cuisine et voyages,OK,1920x1080,AntiquesRoadTrip.us@SD,0,IPTV-org,Oui,Non testé
 Aspire TV Life,12 Cuisine et voyages,OK,426x240,AspireTVLife.us@SD,0,Découverte FAST,Non confirmé,Non testé
@@ -331,99 +334,99 @@ Cooking Panda,12 Cuisine et voyages,OK,1024x576,CookingPanda.us@SD,0,IPTV-org,Ou
 DroneTV,12 Cuisine et voyages,OK,1920x1080,DroneTV.us@SD,0,IPTV-org,Non confirmé,Non testé
 Fun Roads,12 Cuisine et voyages,OK,1280x720,FunRoads.us@SD,0,IPTV-org,Non confirmé,Non testé
 Horse & Country TV,12 Cuisine et voyages,OK,1920x1080,HorseCountryTV.uk@SD,0,IPTV-org,Non confirmé,Non testé
-INFAST,12 Cuisine et voyages,Échec,Pistes vidéo/audio non confirmées,INFAST.nl@SD,8,IPTV-org,Non confirmé,Non testé
+INFAST,12 Cuisine et voyages,Échec,Pistes vidéo/audio non confirmées,INFAST.nl@SD,9,IPTV-org,Non confirmé,Non testé
 INTRAVEL,12 Cuisine et voyages,OK,1920x1080,INTRAVEL.nl@Philippines,0,IPTV-org,Non confirmé,Non testé
-NDTV Good Times,12 Cuisine et voyages,Échec,Pistes vidéo/audio non confirmées,NDTVGoodTimes.in@SD,8,IPTV-org,Non confirmé,Non testé
+NDTV Good Times,12 Cuisine et voyages,Échec,Pistes vidéo/audio non confirmées,NDTVGoodTimes.in@SD,9,IPTV-org,Non confirmé,Non testé
 Revry,12 Cuisine et voyages,OK,1920x1080,Revry.us@SD,0,IPTV-org,Oui,Non testé
 Revry Queer,12 Cuisine et voyages,OK,1920x1080,RevryQueer.us@SD,0,IPTV-org,Non confirmé,Non testé
 So... Real UK,12 Cuisine et voyages,OK,1280x720,SoReal.us@UK,0,IPTV-org,Non confirmé,Non testé
 The Design Network,12 Cuisine et voyages,OK,1920x1080,TheDesignNetwork.us@SD,0,IPTV-org,Oui,Non testé
 Waypoint TV,12 Cuisine et voyages,OK,1920x1080,WaypointTV.us@SD,0,IPTV-org,Oui,Non testé
-Ciné Nanar,08 Cinéma et séries,OK,1920x1080,CineNanar.fr@SD,0,IPTV-org,Non confirmé,Non testé
-Ciné Western,08 Cinéma et séries,Échec,Pistes vidéo/audio non confirmées,CineWestern.fr@SD,8,IPTV-org,Non confirmé,Non testé
-Sony One Blacklist,08 Cinéma et séries,OK,1920x1080,SonyOneBlacklist.fr@HD,0,IPTV-org,Non confirmé,Non testé
-Sony One Favoris,08 Cinéma et séries,OK,1920x1080,SonyOneFavoris.fr@HD,0,IPTV-org,Non confirmé,Non testé
-Sony One Action,08 Cinéma et séries,OK,1920x1080,SonyOneHitsAction.fr@HD,0,IPTV-org,Non confirmé,Non testé
-Sony One Comédie,08 Cinéma et séries,OK,1920x1080,SonyOneHitsComedie.fr@HD,0,IPTV-org,Non confirmé,Non testé
-Emotion L,08 Cinéma et séries,Échec,Pistes vidéo/audio non confirmées,EmotionL.fr@SD,8,IPTV-org,Non confirmé,Non testé
-ScreamIN,08 Cinéma et séries,Échec,Pistes vidéo/audio non confirmées,ScreamIN.fr@SD,8,IPTV-org,Non confirmé,Non testé
-DUST Science Fiction,08 Cinéma et séries,OK,1920x1080,DUST.us@SD,0,IPTV-org,Non confirmé,Non testé
-Gravitas Movies,08 Cinéma et séries,OK,1920x1080,GravitasMovies.us@SD,0,IPTV-org,Oui,Non testé
-Hallmark Movies & More,08 Cinéma et séries,Échec,Pistes vidéo/audio non confirmées,HallmarkMoviesMore.us@SD,8,IPTV-org,Non confirmé,Non testé
-Maverick Black Cinema,08 Cinéma et séries,OK,1920x1080,MaverickBlackCinema.us@SD,0,IPTV-org,Oui,Non testé
-MovieSphere,08 Cinéma et séries,OK,1920x1080,MovieSphere.us@US,0,IPTV-org,Oui,Non testé
-Shout! Factory TV,08 Cinéma et séries,OK,1920x1080,ShoutFactoryTV.us@SD,0,IPTV-org,Non confirmé,Non testé
-The Asylum,08 Cinéma et séries,OK,1920x1080,TheAsylum.us@US,0,IPTV-org,Oui,Non testé
-24 Hour Free Movies,08 Cinéma et séries,OK,1280x720,24HourFreeMovies.us@SD,0,IPTV-org,Oui,Non testé
-Ebony TV by Lionsgate,08 Cinéma et séries,Absent,Source non trouvée ou hôte modifié,EbonyTVbyLionsgate.us@SD,8,Sélection,Non confirmé,Non testé
-OuterSphere,08 Cinéma et séries,OK,1920x1080,OuterSphere.us@SD,0,IPTV-org,Oui,Non testé
-Scares by Shudder,08 Cinéma et séries,OK,1920x1080,ScaresbyShudder.us@SD,0,IPTV-org,Non confirmé,Non testé
-Wu Tang Collection,08 Cinéma et séries,Échec,Pistes vidéo/audio non confirmées,WuTangCollection.us@SD,8,IPTV-org,Non confirmé,Non testé
-AMC Thrillers,08 Cinéma et séries,OK,1920x1080,AMCThrillers.us@SD,0,IPTV-org,Oui,Non testé
-ARTFLIX Movie Classics,08 Cinéma et séries,OK,1280x720,ARTFLIXMovieClassics.us@SD,0,IPTV-org,Non confirmé,Non testé
-FrightFlix,08 Cinéma et séries,OK,1280x720,FrightFlix.us@SD,0,IPTV-org,Non confirmé,Non testé
-GREAT! movies,08 Cinéma et séries,Échec,Pistes vidéo/audio non confirmées,GREATmovies.uk@UK,8,IPTV-org,Non confirmé,Non testé
-GREAT! romance,08 Cinéma et séries,Échec,Pistes vidéo/audio non confirmées,GREATromance.uk@UK,8,IPTV-org,Non confirmé,Non testé
-Grjngo Western Movies,08 Cinéma et séries,OK,1280x720,GrjngoWesternMovies.de@SD,0,IPTV-org,Oui,Non testé
-KCM,08 Cinéma et séries,Échec,Pistes vidéo/audio non confirmées,KCM.sg@SD,8,IPTV-org,Non confirmé,Non testé
-Made In Hollywood,08 Cinéma et séries,OK,1280x720,MadeInHollywood.us@SD,0,IPTV-org,Non confirmé,Non testé
-MovieSphere Gold WFXT,08 Cinéma et séries,Échec,Pistes vidéo/audio non confirmées,MovieSphereGold.us@WFXT,8,IPTV-org,Non confirmé,Non testé
-MyTime Movie Network (United Kingdom),08 Cinéma et séries,OK,1920x1080,MyTimeMovieNetwork.uk@SD,0,IPTV-org,Non confirmé,Non testé
-MyTime Movie Network East,08 Cinéma et séries,OK,1920x1080,MyTimeMovieNetworkEast.us@SD,0,IPTV-org,Oui,Non testé
-Nolly Africa,08 Cinéma et séries,Échec,Pistes vidéo/audio non confirmées,NollyAfrica.uk@SD,8,IPTV-org,Non confirmé,Non testé
-Watch it Scream!,08 Cinéma et séries,OK,1280x720,WatchitScream.us@SD,0,IPTV-org,Non confirmé,Non testé
-BBC Drama Español,08 Cinéma et séries,OK,1920x1080,BBCDrama.uk@Spain,0,IPTV-org,Non confirmé,Non testé
-Cine Romántico,08 Cinéma et séries,Échec,Pistes vidéo/audio non confirmées,CineRomantico.us@SD,4,IPTV-org,Non confirmé,Non testé
-Cine Friki,08 Cinéma et séries,OK,1920x1080,CineFriki.es@SD,0,IPTV-org,Non confirmé,Non testé
-Cine Western Español,08 Cinéma et séries,OK,1920x1080,CineWestern.es@SD,0,IPTV-org,Non confirmé,Non testé
-BOM Cine,08 Cinéma et séries,OK,720x576,BomCine.es@SD,0,IPTV-org,Non confirmé,Non testé
-MyTime Movie Network (Mexico),08 Cinéma et séries,OK,1280x720,MyTimeMovieNetwork.mx@SD,0,IPTV-org,Non confirmé,Non testé
-MyTime Movie Network (Spain),08 Cinéma et séries,OK,1920x1080,MyTimeMovieNetwork.es@SD,0,IPTV-org,Non confirmé,Non testé
-Popcorn Central,08 Cinéma et séries,OK,1920x1080,PopcornCentral.mx@SD,0,IPTV-org,Non confirmé,Non testé
-Runtime Espanol,08 Cinéma et séries,OK,1280x720,RuntimeEspanol.us@SD,0,IPTV-org,Oui,Non testé
-Fréquence Novelas,08 Cinéma et séries,Échec,Pistes vidéo/audio non confirmées,FrequenceNovelas.fr@SD,8,IPTV-org,Non confirmé,Non testé
-Cold Case Files,08 Cinéma et séries,Absent,Source non trouvée ou hôte modifié,ColdCaseFiles.us@SD,8,Sélection,Non confirmé,Non testé
-Unsolved Mysteries,08 Cinéma et séries,Échec,Pistes vidéo/audio non confirmées,UnsolvedMysteries.us@US,8,IPTV-org,Non confirmé,Non testé
-All Reality by WE tv,08 Cinéma et séries,OK,1920x1080,AllRealitybyWEtv.us@SD,0,IPTV-org,Oui,Non testé
-All Weddings WE tv,08 Cinéma et séries,OK,1920x1080,AllWeddingsWEtv.us@SD,0,IPTV-org,Oui,Non testé
-Anger Management Channel,08 Cinéma et séries,Échec,Pistes vidéo/audio non confirmées,AngerManagementChannel.us@SD,8,IPTV-org,Non confirmé,Non testé
-Antiques Roadshow UK,08 Cinéma et séries,OK,1920x1080,AntiquesRoadshowUK.us@SD,0,IPTV-org,Oui,Non testé
-Are We There Yet?,08 Cinéma et séries,Échec,Pistes vidéo/audio non confirmées,AreWeThereYet.us@SD,8,IPTV-org,Non confirmé,Non testé
-Choppertown,08 Cinéma et séries,OK,1280x720,Choppertown.us@SD,0,IPTV-org,Non confirmé,Non testé
-Deal or No Deal,08 Cinéma et séries,Échec,Pistes vidéo/audio non confirmées,DealorNoDeal.us@SD,8,IPTV-org,Non confirmé,Non testé
-Doctor Who Classic,08 Cinéma et séries,OK,1920x1080,DoctorWhoClassic.us@US,0,IPTV-org,Oui,Non testé
-Dog the Bounty Hunter UK,08 Cinéma et séries,Échec,Pistes vidéo/audio non confirmées,DogtheBountyHunter.us@UK,8,IPTV-org,Non confirmé,Non testé
-Don't Tell The Bride,08 Cinéma et séries,OK,1920x1080,DontTellTheBride.uk@SD,0,IPTV-org,Oui,Non testé
-Duck Dynasty,08 Cinéma et séries,OK,1920x1080,DuckDynasty.us@UK,0,IPTV-org,Non confirmé,Non testé
-Fear Factor,08 Cinéma et séries,Échec,Pistes vidéo/audio non confirmées,FearFactor.us@US,8,IPTV-org,Non confirmé,Non testé
-Ghost Hunters,08 Cinéma et séries,OK,1920x1080,GhostHunters.us@UK,0,IPTV-org,Oui,Non testé
-HauntTV,08 Cinéma et séries,Échec,Pistes vidéo/audio non confirmées,HauntTV.ca@SD,8,IPTV-org,Non confirmé,Non testé
-Hell's Kitchen,08 Cinéma et séries,OK,1920x1080,HellsKitchen.us@UK,0,IPTV-org,Non confirmé,Non testé
-Home.Made.Nation,08 Cinéma et séries,OK,1920x1080,HomeMadeNation.us@SD,0,IPTV-org,Oui,Non testé
-Homes Under Hammer,08 Cinéma et séries,OK,1280x720,HomesUnderHammer.us@UK,0,IPTV-org,Non confirmé,Non testé
-Impossible Quiz Show,08 Cinéma et séries,OK,1920x1080,ImpossibleQuizShow.us@SD,0,IPTV-org,Oui,Non testé
-Inside Crime,08 Cinéma et séries,OK,1920x1080,InsideCrime.us@UK,0,IPTV-org,Non confirmé,Non testé
-Johnny Carson TV,08 Cinéma et séries,Échec,Pistes vidéo/audio non confirmées,JohnnyCarsonTV.us@SD,8,IPTV-org,Non confirmé,Non testé
-Judge Nosey,08 Cinéma et séries,Échec,Pistes vidéo/audio non confirmées,JudgeNosey.us@US,8,IPTV-org,Non confirmé,Non testé
-McLeod's Daughters,08 Cinéma et séries,Échec,Pistes vidéo/audio non confirmées,McLeodsDaughters.us@UK,8,IPTV-org,Non confirmé,Non testé
-Midsomer Murders,08 Cinéma et séries,OK,1920x1080,MidsomerMurders.us@SD,0,IPTV-org,Oui,Non testé
-Most Haunted,08 Cinéma et séries,OK,1920x1080,MostHaunted.uk@UK,0,IPTV-org,Non confirmé,Non testé
-MST3K,08 Cinéma et séries,OK,426x240,MST3K.us@US,0,IPTV-org,Oui,Non testé
-Nosey,08 Cinéma et séries,OK,1920x1080,Nosey.us@US,0,IPTV-org,Non confirmé,Non testé
-On Patrol: Live,08 Cinéma et séries,OK,1920x1080,OnPatrolLive.us@HD,0,IPTV-org,Non confirmé,Non testé
-PBS Antiques Roadshow,08 Cinéma et séries,OK,1920x1080,PBSAntiquesRoadshow.us@SD,0,IPTV-org,Oui,Non testé
-RetroCrush,08 Cinéma et séries,OK,1920x1080,RetroCrush.us@SD,0,IPTV-org,Oui,Non testé
-Survivor,08 Cinéma et séries,Échec,Pistes vidéo/audio non confirmées,Survivor.us@SD,8,IPTV-org,Non confirmé,Non testé
-The Archive,08 Cinéma et séries,OK,1920x1080,TheArchive.us@SD,0,IPTV-org,Non confirmé,Non testé
-The Carol Burnett Show,08 Cinéma et séries,Échec,Pistes vidéo/audio non confirmées,TheCarolBurnettShow.us@SD,8,IPTV-org,Non confirmé,Non testé
-The Chat Show Channel,08 Cinéma et séries,Échec,Pistes vidéo/audio non confirmées,TheChatShowChannel.uk@SD,8,IPTV-org,Non confirmé,Non testé
-The Walking Dead Universe,08 Cinéma et séries,OK,1920x1080,TheWalkingDeadUniverse.us@SD,0,IPTV-org,Oui,Non testé
-This Old House,08 Cinéma et séries,OK,1920x1080,ThisOldHouse.us@SD,0,IPTV-org,Oui,Non testé
-Tiny House Nation,08 Cinéma et séries,OK,1920x1080,TinyHouseNation.us@SD,0,IPTV-org,Oui,Non testé
-True Crime,08 Cinéma et séries,OK,1920x1080,TrueCrime.uk@SD,0,IPTV-org,Non confirmé,Non testé
-Sony Canal Novelas,08 Cinéma et séries,Échec,Pistes vidéo/audio non confirmées,SonyCanalNovelas.us@SD,8,IPTV-org,Non confirmé,Non testé
-Todo Novelas,08 Cinéma et séries,OK,1920x1080,TodoNovelas.es@SD,0,IPTV-org,Non confirmé,Non testé
-TVE Star HD,08 Cinéma et séries,OK,1920x1080,TVEStar.es@HD,0,IPTV-org,Non confirmé,Non testé
+Ciné Nanar,08 Cinéma et séries - Rakuten,OK,1920x1080,CineNanar.fr@SD,0,IPTV-org,Non confirmé,Non testé
+Ciné Western,08 Cinéma et séries - Rakuten,Échec,Pistes vidéo/audio non confirmées,CineWestern.fr@SD,9,IPTV-org,Non confirmé,Non testé
+Sony One Blacklist,08 Cinéma et séries - Sony One,OK,1920x1080,SonyOneBlacklist.fr@HD,0,IPTV-org,Non confirmé,Non testé
+Sony One Favoris,08 Cinéma et séries - Sony One,OK,1920x1080,SonyOneFavoris.fr@HD,0,IPTV-org,Non confirmé,Non testé
+Sony One Action,08 Cinéma et séries - Sony One,Panne temporaire,Ancien flux conservé : 1/2 échecs,SonyOneHitsAction.fr@HD,1,IPTV-org,Non confirmé,Non testé
+Sony One Comédie,08 Cinéma et séries - Sony One,OK,1920x1080,SonyOneHitsComedie.fr@HD,0,IPTV-org,Non confirmé,Non testé
+Emotion L,08 Cinéma et séries - Rakuten,Échec,Pistes vidéo/audio non confirmées,EmotionL.fr@SD,9,IPTV-org,Non confirmé,Non testé
+ScreamIN,08 Cinéma et séries - Rakuten,Échec,Pistes vidéo/audio non confirmées,ScreamIN.fr@SD,9,IPTV-org,Non confirmé,Non testé
+DUST Science Fiction,08 Cinéma et séries - Autres sources,OK,1920x1080,DUST.us@SD,0,IPTV-org,Non confirmé,Non testé
+Gravitas Movies,08 Cinéma et séries - Autres sources,OK,1920x1080,GravitasMovies.us@SD,0,IPTV-org,Oui,Non testé
+Hallmark Movies & More,08 Cinéma et séries - Autres sources,Échec,Pistes vidéo/audio non confirmées,HallmarkMoviesMore.us@SD,9,IPTV-org,Non confirmé,Non testé
+Maverick Black Cinema,08 Cinéma et séries - Roku,OK,1920x1080,MaverickBlackCinema.us@SD,0,IPTV-org,Oui,Non testé
+MovieSphere,08 Cinéma et séries - Xumo,OK,1920x1080,MovieSphere.us@US,0,IPTV-org,Oui,Non testé
+Shout! Factory TV,08 Cinéma et séries - Autres sources,OK,1920x1080,ShoutFactoryTV.us@SD,0,IPTV-org,Non confirmé,Non testé
+The Asylum,08 Cinéma et séries - Autres sources,OK,1920x1080,TheAsylum.us@US,0,IPTV-org,Oui,Non testé
+24 Hour Free Movies,08 Cinéma et séries - Autres sources,OK,1280x720,24HourFreeMovies.us@SD,0,IPTV-org,Oui,Non testé
+Ebony TV by Lionsgate,08 Cinéma et séries - Autres sources,Absent,Source non trouvée ou hôte modifié,EbonyTVbyLionsgate.us@SD,9,Sélection,Non confirmé,Non testé
+OuterSphere,08 Cinéma et séries - Autres sources,OK,1920x1080,OuterSphere.us@SD,0,IPTV-org,Oui,Non testé
+Scares by Shudder,08 Cinéma et séries - Roku,OK,1920x1080,ScaresbyShudder.us@SD,0,IPTV-org,Non confirmé,Non testé
+Wu Tang Collection,08 Cinéma et séries - Autres sources,Échec,Pistes vidéo/audio non confirmées,WuTangCollection.us@SD,9,IPTV-org,Non confirmé,Non testé
+AMC Thrillers,08 Cinéma et séries - Vizio,OK,1920x1080,AMCThrillers.us@SD,0,IPTV-org,Oui,Non testé
+ARTFLIX Movie Classics,08 Cinéma et séries - Samsung TV Plus,OK,1280x720,ARTFLIXMovieClassics.us@SD,0,IPTV-org,Non confirmé,Non testé
+FrightFlix,08 Cinéma et séries - Publica,OK,1280x720,FrightFlix.us@SD,0,IPTV-org,Non confirmé,Non testé
+GREAT! movies,08 Cinéma et séries - Autres sources,Échec,Pistes vidéo/audio non confirmées,GREATmovies.uk@UK,9,IPTV-org,Non confirmé,Non testé
+GREAT! romance,08 Cinéma et séries - Autres sources,Échec,Pistes vidéo/audio non confirmées,GREATromance.uk@UK,9,IPTV-org,Non confirmé,Non testé
+Grjngo Western Movies,08 Cinéma et séries - Samsung TV Plus,OK,1280x720,GrjngoWesternMovies.de@SD,0,IPTV-org,Oui,Non testé
+KCM,08 Cinéma et séries - Autres sources,Échec,Pistes vidéo/audio non confirmées,KCM.sg@SD,9,IPTV-org,Non confirmé,Non testé
+Made In Hollywood,08 Cinéma et séries - Samsung TV Plus,OK,1280x720,MadeInHollywood.us@SD,0,IPTV-org,Non confirmé,Non testé
+MovieSphere Gold WFXT,08 Cinéma et séries - Autres sources,Échec,Pistes vidéo/audio non confirmées,MovieSphereGold.us@WFXT,9,IPTV-org,Non confirmé,Non testé
+MyTime Movie Network (United Kingdom),08 Cinéma et séries - Rakuten,OK,1920x1080,MyTimeMovieNetwork.uk@SD,0,IPTV-org,Non confirmé,Non testé
+MyTime Movie Network East,08 Cinéma et séries - Samsung TV Plus,OK,1920x1080,MyTimeMovieNetworkEast.us@SD,0,IPTV-org,Oui,Non testé
+Nolly Africa,08 Cinéma et séries - Autres sources,Échec,Pistes vidéo/audio non confirmées,NollyAfrica.uk@SD,9,IPTV-org,Non confirmé,Non testé
+Watch it Scream!,08 Cinéma et séries - Publica,OK,1280x720,WatchitScream.us@SD,0,IPTV-org,Non confirmé,Non testé
+BBC Drama Español,08 Cinéma et séries - Rakuten,OK,1920x1080,BBCDrama.uk@Spain,0,IPTV-org,Non confirmé,Non testé
+Cine Romántico,08 Cinéma et séries - Autres sources,OK,1280x720,CineRomantico.us@SD,0,IPTV-org,Oui,Non testé
+Cine Friki,08 Cinéma et séries - Autres sources,OK,1920x1080,CineFriki.es@SD,0,IPTV-org,Non confirmé,Non testé
+Cine Western Español,08 Cinéma et séries - Autres sources,OK,1920x1080,CineWestern.es@SD,0,IPTV-org,Non confirmé,Non testé
+BOM Cine,08 Cinéma et séries - Autres sources,OK,720x576,BomCine.es@SD,0,IPTV-org,Non confirmé,Non testé
+MyTime Movie Network (Mexico),08 Cinéma et séries - Samsung TV Plus,OK,1280x720,MyTimeMovieNetwork.mx@SD,0,IPTV-org,Non confirmé,Non testé
+MyTime Movie Network (Spain),08 Cinéma et séries - Rakuten,OK,1920x1080,MyTimeMovieNetwork.es@SD,0,IPTV-org,Non confirmé,Non testé
+Popcorn Central,08 Cinéma et séries - Autres sources,OK,1920x1080,PopcornCentral.mx@SD,0,IPTV-org,Non confirmé,Non testé
+Runtime Espanol,08 Cinéma et séries - Roku,OK,1280x720,RuntimeEspanol.us@SD,0,IPTV-org,Oui,Non testé
+Fréquence Novelas,08 Cinéma et séries - Autres sources,Échec,Pistes vidéo/audio non confirmées,FrequenceNovelas.fr@SD,9,IPTV-org,Non confirmé,Non testé
+Cold Case Files,08 Cinéma et séries - Autres sources,Absent,Source non trouvée ou hôte modifié,ColdCaseFiles.us@SD,9,Sélection,Non confirmé,Non testé
+Unsolved Mysteries,08 Cinéma et séries - Autres sources,Échec,Pistes vidéo/audio non confirmées,UnsolvedMysteries.us@US,9,IPTV-org,Non confirmé,Non testé
+All Reality by WE tv,08 Cinéma et séries - Vizio,OK,1920x1080,AllRealitybyWEtv.us@SD,0,IPTV-org,Oui,Non testé
+All Weddings WE tv,08 Cinéma et séries - Xumo,OK,1920x1080,AllWeddingsWEtv.us@SD,0,IPTV-org,Oui,Non testé
+Anger Management Channel,08 Cinéma et séries - Samsung TV Plus,Échec,Pistes vidéo/audio non confirmées,AngerManagementChannel.us@SD,9,IPTV-org,Non confirmé,Non testé
+Antiques Roadshow UK,08 Cinéma et séries - Roku,OK,1920x1080,AntiquesRoadshowUK.us@SD,0,IPTV-org,Oui,Non testé
+Are We There Yet?,08 Cinéma et séries - Samsung TV Plus,Échec,Pistes vidéo/audio non confirmées,AreWeThereYet.us@SD,9,IPTV-org,Non confirmé,Non testé
+Choppertown,08 Cinéma et séries - Autres sources,OK,1280x720,Choppertown.us@SD,0,IPTV-org,Non confirmé,Non testé
+Deal or No Deal,08 Cinéma et séries - Samsung TV Plus,Échec,Pistes vidéo/audio non confirmées,DealorNoDeal.us@SD,9,IPTV-org,Non confirmé,Non testé
+Doctor Who Classic,08 Cinéma et séries - Roku,OK,1920x1080,DoctorWhoClassic.us@US,0,IPTV-org,Oui,Non testé
+Dog the Bounty Hunter UK,08 Cinéma et séries - Rakuten,Échec,Pistes vidéo/audio non confirmées,DogtheBountyHunter.us@UK,9,IPTV-org,Non confirmé,Non testé
+Don't Tell The Bride,08 Cinéma et séries - Samsung TV Plus,OK,1920x1080,DontTellTheBride.uk@SD,0,IPTV-org,Oui,Non testé
+Duck Dynasty,08 Cinéma et séries - Samsung TV Plus,OK,1920x1080,DuckDynasty.us@UK,0,IPTV-org,Non confirmé,Non testé
+Fear Factor,08 Cinéma et séries - Samsung TV Plus,Échec,Pistes vidéo/audio non confirmées,FearFactor.us@US,9,IPTV-org,Non confirmé,Non testé
+Ghost Hunters,08 Cinéma et séries - Samsung TV Plus,OK,1920x1080,GhostHunters.us@UK,0,IPTV-org,Oui,Non testé
+HauntTV,08 Cinéma et séries - Samsung TV Plus,Échec,Pistes vidéo/audio non confirmées,HauntTV.ca@SD,9,IPTV-org,Non confirmé,Non testé
+Hell's Kitchen,08 Cinéma et séries - Samsung TV Plus,OK,1920x1080,HellsKitchen.us@UK,0,IPTV-org,Non confirmé,Non testé
+Home.Made.Nation,08 Cinéma et séries - Autres sources,OK,1920x1080,HomeMadeNation.us@SD,0,IPTV-org,Oui,Non testé
+Homes Under Hammer,08 Cinéma et séries - Samsung TV Plus,OK,1280x720,HomesUnderHammer.us@UK,0,IPTV-org,Non confirmé,Non testé
+Impossible Quiz Show,08 Cinéma et séries - Roku,OK,1920x1080,ImpossibleQuizShow.us@SD,0,IPTV-org,Oui,Non testé
+Inside Crime,08 Cinéma et séries - Rakuten,OK,1920x1080,InsideCrime.us@UK,0,IPTV-org,Non confirmé,Non testé
+Johnny Carson TV,08 Cinéma et séries - Vizio,Échec,Pistes vidéo/audio non confirmées,JohnnyCarsonTV.us@SD,9,IPTV-org,Non confirmé,Non testé
+Judge Nosey,08 Cinéma et séries - Autres sources,Échec,Pistes vidéo/audio non confirmées,JudgeNosey.us@US,9,IPTV-org,Non confirmé,Non testé
+McLeod's Daughters,08 Cinéma et séries - Samsung TV Plus,Échec,Pistes vidéo/audio non confirmées,McLeodsDaughters.us@UK,9,IPTV-org,Non confirmé,Non testé
+Midsomer Murders,08 Cinéma et séries - Roku,OK,1920x1080,MidsomerMurders.us@SD,0,IPTV-org,Oui,Non testé
+Most Haunted,08 Cinéma et séries - Samsung TV Plus,OK,1920x1080,MostHaunted.uk@UK,0,IPTV-org,Non confirmé,Non testé
+MST3K,08 Cinéma et séries - Roku,OK,426x240,MST3K.us@US,0,IPTV-org,Oui,Non testé
+Nosey,08 Cinéma et séries - Samsung TV Plus,OK,1920x1080,Nosey.us@US,0,IPTV-org,Non confirmé,Non testé
+On Patrol: Live,08 Cinéma et séries - Autres sources,OK,1920x1080,OnPatrolLive.us@HD,0,IPTV-org,Non confirmé,Non testé
+PBS Antiques Roadshow,08 Cinéma et séries - Xumo,OK,1920x1080,PBSAntiquesRoadshow.us@SD,0,IPTV-org,Oui,Non testé
+RetroCrush,08 Cinéma et séries - Autres sources,OK,1920x1080,RetroCrush.us@SD,0,IPTV-org,Oui,Non testé
+Survivor,08 Cinéma et séries - Samsung TV Plus,Échec,Pistes vidéo/audio non confirmées,Survivor.us@SD,9,IPTV-org,Non confirmé,Non testé
+The Archive,08 Cinéma et séries - Autres sources,OK,1920x1080,TheArchive.us@SD,0,IPTV-org,Non confirmé,Non testé
+The Carol Burnett Show,08 Cinéma et séries - Vizio,Échec,Pistes vidéo/audio non confirmées,TheCarolBurnettShow.us@SD,9,IPTV-org,Non confirmé,Non testé
+The Chat Show Channel,08 Cinéma et séries - Autres sources,Échec,Pistes vidéo/audio non confirmées,TheChatShowChannel.uk@SD,9,IPTV-org,Non confirmé,Non testé
+The Walking Dead Universe,08 Cinéma et séries - Vizio,OK,1920x1080,TheWalkingDeadUniverse.us@SD,0,IPTV-org,Oui,Non testé
+This Old House,08 Cinéma et séries - Roku,OK,1920x1080,ThisOldHouse.us@SD,0,IPTV-org,Oui,Non testé
+Tiny House Nation,08 Cinéma et séries - Autres sources,OK,1920x1080,TinyHouseNation.us@SD,0,IPTV-org,Oui,Non testé
+True Crime,08 Cinéma et séries - Autres sources,OK,1920x1080,TrueCrime.uk@SD,0,IPTV-org,Non confirmé,Non testé
+Sony Canal Novelas,08 Cinéma et séries - Sony One,Échec,Pistes vidéo/audio non confirmées,SonyCanalNovelas.us@SD,9,IPTV-org,Non confirmé,Non testé
+Todo Novelas,08 Cinéma et séries - Autres sources,OK,1920x1080,TodoNovelas.es@SD,0,IPTV-org,Non confirmé,Non testé
+TVE Star HD,08 Cinéma et séries - RTVE,OK,1920x1080,TVEStar.es@HD,0,IPTV-org,Non confirmé,Non testé
 Buzzr,05 Monde anglophone,OK,1920x1080,Buzzr.us@SD,0,TDTChannels,Oui,Non testé
 ABC KAAL,05 Monde anglophone,OK,1920x1080,ABC.us@KAAL,0,IPTV-org,Non confirmé,Non testé
 Absolute Reality by WE TV,05 Monde anglophone,OK,1920x1080,AbsoluteRealitybyWETV.us@SD,0,IPTV-org,Non confirmé,Non testé
@@ -433,36 +436,36 @@ ALLBLK Gems,05 Monde anglophone,OK,1920x1080,ALLBLKGems.us@SD,0,IPTV-org,Oui,Non
 AsianCrush,05 Monde anglophone,OK,1920x1080,AsianCrush.us@SD,0,IPTV-org,Oui,Non testé
 Bark TV,05 Monde anglophone,OK,1920x1080,BarkTV.us@SD,0,IPTV-org,Non confirmé,Non testé
 Best of Dr Phil,05 Monde anglophone,OK,1920x1080,BestofDrPhil.us@SD,0,IPTV-org,Non confirmé,Non testé
-Bounce XL,05 Monde anglophone,Échec,Pistes vidéo/audio non confirmées,BounceXL.us@SD,8,IPTV-org,Non confirmé,Non testé
+Bounce XL,05 Monde anglophone,Échec,Pistes vidéo/audio non confirmées,BounceXL.us@SD,9,IPTV-org,Non confirmé,Non testé
 CBS KBZK,05 Monde anglophone,OK,1920x1080,CBS.us@KBZK,0,IPTV-org,Non confirmé,Non testé
 Circle,05 Monde anglophone,OK,1920x1080,Circle.us@SD,0,IPTV-org,Non confirmé,Non testé
 Dry Bar Comedy+,05 Monde anglophone,OK,1280x720,DryBarComedyPlus.us@SD,0,IPTV-org,Non confirmé,Non testé
-Electric Now,05 Monde anglophone,Échec,Pistes vidéo/audio non confirmées,ElectricNow.us@SD,8,IPTV-org,Non confirmé,Non testé
+Electric Now,05 Monde anglophone,Échec,Pistes vidéo/audio non confirmées,ElectricNow.us@SD,9,IPTV-org,Non confirmé,Non testé
 FailArmy Poland,05 Monde anglophone,OK,1280x720,FailArmy.us@Poland,0,IPTV-org,Non confirmé,Non testé
-Fox (United States) KCPQ,05 Monde anglophone,Échec,Pistes vidéo/audio non confirmées,Fox.us@KCPQ,5,IPTV-org,Non confirmé,Non testé
+Fox (United States) KCPQ,05 Monde anglophone,Échec,Pistes vidéo/audio non confirmées,Fox.us@KCPQ,6,IPTV-org,Non confirmé,Non testé
 Galxy TV,05 Monde anglophone,OK,1280x720,GalxyTV.us@SD,0,IPTV-org,Oui,Non testé
 Game Show Central,05 Monde anglophone,OK,1920x1080,GameShowCentral.us@SD,0,IPTV-org,Oui,Non testé
-Grit Xtra,05 Monde anglophone,Échec,Pistes vidéo/audio non confirmées,GritXtra.us@SD,8,IPTV-org,Non confirmé,Non testé
+Grit Xtra,05 Monde anglophone,Échec,Pistes vidéo/audio non confirmées,GritXtra.us@SD,9,IPTV-org,Non confirmé,Non testé
 Hi-YAH!,05 Monde anglophone,OK,1920x1080,HiYAH.us@SD,0,IPTV-org,Oui,Non testé
 ION Mystery,05 Monde anglophone,OK,1920x1080,IONMystery.us@SD,0,IPTV-org,Non confirmé,Non testé
-ION Plus,05 Monde anglophone,Échec,Pistes vidéo/audio non confirmées,IONPlus.us@East,8,IPTV-org,Non confirmé,Non testé
+ION Plus,05 Monde anglophone,Échec,Pistes vidéo/audio non confirmées,IONPlus.us@East,9,IPTV-org,Non confirmé,Non testé
 KNXV-TV 61.1,05 Monde anglophone,OK,1920x1080,KNXVTV611.us@HD,0,IPTV-org,Oui,Non testé
 Lone Star Poland,05 Monde anglophone,OK,1280x720,LoneStar.us@Poland,0,IPTV-org,Non confirmé,Non testé
 MHZ,05 Monde anglophone,OK,1280x720,MHZ.ca@SD,0,IPTV-org,Non confirmé,Non testé
 Midnight Pulp,05 Monde anglophone,OK,1920x1080,MidnightPulp.us@SD,0,IPTV-org,Oui,Non testé
-MNT WFLD,05 Monde anglophone,Échec,Pistes vidéo/audio non confirmées,MNT.us@WFLD,5,IPTV-org,Non confirmé,Non testé
+MNT WFLD,05 Monde anglophone,Échec,Pistes vidéo/audio non confirmées,MNT.us@WFLD,6,IPTV-org,Non confirmé,Non testé
 Mystery TV,05 Monde anglophone,OK,1920x1080,MysteryTV.us@UK,0,IPTV-org,Non confirmé,Non testé
 NBC KJRH-TV,05 Monde anglophone,OK,1920x1080,NBC.us@KJRHTV,0,IPTV-org,Non confirmé,Non testé
 People Are Awesome Poland,05 Monde anglophone,OK,1280x720,PeopleAreAwesome.us@Poland,0,IPTV-org,Non confirmé,Non testé
 Portlandia,05 Monde anglophone,OK,1920x1080,Portlandia.us@SD,0,IPTV-org,Oui,Non testé
 Revry LatinX,05 Monde anglophone,OK,1280x720,RevryLatinX.us@SD,0,IPTV-org,Oui,Non testé
-Roar KOKI-TV,05 Monde anglophone,Échec,Pistes vidéo/audio non confirmées,Roar.us@KOKITV,8,IPTV-org,Non confirmé,Non testé
+Roar KOKI-TV,05 Monde anglophone,Échec,Pistes vidéo/audio non confirmées,Roar.us@KOKITV,9,IPTV-org,Non confirmé,Non testé
 Stories by AMC,05 Monde anglophone,OK,1920x1080,StoriesbyAMC.us@SD,0,IPTV-org,Oui,Non testé
 The Graham Norton Show,05 Monde anglophone,OK,1920x1080,TheGrahamNortonShow.uk@SD,0,IPTV-org,Oui,Non testé
-Top Gear,05 Monde anglophone,Échec,Pistes vidéo/audio non confirmées,TopGear.uk@SD,8,IPTV-org,Non confirmé,Non testé
+Top Gear,05 Monde anglophone,Échec,Pistes vidéo/audio non confirmées,TopGear.uk@SD,9,IPTV-org,Non confirmé,Non testé
 Undercover Boss Global,05 Monde anglophone,OK,1280x720,UndercoverBossGlobal.us@UK,0,IPTV-org,Non confirmé,Non testé
-wedotv Amor,05 Monde anglophone,Échec,Pistes vidéo/audio non confirmées,wedotvAmor.ch@INT,5,IPTV-org,Non confirmé,Non testé
-Wipeout Xtra,05 Monde anglophone,Échec,Pistes vidéo/audio non confirmées,WipeoutXtra.us@SD,8,IPTV-org,Non confirmé,Non testé
-Xplore TV,05 Monde anglophone,Échec,Pistes vidéo/audio non confirmées,XploreTV.us@SD,8,IPTV-org,Non confirmé,Non testé
+wedotv Amor,05 Monde anglophone,Échec,Pistes vidéo/audio non confirmées,wedotvAmor.ch@INT,6,IPTV-org,Non confirmé,Non testé
+Wipeout Xtra,05 Monde anglophone,Échec,Pistes vidéo/audio non confirmées,WipeoutXtra.us@SD,9,IPTV-org,Non confirmé,Non testé
+Xplore TV,05 Monde anglophone,Échec,Pistes vidéo/audio non confirmées,XploreTV.us@SD,9,IPTV-org,Non confirmé,Non testé
 Young Hollywood,05 Monde anglophone,OK,1920x1080,YoungHollywood.us@SD,0,IPTV-org,Non confirmé,Non testé
 YTA TV,05 Monde anglophone,OK,1280x720,YTATV.us@SD,0,IPTV-org,Non confirmé,Non testé
