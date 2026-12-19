@@ -233,6 +233,8 @@ https://streamwipr.pr/hls/stream/index.m3u8
 https://stream.oromar.tv/hls/oromartv_hi/index.m3u8
 #EXTINF:-1 tvg-id="AMCenEspanol.us@SD" tvg-name="AMC en Espanol" tvg-logo="https://i.imgur.com/L1h6W5Q.png" group-title="06 Monde hispanophone" x-fluxora-category="11 Televisión - Español" x-fluxora-source="IPTV-org",AMC en Espanol
 https://amc-amcespanol-1-us.vizio.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="AztecaInternacional.mx@SD" tvg-name="Azteca Internacional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/eb/Azteca_Internacional_logo_2023.png" group-title="06 Monde hispanophone" x-fluxora-category="11 Televisión - Español" x-fluxora-source="IPTV-org",Azteca Internacional
+https://azt-mun.otteravision.com/azt/mun/mun.m3u8
 #EXTINF:-1 tvg-id="AztecaUno.mx@Plus1" tvg-name="Azteca Uno +1" tvg-logo="https://i.imgur.com/rRxgBtI.png" group-title="06 Monde hispanophone" x-fluxora-category="11 Televisión - Español" x-fluxora-source="IPTV-org",Azteca Uno +1
 https://azt-oo.otteravision.com/out/v1/da53d7d388be437e92bf8f464018eb48/index.m3u8
 #EXTINF:-1 tvg-id="EstrellaTV.us@SD" tvg-name="Estrella TV" tvg-logo="https://i.imgur.com/IZxjnyp.png" group-title="06 Monde hispanophone" x-fluxora-category="11 Televisión - Español" x-fluxora-source="IPTV-org",Estrella TV
@@ -269,8 +271,8 @@ https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-afrique_tm7tu45/corp/83_me
 https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-maghreb_jnbspmg/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal9.ch@SD" tvg-name="Canal 9 Suisse" tvg-logo="https://i.imgur.com/TNciMh2.png" group-title="07 Actualités" x-fluxora-category="03 Actualités - Français" x-fluxora-source="IPTV-org",Canal 9 Suisse
 https://livehd.vedge.infomaniak.com/livecast/livehd/master.m3u8
-#EXTINF:-1 tvg-id="BX1.be@SD" tvg-name="BX1 Bruxelles" tvg-logo="https://i.imgur.com/0OkSa6c.png" group-title="07 Actualités" x-fluxora-category="03 Actualités - Français",BX1 Bruxelles
-https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/7ec67c8d/video-416x234p25-260/index.m3u8
+#EXTINF:-1 tvg-id="BX1.be@SD" tvg-name="BX1 Bruxelles" tvg-logo="https://i.imgur.com/0OkSa6c.png" group-title="07 Actualités" x-fluxora-category="03 Actualités - Français" x-fluxora-source="IPTV-org",BX1 Bruxelles
+https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/7ec67c8d/index.m3u8
 #EXTINF:-1 tvg-id="Matele.be@SD" tvg-name="Matélé Belgique" tvg-logo="https://i.imgur.com/rw72POr.png" group-title="07 Actualités" x-fluxora-category="03 Actualités - Français" x-fluxora-source="IPTV-org",Matélé Belgique
 https://live.matele.be/hls/live.m3u8
 #EXTINF:-1 tvg-id="TeleMB.be@SD" tvg-name="Télé MB Belgique" tvg-logo="https://i.imgur.com/XAggjM4.png" group-title="07 Actualités" x-fluxora-category="03 Actualités - Français" x-fluxora-source="IPTV-org",Télé MB Belgique

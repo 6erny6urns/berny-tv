@@ -349,6 +349,8 @@ https://streamwipr.pr/hls/stream/index.m3u8
 https://stream.oromar.tv/hls/oromartv_hi/index.m3u8
 #EXTINF:-1 tvg-id="AMCenEspanol.us@SD" tvg-name="AMC en Espanol" tvg-logo="https://i.imgur.com/L1h6W5Q.png" group-title="06 Monde hispanophone" x-fluxora-category="11 Televisión - Español" x-fluxora-source="IPTV-org",AMC en Espanol
 https://amc-amcespanol-1-us.vizio.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="AztecaInternacional.mx@SD" tvg-name="Azteca Internacional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/eb/Azteca_Internacional_logo_2023.png" group-title="06 Monde hispanophone" x-fluxora-category="11 Televisión - Español" x-fluxora-source="IPTV-org",Azteca Internacional
+https://azt-mun.otteravision.com/azt/mun/mun.m3u8
 #EXTINF:-1 tvg-id="AztecaUno.mx@Plus1" tvg-name="Azteca Uno +1" tvg-logo="https://i.imgur.com/rRxgBtI.png" group-title="06 Monde hispanophone" x-fluxora-category="11 Televisión - Español" x-fluxora-source="IPTV-org",Azteca Uno +1
 https://azt-oo.otteravision.com/out/v1/da53d7d388be437e92bf8f464018eb48/index.m3u8
 #EXTINF:-1 tvg-id="EstrellaTV.us@SD" tvg-name="Estrella TV" tvg-logo="https://i.imgur.com/IZxjnyp.png" group-title="06 Monde hispanophone" x-fluxora-category="11 Televisión - Español" x-fluxora-source="IPTV-org",Estrella TV
@@ -785,8 +787,8 @@ https://d6ef3usc6d9cl.cloudfront.net/Tastemade_Travel.m3u8
 https://amg02333-pbs-amg02333c1-samsung-au-1253.playouts.now.amagi.tv/PBSD-AntiquesRoadTripSF-samsung/playlist.m3u8
 #EXTINF:-1 tvg-id="AspireTVLife.us@SD" tvg-name="Aspire TV Life" tvg-logo="https://press.upentertainment.com/wp-content/uploads/2022/03/aspire-tv-life-logo.jpg" group-title="12 Cuisine et voyages" x-fluxora-category="12 Cuisine - Voyages",Aspire TV Life
 https://uptv-aspiretvlife-klowdtv.amagi.tv/240p-cc/index.m3u8
-#EXTINF:-1 tvg-id="CinePride.us@SD" tvg-name="CinePride" tvg-logo="https://i.imgur.com/Y4Wgq8I.png" group-title="12 Cuisine et voyages" x-fluxora-category="12 Cuisine - Voyages",CinePride
-https://stream-us-east-1.getpublica.com/cl/261218dciitp88fhec73brgtr0/256x144_281466_1_f.m3u8?i=513_2223
+#EXTINF:-1 tvg-id="CinePride.us@SD" tvg-name="CinePride" tvg-logo="https://i.imgur.com/Y4Wgq8I.png" group-title="12 Cuisine et voyages" x-fluxora-category="12 Cuisine - Voyages" x-fluxora-source="IPTV-org",CinePride
+https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2223
 #EXTINF:-1 tvg-id="CookingPanda.us@SD" tvg-name="Cooking Panda" tvg-logo="https://i.imgur.com/bhY0Zcs.png" group-title="12 Cuisine et voyages" x-fluxora-category="12 Cuisine - Voyages" x-fluxora-source="IPTV-org",Cooking Panda
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=46
 #EXTINF:-1 tvg-id="DroneTV.us@SD" tvg-name="DroneTV" tvg-logo="https://i.ibb.co/S71C9RJC/dronetv.webp" group-title="12 Cuisine et voyages" x-fluxora-category="12 Cuisine - Voyages" x-fluxora-source="IPTV-org",DroneTV
@@ -835,8 +837,8 @@ https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2260
 https://janson-supersimplesongs-1-us.roku.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="ThePetCollective.us@Australia" tvg-name="The Pet Collective Australia" tvg-logo="https://i.imgur.com/yH7n2dF.png" group-title="13 Jeunesse" x-fluxora-category="09 Jeunesse" x-fluxora-source="IPTV-org",The Pet Collective Australia
 https://the-pet-collective-international-au.samsung.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="WatchitKID.us@SD" tvg-name="Watch it KID!" tvg-logo="https://i.imgur.com/YNx0j1b.png" group-title="13 Jeunesse" x-fluxora-category="09 Jeunesse",Watch it KID!
-https://stream-us-east-1.getpublica.com/cl/261218dciitn6dtk1s7384t690/194x144_273538_0_f.m3u8?i=513_2245
+#EXTINF:-1 tvg-id="WatchitKID.us@SD" tvg-name="Watch it KID!" tvg-logo="https://i.imgur.com/YNx0j1b.png" group-title="13 Jeunesse" x-fluxora-category="09 Jeunesse" x-fluxora-source="IPTV-org",Watch it KID!
+https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2245
 #EXTINF:-1 tvg-id="ZooMoo.sg@SD" tvg-name="ZooMoo" tvg-logo="https://i.imgur.com/ciTJrnl.png" group-title="13 Jeunesse" x-fluxora-category="09 Jeunesse" x-fluxora-source="IPTV-org",ZooMoo
 https://zoomoo-samsungau.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="CBCTelevision.ca@CBMTDT" tvg-name="CBC Montréal" tvg-logo="https://i.imgur.com/OiiM6Mz.png" group-title="100 Chaînes à tester" x-fluxora-category="01 Québec - Montréal" x-fluxora-source="IPTV-org",CBC Montréal
