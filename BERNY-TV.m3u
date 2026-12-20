@@ -26,7 +26,7 @@ https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/tv5_monde_fbs/live.livx/pla
 #EXTINF:-1 tvg-id="EuronewsFrench.fr@SD" tvg-name="Euronews Français" tvg-logo="https://i.imgur.com/8t9mdg9.png" group-title="00 Favoris" x-fluxora-category="03 Actualités - Français" x-fluxora-location="Europe" x-fluxora-source="IPTV-org",Euronews Français
 https://2f6c5bf4.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9FdXJvbmV3c0ZyYW5jYWlzX0hMUw/playlist.m3u8
 #EXTINF:-1 tvg-id="RMCDecouverte.fr@SD" tvg-name="RMC Découverte" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/b/b3/RMC_D%C3%A9couverte_logo_2017.svg/960px-RMC_D%C3%A9couverte_logo_2017.svg.png" group-title="00 Favoris" x-fluxora-category="10 Télévision - Français" x-fluxora-location="France" x-fluxora-source="IPTV-org",RMC Découverte
-https://d16zzycxcd0m0r.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-hixvx5kymecr9/RMC_Decouverte_FR.m3u8
+https://d16zzycxcd0m0r.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-hixvx5kymecr9/aa568cbe-abb1-43f1-92de-801503c0b246/3.m3u8
 #EXTINF:-1 tvg-id="RMCStory.fr@SD" tvg-name="RMC Story" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/4/43/Logo_RMC_Story_2025.png/960px-Logo_RMC_Story_2025.png" group-title="00 Favoris" x-fluxora-category="10 Télévision - Français" x-fluxora-location="France" x-fluxora-source="IPTV-org",RMC Story
 https://d15aro46bnpfm8.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-fqkqiax1078up/ac06e127-f9eb-4ab4-b211-f22e0ea6f5ed/3.m3u8
 #EXTINF:-1 tvg-id="RMCLife.fr@SD" tvg-name="RMC Life" tvg-logo="https://img1.dc2.oqee.net/channel_pictures/3606/w512" group-title="00 Favoris" x-fluxora-category="10 Télévision - Français" x-fluxora-location="France" x-fluxora-source="IPTV-org",RMC Life
@@ -250,7 +250,7 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_4/live.livx/playlist.m3u
 #EXTINF:-1 tvg-id="France5.fr@SD" tvg-name="France 5" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/France_5_2018.svg/960px-France_5_2018.svg.png" group-title="03 France" x-fluxora-category="10 Télévision - Français" x-fluxora-source="IPTV-org",France 5
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_5/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="RMCDecouverte.fr@SD" tvg-name="RMC Découverte" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/b/b3/RMC_D%C3%A9couverte_logo_2017.svg/960px-RMC_D%C3%A9couverte_logo_2017.svg.png" group-title="03 France" x-fluxora-category="10 Télévision - Français" x-fluxora-source="IPTV-org",RMC Découverte
-https://d16zzycxcd0m0r.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-hixvx5kymecr9/RMC_Decouverte_FR.m3u8
+https://d16zzycxcd0m0r.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-hixvx5kymecr9/aa568cbe-abb1-43f1-92de-801503c0b246/3.m3u8
 #EXTINF:-1 tvg-id="RMCStory.fr@SD" tvg-name="RMC Story" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/4/43/Logo_RMC_Story_2025.png/960px-Logo_RMC_Story_2025.png" group-title="03 France" x-fluxora-category="10 Télévision - Français" x-fluxora-source="IPTV-org",RMC Story
 https://d15aro46bnpfm8.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-fqkqiax1078up/ac06e127-f9eb-4ab4-b211-f22e0ea6f5ed/3.m3u8
 #EXTINF:-1 tvg-id="RMCLife.fr@SD" tvg-name="RMC Life" tvg-logo="https://img1.dc2.oqee.net/channel_pictures/3606/w512" group-title="03 France" x-fluxora-category="10 Télévision - Français" x-fluxora-source="IPTV-org",RMC Life
@@ -317,6 +317,8 @@ https://linear-142.frequency.stream/dist/24i/142/hls/master/playlist.m3u8
 https://amc-amcpresents-1-us.xumo.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="TheGrahamNortonShow.uk@SD" tvg-name="The Graham Norton Show" tvg-logo="https://image.tmdb.org/t/p/w500/xZkWYamzlT6nFu9MI2Rr6NkjedX.png" group-title="05 Monde anglophone" x-fluxora-category="19 Entertainment - English" x-fluxora-source="IPTV-org",The Graham Norton Show
 https://amg00654-itv-amg00654c35-rakuten-gb-7598.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="TheGrioTV.us@FAST" tvg-name="TheGrio TV FAST" tvg-logo="https://i.imgur.com/8nqbi9b.png" group-title="05 Monde anglophone" x-fluxora-category="19 Entertainment - English" x-fluxora-source="IPTV-org",TheGrio TV FAST
+https://blacknewschannel-xumo-us.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="UndercoverBossGlobal.us@UK" tvg-name="Undercover Boss Global" tvg-logo="https://i.imgur.com/O9lwu23.png" group-title="05 Monde anglophone" x-fluxora-category="19 Entertainment - English" x-fluxora-source="IPTV-org",Undercover Boss Global
 https://all3media-international-undercoverboss-1-au.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="YoungHollywood.us@SD" tvg-name="Young Hollywood" tvg-logo="https://i.imgur.com/X27MGHd.png" group-title="05 Monde anglophone" x-fluxora-category="19 Entertainment - English" x-fluxora-source="IPTV-org",Young Hollywood
@@ -401,8 +403,6 @@ https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_2300.m3u8
 https://live-hls-apps-aje-fa.getaj.net/AJE/05.m3u8
 #EXTINF:-1 tvg-id="AfricanewsEnglish.fr@SD" tvg-name="Africanews English" tvg-logo="https://i.imgur.com/5UxU4zc.png" group-title="07 Actualités" x-fluxora-category="04 News - English" x-fluxora-source="IPTV-org",Africanews English
 https://cdn-euronews.akamaized.net/live/eds/africanews-en/25049/index.m3u8
-#EXTINF:-1 tvg-id="NHKWorldJapan.jp@SD" tvg-name="NHK World Japan" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/NHK_World_Japan.png" group-title="07 Actualités" x-fluxora-category="04 News - English" x-fluxora-source="IPTV-org",NHK World Japan
-https://cdn.pishow.tv/ott/live/455/master.m3u8
 #EXTINF:-1 tvg-id="ABCNews.au@Sydney" tvg-name="ABC News Australia" tvg-logo="https://i.imgur.com/BrW7gk8.png" group-title="07 Actualités" x-fluxora-category="04 News - English" x-fluxora-source="IPTV-org",ABC News Australia
 https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8
 #EXTINF:-1 tvg-id="ScrippsNews.us@SD" tvg-name="Scripps News" tvg-logo="https://i.imgur.com/W0Jvi5o.png" group-title="07 Actualités" x-fluxora-category="04 News - English" x-fluxora-source="IPTV-org",Scripps News
@@ -587,8 +587,6 @@ https://d1j2u714xk898n.cloudfront.net/scheduler/scheduleMaster/145.m3u8
 https://d3o593mz1glx8d.cloudfront.net/OuterSphere_US.m3u8
 #EXTINF:-1 tvg-id="WuTangCollection.us@SD" tvg-name="Wu Tang Collection" tvg-logo="https://i.imgur.com/sz55sBl.png" group-title="08 Cinéma et séries - Autres sources" x-fluxora-category="14 Movies - English" x-fluxora-source="IPTV-org",Wu Tang Collection
 https://dbrb49pjoymg4.cloudfront.net/10001/99991745/hls/master.m3u8?ads.xumo_channelId=99991745
-#EXTINF:-1 tvg-id="CineRomantico.us@SD" tvg-name="Cine Romántico" tvg-logo="https://i.imgur.com/FUrrDrb.png" group-title="08 Cinéma et séries - Autres sources" x-fluxora-category="15 Cine - Español" x-fluxora-source="IPTV-org",Cine Romántico
-https://d1si3n1st4nkgb.cloudfront.net/10502/88886011/hls/master.m3u8?ads.xumo_channelId=88886011
 #EXTINF:-1 tvg-id="CineFriki.es@SD" tvg-name="Cine Friki" tvg-logo="https://i.imgur.com/b3Ospym.png" group-title="08 Cinéma et séries - Autres sources" x-fluxora-category="15 Cine - Español" x-fluxora-source="IPTV-org",Cine Friki
 https://d2mr4fu91mjx9m.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rb0tx75ojbc5u/CineFriki_ES.m3u8
 #EXTINF:-1 tvg-id="CineWestern.es@SD" tvg-name="Cine Western Español" tvg-logo="https://i.imgur.com/2UROzSc.png" group-title="08 Cinéma et séries - Autres sources" x-fluxora-category="15 Cine - Español" x-fluxora-source="IPTV-org",Cine Western Español
@@ -633,8 +631,6 @@ https://outsidetv-firetv.amagi.tv/playlist.m3u8
 https://sportsgrid-tribal.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="BilliardTV.us@SD" tvg-name="Billiard TV" tvg-logo="https://i.imgur.com/BZijfKh.png" group-title="09 Sports" x-fluxora-category="08 Sports" x-fluxora-source="IPTV-org",Billiard TV
 https://pb-wm04vonaerv0k.akamaized.net/billi.m3u8
-#EXTINF:-1 tvg-id="Motorvision.de@SD" tvg-name="Motorvision" tvg-logo="https://i.imgur.com/v4kj8pI.png" group-title="09 Sports" x-fluxora-category="08 Sports" x-fluxora-source="IPTV-org",Motorvision
-https://mvg-mv.otteravision.com/mvg/mv/mv_1080p.m3u8
 #EXTINF:-1 tvg-id="ACCDigitalNetwork.us@SD" tvg-name="ACC Digital Network" tvg-logo="https://i.imgur.com/V6Kaqha.png" group-title="09 Sports" x-fluxora-category="08 Sports" x-fluxora-source="IPTV-org",ACC Digital Network
 https://raycom-accdn-firetv.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="ACLCornholeTV.us@SD" tvg-name="ACL Cornhole TV" tvg-logo="https://i.imgur.com/lBIq2ZD.png" group-title="09 Sports" x-fluxora-category="08 Sports" x-fluxora-source="IPTV-org",ACL Cornhole TV
@@ -821,7 +817,7 @@ https://linear-896.frequency.stream/dist/cineverse/896/hls/master/playlist.m3u8
 https://amg01596-gongnetworks-gong-ono-vh5f2.amagi.tv/1080p-vtt/index.m3u8
 #EXTINF:-1 tvg-id="KartoonChannel.us@SD" tvg-name="Kartoon Channel!" tvg-logo="https://i.imgur.com/1luzP3T.png" group-title="13 Jeunesse" x-fluxora-category="09 Jeunesse" x-fluxora-source="IPTV-org",Kartoon Channel!
 https://lightning-fnf-samsungaus.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="MoonbugKids.uk@SD" tvg-name="Moonbug Kids" tvg-logo="https://i.imgur.com/vZHtxQb.png" group-title="13 Jeunesse" x-fluxora-category="09 Jeunesse" x-fluxora-source="IPTV-org",Moonbug Kids
+#EXTINF:-1 tvg-id="MoonbugKids.uk@SD" tvg-name="Moonbug Kids" tvg-logo="https://i.imgur.com/auecTS3.png" group-title="13 Jeunesse" x-fluxora-category="09 Jeunesse" x-fluxora-source="IPTV-org",Moonbug Kids
 https://moonbug-rokuus.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="MrBeanLiveAction.uk@SD" tvg-name="Mr Bean Live Action" tvg-logo="https://d2yv6y0n3qsl5c.cloudfront.net/MBEANP/MrBeanLiveAction-LG_LOGO_800x200.png" group-title="13 Jeunesse" x-fluxora-category="09 Jeunesse" x-fluxora-source="IPTV-org",Mr Bean Live Action
 https://amg00627-amg00627c39-samsung-gb-5569.playouts.now.amagi.tv/playlist.m3u8
