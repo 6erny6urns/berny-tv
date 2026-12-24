@@ -69,8 +69,6 @@ https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_2300.m3u8
 https://d8975dc3.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9CbG9vbWJlcmdUVlBsdXNfSExT/playlist.m3u8
 #EXTINF:-1 tvg-id="CNBCUK.uk@SD" tvg-name="CNBC UK" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/CNBC_2025.svg/960px-CNBC_2025.svg.png" group-title="00 Favoris" x-fluxora-category="04 News - English" x-fluxora-location="London, United Kingdom" x-fluxora-source="IPTV-org",CNBC UK
 https://amg01079-nbcuuk-amg01079c2-samsung-gb-1258.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="NHKWorldJapan.jp@SD" tvg-name="NHK World Japan" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/NHK_World_Japan.png" group-title="00 Favoris" x-fluxora-category="04 News - English" x-fluxora-location="Tokyo, Japan" x-fluxora-source="IPTV-org",NHK World Japan
-https://cdn.pishow.tv/ott/live/455/master.m3u8
 #EXTINF:-1 tvg-id="ABCNews.au@Sydney" tvg-name="ABC News Australia" tvg-logo="https://i.imgur.com/BrW7gk8.png" group-title="00 Favoris" x-fluxora-category="04 News - English" x-fluxora-location="Sydney, Australia" x-fluxora-source="IPTV-org",ABC News Australia
 https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8
 #EXTINF:-1 tvg-id="ScrippsNews.us@SD" tvg-name="Scripps News" tvg-logo="https://i.imgur.com/W0Jvi5o.png" group-title="00 Favoris" x-fluxora-category="04 News - English" x-fluxora-location="United States" x-fluxora-source="IPTV-org",Scripps News
@@ -99,6 +97,8 @@ https://bbc-classicdrwho-1-us.roku.wurl.tv/playlist.m3u8
 https://all3media-midsomer-1-us.roku.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="TheWalkingDeadUniverse.us@SD" tvg-name="The Walking Dead Universe" tvg-logo="https://i.imgur.com/IwJ5Pnc.png" group-title="00 Favoris" x-fluxora-category="17 Series - English" x-fluxora-location="United States" x-fluxora-source="IPTV-org",The Walking Dead Universe
 https://amc-twdfanexperience-1-us.vizio.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="DUST.us@SD" tvg-name="DUST Science Fiction" tvg-logo="https://i.imgur.com/FxYhME9.png" group-title="00 Favoris" x-fluxora-category="14 Movies - English" x-fluxora-location="United States" x-fluxora-source="IPTV-org",DUST Science Fiction
+https://dqi7ayt2o24fn.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-id="CNNenEspanol.us@SD" tvg-name="CNN en Español (FAST)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Logo_de_CNN_en_Espa%C3%B1ol_%282010-2015%29.svg/960px-Logo_de_CNN_en_Espa%C3%B1ol_%282010-2015%29.svg.png" group-title="00 Favoris" x-fluxora-category="05 Español - Noticias y cultura" x-fluxora-location="Estados Unidos" x-fluxora-source="IPTV-org",CNN en Español (FAST)
 https://amg00803-cnnfast-amg00803c3-lg-es-5477.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="France24.fr@Spanish" tvg-name="France 24 Español" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_FRANCE_24/images/LOGO_HD/image.png" group-title="00 Favoris" x-fluxora-category="05 Español - Noticias y cultura" x-fluxora-location="París, Francia" x-fluxora-source="IPTV-org",France 24 Español
@@ -113,6 +113,8 @@ https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_ame_main_1080.m3u8
 https://dfk2a268yviz9.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ddiii1m6jt6of/CanalSurAndaluciaES.m3u8
 #EXTINF:-1 tvg-id="Canal26.ar@SD" tvg-name="Canal 26 Argentina" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Canal_26_logo_%282022%29.svg/500px-Canal_26_logo_%282022%29.svg.png" group-title="00 Favoris" x-fluxora-category="05 Español - Noticias y cultura" x-fluxora-location="Buenos Aires, Argentina" x-fluxora-source="IPTV-org",Canal 26 Argentina
 https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8
+#EXTINF:-1 tvg-id="T13EnVivo.cl@SD" tvg-name="T13 Chile" tvg-logo="https://i.imgur.com/2Vlkl2x.png" group-title="00 Favoris" x-fluxora-category="05 Español - Noticias y cultura" x-fluxora-location="Santiago, Chile" x-fluxora-source="IPTV-org",T13 Chile
+https://redirector.dps.live/hls/t13/playlist.m3u8
 #EXTINF:-1 tvg-id="CanalOnce.mx@HD" tvg-name="Canal Once México" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2b/Canal_Once_logo_2025.png" group-title="00 Favoris" x-fluxora-category="05 Español - Noticias y cultura" x-fluxora-location="Ciudad de México" x-fluxora-source="IPTV-org",Canal Once México
 https://vivo.canaloncelive.tv/securepkgr3/oncemexico/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal22Nacional.mx@SD" tvg-name="Canal 22 México" tvg-logo="https://i.imgur.com/6qiYvhe.png" group-title="00 Favoris" x-fluxora-category="05 Español - Noticias y cultura" x-fluxora-location="Ciudad de México" x-fluxora-source="IPTV-org",Canal 22 México
@@ -147,8 +149,6 @@ https://congresodirecto.akamaized.net/hls/live/2037973/canalparlamento/master.m3
 https://lge-lgla2.otteravision.com/lge/lgcla/lgcla.m3u8
 #EXTINF:-1 tvg-id="TelevisionCanaria.es@SD" tvg-name="Televisión Canaria" tvg-logo="https://rtvc.es/archivos/2020/03/logo-mobilretina.png" group-title="00 Favoris" x-fluxora-category="11 Televisión - Español" x-fluxora-location="Canarias, España" x-fluxora-source="IPTV-org",Televisión Canaria
 https://rtvclive.flumotion.cloud/rtvc1live/smil:channel1PRG.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="CanalExtremadura.es@SD" tvg-name="Canal Extremadura" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/CEXMA_new.png/500px-CEXMA_new.png" group-title="00 Favoris" x-fluxora-category="11 Televisión - Español" x-fluxora-location="Extremadura, España" x-fluxora-source="IPTV-org",Canal Extremadura
-https://d2ymuyhevki1a1.cloudfront.net/wct-ddd2992e-86fc-4611-a491-7f392259e9ba/continuous/9be76611-d2cd-474d-bf19-ef702ba31b02/index.m3u8
 #EXTINF:-1 tvg-id="IciRadioCanadaTele.ca@CBFTDT" tvg-name="ICI Radio-Canada Montréal" tvg-logo="https://i.imgur.com/pFCJGj4.png" group-title="01 Québec" x-fluxora-category="01 Québec - Montréal" x-fluxora-source="IPTV-org",ICI Radio-Canada Montréal
 https://rcavlive-dai.akamaized.net/hls/live/696614/cancbftprem/master.m3u8
 #EXTINF:-1 tvg-id="TVA.ca@CFTMDT" tvg-name="TVA Montréal" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/TVA_logo_2020.svg/960px-TVA_logo_2020.svg.png" group-title="01 Québec" x-fluxora-category="01 Québec - Montréal" x-fluxora-source="IPTV-org",TVA Montréal
@@ -601,6 +601,8 @@ https://d2nq34q0i1r3la.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 https://squirrel.cdn.plenitas.pro/bomcine/hls/master.m3u8
 #EXTINF:-1 tvg-id="PopcornCentral.mx@SD" tvg-name="Popcorn Central" tvg-logo="https://i.imgur.com/ULGVjyC.png" group-title="08 Cinéma et séries - Autres sources" x-fluxora-category="15 Cine - Español" x-fluxora-source="IPTV-org",Popcorn Central
 https://oly-ftvpc.otteravision.com/oly/ftvpc/ftvpc.m3u8
+#EXTINF:-1 tvg-id="UnsolvedMysteries.us@US" tvg-name="Unsolved Mysteries" tvg-logo="https://i.imgur.com/De3khrX.png" group-title="08 Cinéma et séries - Autres sources" x-fluxora-category="17 Series - English" x-fluxora-source="IPTV-org",Unsolved Mysteries
+https://d31z96rdrmwfsp.cloudfront.net/master.m3u8
 #EXTINF:-1 tvg-id="Choppertown.us@SD" tvg-name="Choppertown" tvg-logo="https://i.imgur.com/U6cu5Ms.png" group-title="08 Cinéma et séries - Autres sources" x-fluxora-category="17 Series - English" x-fluxora-source="IPTV-org",Choppertown
 https://linear-11.frequency.stream/dist/glewedtv/11/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="HomeMadeNation.us@SD" tvg-name="Home.Made.Nation" tvg-logo="https://i.imgur.com/IdGNIoB.png" group-title="08 Cinéma et séries - Autres sources" x-fluxora-category="17 Series - English" x-fluxora-source="IPTV-org",Home.Made.Nation
