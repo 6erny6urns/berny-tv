@@ -69,6 +69,8 @@ https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_2300.m3u8
 https://d8975dc3.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9CbG9vbWJlcmdUVlBsdXNfSExT/playlist.m3u8
 #EXTINF:-1 tvg-id="CNBCUK.uk@SD" tvg-name="CNBC UK — London · United Kingdom" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/CNBC_2025.svg/960px-CNBC_2025.svg.png" group-title="00 Favoris" x-fluxora-category="04 News - English" x-fluxora-location="London, United Kingdom" x-fluxora-source="IPTV-org",CNBC UK — London · United Kingdom
 https://amg01079-nbcuuk-amg01079c2-samsung-gb-1258.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="NHKWorldJapan.jp@SD" tvg-name="NHK World Japan — Tokyo · Japan" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/NHK_World_Japan.png" group-title="00 Favoris" x-fluxora-category="04 News - English" x-fluxora-location="Tokyo, Japan" x-fluxora-source="IPTV-org",NHK World Japan — Tokyo · Japan
+https://cdn.pishow.tv/ott/live/455/master.m3u8
 #EXTINF:-1 tvg-id="ABCNews.au@Sydney" tvg-name="ABC News Australia — Sydney · Australia" tvg-logo="https://i.imgur.com/BrW7gk8.png" group-title="00 Favoris" x-fluxora-category="04 News - English" x-fluxora-location="Sydney, Australia" x-fluxora-source="IPTV-org",ABC News Australia — Sydney · Australia
 https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8
 #EXTINF:-1 tvg-id="ScrippsNews.us@SD" tvg-name="Scripps News — United States" tvg-logo="https://i.imgur.com/W0Jvi5o.png" group-title="00 Favoris" x-fluxora-category="04 News - English" x-fluxora-location="United States" x-fluxora-source="IPTV-org",Scripps News — United States
@@ -97,8 +99,6 @@ https://bbc-classicdrwho-1-us.roku.wurl.tv/playlist.m3u8
 https://all3media-midsomer-1-us.roku.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="TheWalkingDeadUniverse.us@SD" tvg-name="The Walking Dead Universe — United States" tvg-logo="https://i.imgur.com/IwJ5Pnc.png" group-title="00 Favoris" x-fluxora-category="17 Series - English" x-fluxora-location="United States" x-fluxora-source="IPTV-org",The Walking Dead Universe — United States
 https://amc-twdfanexperience-1-us.vizio.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="DUST.us@SD" tvg-name="DUST Science Fiction — United States" tvg-logo="https://i.imgur.com/FxYhME9.png" group-title="00 Favoris" x-fluxora-category="14 Movies - English" x-fluxora-location="United States" x-fluxora-source="IPTV-org",DUST Science Fiction — United States
-https://dqi7ayt2o24fn.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-id="CNNenEspanol.us@SD" tvg-name="CNN en Español (FAST) — Estados Unidos" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Logo_de_CNN_en_Espa%C3%B1ol_%282010-2015%29.svg/960px-Logo_de_CNN_en_Espa%C3%B1ol_%282010-2015%29.svg.png" group-title="00 Favoris" x-fluxora-category="05 Español - Noticias y cultura" x-fluxora-location="Estados Unidos" x-fluxora-source="IPTV-org",CNN en Español (FAST) — Estados Unidos
 https://amg00803-cnnfast-amg00803c3-lg-es-5477.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="France24.fr@Spanish" tvg-name="France 24 Español — París · Francia" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_FRANCE_24/images/LOGO_HD/image.png" group-title="00 Favoris" x-fluxora-category="05 Español - Noticias y cultura" x-fluxora-location="París, Francia" x-fluxora-source="IPTV-org",France 24 Español — París · Francia
