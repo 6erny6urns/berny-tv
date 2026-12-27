@@ -622,7 +622,7 @@ https://amg26268-amg26268c34-amgplt0018.playout.now3.amagi.tv/ts-us-e2-n1/playli
 #EXTINF:-1 tvg-id="FloHockey.us@HD" tvg-name="FloHockey" tvg-logo="https://images.fubo.tv/channel-config-ui/station-logos/on-dark/flohockey-white.png" group-title="09 Sports" x-fluxora-category="08 Sports",FloHockey
 https://amg02278-amg02278c2-flosports-worldwide-9916.playouts.now.amagi.tv/240p-cc/index.m3u8
 #EXTINF:-1 tvg-id="FloRacing.us@HD" tvg-name="FloRacing" tvg-logo="https://images.fubo.tv/channel-config-ui/station-logos/on-dark/floracing-white.png" group-title="09 Sports" x-fluxora-category="08 Sports" x-fluxora-source="IPTV-org",FloRacing
-https://amg02278-amg02278c1-flosports-worldwide-7592.playouts.now.amagi.tv/playlist.m3u8
+https://amg02278-amg02278c1-flosports-worldwide-7592.playouts.now.amagi.tv/240p-cc/index.m3u8
 #EXTINF:-1 tvg-id="FoxDeportes.us@SD" tvg-name="Fox Deportes" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/FOX_Deportes_logo.png/960px-FOX_Deportes_logo.png" group-title="09 Sports" x-fluxora-category="08 Sports" x-fluxora-source="IPTV-org",Fox Deportes
 https://live-manifest.production-public.tubi.io/live/d906efca-1302-4e29-b0d9-9a1d7a305d69/playlist.m3u8
 #EXTINF:-1 tvg-id="GloryKickboxing.us@Poland" tvg-name="Glory Kickboxing Poland" tvg-logo="https://i.imgur.com/tS7Ub7i.png" group-title="09 Sports" x-fluxora-category="08 Sports" x-fluxora-source="IPTV-org",Glory Kickboxing Poland
@@ -824,7 +824,7 @@ https://channels.trace.plus/Traceprod/AYITI_hd/index.m3u8
 #EXTINF:-1 tvg-id="TraceCaribbean.fr@SD" tvg-name="Trace Caribbean" tvg-logo="https://i.imgur.com/ZHD7Vxy.png" group-title="11 Musique et concerts" x-fluxora-category="07 Musique - Concerts" x-fluxora-source="IPTV-org",Trace Caribbean
 https://channels.trace.plus/Traceprod/CARIBBEAN_hd/index.m3u8
 #EXTINF:-1 tvg-id="TraceChristmas.fr@SD" tvg-name="Trace Christmas" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/1/1c/Tracechristmas2022.png" group-title="11 Musique et concerts" x-fluxora-category="07 Musique - Concerts" x-fluxora-source="IPTV-org",Trace Christmas
-https://channels.trace.plus/Traceprod/TRACE_CHRISTMAS/index.m3u8
+https://channels.trace.plus/Traceprod/TRACE_CHRISTMAS_hd/index.m3u8
 #EXTINF:-1 tvg-id="TraceIvoire.fr@SD" tvg-name="Trace Ivoire" tvg-logo="https://i.imgur.com/W2l3rVx.png" group-title="11 Musique et concerts" x-fluxora-category="07 Musique - Concerts" x-fluxora-source="IPTV-org",Trace Ivoire
 https://channels.trace.plus/Traceprod/TRACE_IVOIRE_hd/index.m3u8
 #EXTINF:-1 tvg-id="TraceJama.fr@SD" tvg-name="Trace Jama" tvg-logo="https://i.imgur.com/pthX34m.png" group-title="11 Musique et concerts" x-fluxora-category="07 Musique - Concerts" x-fluxora-source="IPTV-org",Trace Jama

@@ -331,6 +331,8 @@ https://dfk2a268yviz9.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a
 https://d2ymuyhevki1a1.cloudfront.net/wct-ddd2992e-86fc-4611-a491-7f392259e9ba/continuous/9be76611-d2cd-474d-bf19-ef702ba31b02/index.m3u8
 #EXTINF:-1 tvg-id="TelevisionCanaria.es@SD" tvg-name="Televisión Canaria" tvg-logo="https://rtvc.es/archivos/2020/03/logo-mobilretina.png" group-title="06 Monde hispanophone" x-fluxora-category="11 Televisión - Español" x-fluxora-source="IPTV-org",Televisión Canaria
 https://rtvclive.flumotion.cloud/rtvc1live/smil:channel1PRG.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="La2.es@SD" tvg-name="RTVE La 2" tvg-logo="https://i.imgur.com/DmuTwDw.png" group-title="06 Monde hispanophone" x-fluxora-category="11 Televisión - Español" x-fluxora-source="Free-TV",RTVE La 2
+https://rtvelivestream.rtve.es/rtvesec/la2/la2_main_dvr.m3u8
 #EXTINF:-1 tvg-id="Canal44.mx@SD" tvg-name="Canal 44 México" tvg-logo="https://i.imgur.com/YDp8MlN.png" group-title="06 Monde hispanophone" x-fluxora-category="11 Televisión - Español" x-fluxora-source="IPTV-org",Canal 44 México
 https://5e50264bd6766.streamlock.net/canal442/videocanal442/playlist.m3u8
 #EXTINF:-1 tvg-id="ColorVision.do@SD" tvg-name="Color Visión Dominicana" tvg-logo="https://i.imgur.com/rkgWToA.jpg" group-title="06 Monde hispanophone" x-fluxora-category="11 Televisión - Español" x-fluxora-source="IPTV-org",Color Visión Dominicana
@@ -396,7 +398,7 @@ https://d1si3n1st4nkgb.cloudfront.net/10502/88896001/hls/master.m3u8?ads.xumo_ch
 #EXTINF:-1 tvg-id="BloombergOriginals.us@US" tvg-name="Bloomberg Originals" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Bloomberg_Originals.png" group-title="07 Actualités" x-fluxora-category="04 News - English" x-fluxora-source="IPTV-org",Bloomberg Originals
 https://bloomberg.com/media-manifest/streams/qt.m3u8
 #EXTINF:-1 tvg-id="CGTN.cn@SD" tvg-name="CGTN English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/CGTN.svg/960px-CGTN.svg.png" group-title="07 Actualités" x-fluxora-category="04 News - English" x-fluxora-source="IPTV-org",CGTN English
-https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8
+https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master480p.m3u8
 #EXTINF:-1 tvg-id="ArirangUN.kr@SD" tvg-name="Arirang" tvg-logo="https://i.imgur.com/Jdy3WNm.png" group-title="07 Actualités" x-fluxora-category="04 News - English" x-fluxora-source="IPTV-org",Arirang
 https://amdlive-ch02-ctnd-com.akamaized.net/arirang_2ch/smil:arirang_2ch.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="France24.fr@English" tvg-name="France 24 English" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_FRANCE_24/images/LOGO_HD/image.png" group-title="07 Actualités" x-fluxora-category="04 News - English",France 24 English
@@ -583,6 +585,8 @@ https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_1080.m3u8
 https://dqi7ayt2o24fn.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-id="GravitasMovies.us@SD" tvg-name="Gravitas Movies" tvg-logo="https://i.imgur.com/H2hD4vT.png" group-title="08 Cinéma et séries - Autres sources" x-fluxora-category="14 Movies - English" x-fluxora-source="IPTV-org",Gravitas Movies
 https://d6dg3ebeih71x.cloudfront.net/Gravitas_Movies.m3u8
+#EXTINF:-1 tvg-id="HallmarkMoviesMore.us@SD" tvg-name="Hallmark Movies & More" tvg-logo="https://provider-static.plex.tv/epg/cms/production/29af70d1-d3ba-4a16-bc4d-bd99e7e7def4/hallmark-movies-and-more_color.png" group-title="08 Cinéma et séries - Autres sources" x-fluxora-category="14 Movies - English" x-fluxora-source="IPTV-org",Hallmark Movies & More
+https://dbrb49pjoymg4.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/master.m3u8?ads.xumo_channelId=99991709
 #EXTINF:-1 tvg-id="ShoutFactoryTV.us@SD" tvg-name="Shout! Factory TV" tvg-logo="https://i.imgur.com/AgoGr6y.png" group-title="08 Cinéma et séries - Autres sources" x-fluxora-category="14 Movies - English" x-fluxora-source="IPTV-org",Shout! Factory TV
 https://d1s1wrpgemt9re.cloudfront.net/Shout_TV.m3u8
 #EXTINF:-1 tvg-id="TheAsylum.us@US" tvg-name="The Asylum" tvg-logo="https://i.imgur.com/dx9tt1B.png" group-title="08 Cinéma et séries - Autres sources" x-fluxora-category="14 Movies - English" x-fluxora-source="IPTV-org",The Asylum
@@ -599,8 +603,6 @@ https://d2nq34q0i1r3la.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 https://squirrel.cdn.plenitas.pro/bomcine/hls/master.m3u8
 #EXTINF:-1 tvg-id="PopcornCentral.mx@SD" tvg-name="Popcorn Central" tvg-logo="https://i.imgur.com/ULGVjyC.png" group-title="08 Cinéma et séries - Autres sources" x-fluxora-category="15 Cine - Español" x-fluxora-source="IPTV-org",Popcorn Central
 https://oly-ftvpc.otteravision.com/oly/ftvpc/ftvpc.m3u8
-#EXTINF:-1 tvg-id="UnsolvedMysteries.us@US" tvg-name="Unsolved Mysteries" tvg-logo="https://i.imgur.com/De3khrX.png" group-title="08 Cinéma et séries - Autres sources" x-fluxora-category="17 Series - English" x-fluxora-source="IPTV-org",Unsolved Mysteries
-https://d31z96rdrmwfsp.cloudfront.net/master.m3u8
 #EXTINF:-1 tvg-id="Choppertown.us@SD" tvg-name="Choppertown" tvg-logo="https://i.imgur.com/U6cu5Ms.png" group-title="08 Cinéma et séries - Autres sources" x-fluxora-category="17 Series - English" x-fluxora-source="IPTV-org",Choppertown
 https://linear-11.frequency.stream/dist/glewedtv/11/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="HomeMadeNation.us@SD" tvg-name="Home.Made.Nation" tvg-logo="https://i.imgur.com/IdGNIoB.png" group-title="08 Cinéma et séries - Autres sources" x-fluxora-category="17 Series - English" x-fluxora-source="IPTV-org",Home.Made.Nation
