@@ -49,7 +49,7 @@ https://cbcrclinear-tor.akamaized.net/hls/live/2042755/CBCRCLINEAR_TOR_1/master5
 https://cbcrclinear-tor.akamaized.net/hls/live/2042766/CBCRCLINEAR_TOR_12/master5.m3u8
 #EXTINF:-1 tvg-id="CBCTelevision.ca@CBHTDT" tvg-name="CBC Nova Scotia" tvg-logo="https://i.imgur.com/jdlYY4t.png" group-title="02 Canada" x-fluxora-category="02 Canada - Régions EN" x-fluxora-source="IPTV-org",CBC Nova Scotia
 https://cbcrclinear-tor.akamaized.net/hls/live/2042758/CBCRCLINEAR_TOR_4/master5.m3u8
-#EXTINF:-1 tvg-id="CBCTelevision.ca@CBOTDT" tvg-name="CBC Ottawa" tvg-logo="https://i.imgur.com/v3DJUa8.png" group-title="02 Canada" x-fluxora-category="02 Canada - Régions EN" x-fluxora-source="IPTV-org",CBC Ottawa
+#EXTINF:-1 tvg-id="CBCTelevision.ca@CBOTDT" tvg-name="CBC Ottawa" tvg-logo="https://i.imgur.com/OiiM6Mz.png" group-title="02 Canada" x-fluxora-category="02 Canada - Régions EN",CBC Ottawa
 https://cbcrclinear-tor.akamaized.net/hls/live/2042762/CBCRCLINEAR_TOR_8/master5.m3u8
 #EXTINF:-1 tvg-id="CBCTelevision.ca@CBCTDT" tvg-name="CBC Prince Edward Island" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/CBCT-DT_2017.svg/960px-CBCT-DT_2017.svg.png" group-title="02 Canada" x-fluxora-category="02 Canada - Régions EN" x-fluxora-source="IPTV-org",CBC Prince Edward Island
 https://cbcrclinear-tor.akamaized.net/hls/live/2042756/CBCRCLINEAR_TOR_2/master5.m3u8
