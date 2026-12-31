@@ -1,4 +1,8 @@
 ﻿Film,Licence,Attribution et source,Statut,Durée secondes
+The Journeys of Apollo,pd,https://commons.wikimedia.org/wiki/File:The_Journeys_of_Apollo.webm,Non retenu : licence ou format non confirmé,0
+L'Étrange Aventure du vagabond poète,pd,https://commons.wikimedia.org/wiki/File:The_Beloved_Rogue.webm,Non retenu : licence ou format non confirmé,0
+Le Voleur de Bagdad,pd,https://commons.wikimedia.org/wiki/File:The_Thief_of_Bagdad_(1924).webm,Non retenu : licence ou format non confirmé,0
+La Féerie du jazz,pd,https://commons.wikimedia.org/wiki/File:King_of_Jazz_(1930)_-_Trailer.webm,Non retenu : licence ou format non confirmé,0
 Le Dernier Round,pd,https://commons.wikimedia.org/wiki/File:Battling_Butler_(1926).webm,Non retenu : licence ou format non confirmé,0
 Le Magicien,pd,https://commons.wikimedia.org/wiki/File:The_Magician_(1926).webm,Non retenu : licence ou format non confirmé,0
 L'Homme du Sud,pd,https://commons.wikimedia.org/wiki/File:The_Southerner_(1945)_by_Jean_Renoir.webm,Non retenu : licence ou format non confirmé,0
@@ -48,8 +52,6 @@ L'Éventail de Lady Windermere,pd,https://commons.wikimedia.org/wiki/File:Lady_W
 Alice au pays des merveilles,pd,https://commons.wikimedia.org/wiki/File:Castle_Films_-_Alice_in_Wonderland.webm,Non retenu : licence ou format non confirmé,0
 Spartacus,pd,https://commons.wikimedia.org/wiki/File:Spartacus_(1960)_-_Trailer.webm,Non retenu : licence ou format non confirmé,0
 Crépuscule,pd,https://commons.wikimedia.org/wiki/File:Under_Western_Stars_(1938).webm,Non retenu : licence ou format non confirmé,0
-Les soucoupes volantes attaquent,pd,"https://commons.wikimedia.org/wiki/File:Earth_vs._the_Flying_Saucers_(1956)_by_Fred_F._Sears,_trailer.webm",Non retenu : licence ou format non confirmé,0
-The Racket,pd,https://commons.wikimedia.org/wiki/File:The_Racket_(1928).webm,Non retenu : licence ou format non confirmé,0
 Tepeyac,pd,https://commons.wikimedia.org/wiki/File:Tepeyac_(versi%C3%B3n_restaurada).webm,Non retenu : licence ou format non confirmé,0
 Les Nuits de New York,pd,https://commons.wikimedia.org/wiki/File:New_York_Nights.webm,Non retenu : licence ou format non confirmé,0
 Je dois tuer,pd,https://commons.wikimedia.org/wiki/File:Suddenly_(1954)_by_Lewis_Allen.webm,Non retenu : licence ou format non confirmé,0
@@ -60,6 +62,11 @@ La Soupe au canard,pd,https://commons.wikimedia.org/wiki/File:Duck_Soup_trailer_
 L'heure du thé,pd,https://commons.wikimedia.org/wiki/File:L%27heure_du_th%C3%A9.ogv,Non retenu : licence ou format non confirmé,0
 L'Or du ciel,pd,https://commons.wikimedia.org/wiki/File:Pot_o%27_Gold_(1941).webm,Non retenu : licence ou format non confirmé,0
 Les Trois Mousquetaires,pd,https://commons.wikimedia.org/wiki/File:The_Three_Musketeers_(1921).webm,Non retenu : licence ou format non confirmé,0
+La Rue rouge,pd,https://commons.wikimedia.org/wiki/File:Scarlet_Street_(1945)_by_Fritz_Lang.webm,Non retenu : licence ou format non confirmé,0
+La Femme déshonorée,pd,https://commons.wikimedia.org/wiki/File:Dishonored_Lady_(1947).webm,Non retenu : licence ou format non confirmé,0
+Le Cerveau qui ne voulait pas mourir,pd,https://commons.wikimedia.org/wiki/File:The_Brain_That_Wouldn%27t_Die_(1962)_by_Joseph_Green.webm,Non retenu : licence ou format non confirmé,0
+The Fast and the Furious,pd,https://commons.wikimedia.org/wiki/File:The_Fast_and_the_Furious_(1954)_by_John_Ireland.webm,Non retenu : licence ou format non confirmé,0
+The Fast and the Furious,pd,"https://commons.wikimedia.org/wiki/File:The_Fast_and_the_Furious,_by_John_Ireland,_1954.ogv",Non retenu : licence ou format non confirmé,0
 En vitesse,pd,https://commons.wikimedia.org/wiki/File:Speedy_(1928)_by_Ted_Wilde.webm,Non retenu : licence ou format non confirmé,0
 Forfaiture,pd,https://commons.wikimedia.org/wiki/File:The_Cheat_(1915).webm,Non retenu : licence ou format non confirmé,0
 Forfaiture,pd,https://commons.wikimedia.org/wiki/File:The_Cheat_(1915)_by_Cecil_B._DeMille.webm,Non retenu : licence ou format non confirmé,0
@@ -90,16 +97,17 @@ Power Dive,pd,https://commons.wikimedia.org/wiki/File:Power_Dive_(1941).webm,Non
 Tunisian Victory,pd,https://commons.wikimedia.org/wiki/File:Tunisian_Victory.webm,Non retenu : licence ou format non confirmé,0
 L'Emprise,pd,https://commons.wikimedia.org/wiki/File:Of_Human_Bondage_(1934)_by_John_Cromwell.webm,Non retenu : licence ou format non confirmé,0
 Ne dis rien,cc-by-3.0,https://commons.wikimedia.org/wiki/File:Speak_No_Evil_-_Trailer.webm,Non retenu : durée ou pistes non confirmées,0
+"Un, deux, trois",pd,https://commons.wikimedia.org/wiki/File:One_Two_Three_trailer_(1961).webm,Non retenu : licence ou format non confirmé,0
 Le Quatrième Homme,pd,https://commons.wikimedia.org/wiki/File:Kansas_City_Confidential_(1952).webm,Non retenu : licence ou format non confirmé,0
-Entente cordiale,pd,https://commons.wikimedia.org/wiki/File:Entente_cordiale_(1912).webm,Non retenu : licence ou format non confirmé,0
-Knowledge for Everyone,cc-by-sa-3.0,https://commons.wikimedia.org/wiki/File:Knowledge_for_Everyone.webm,Non retenu : durée ou pistes non confirmées,0
+Entente cordiale,,,Non testé : HTTPError,0
+Knowledge for Everyone,,,Non testé : HTTPError,0
 Charlot est content de lui,pd,https://commons.wikimedia.org/wiki/File:Kid_Auto_Races_at_Venice_(1914).webm,Non retenu : licence ou format non confirmé,0
-Charlot est content de lui,pd,https://commons.wikimedia.org/wiki/File:The_Kid_Auto_Race_In_Venice.webm,Non retenu : licence ou format non confirmé,0
-"Ris donc, Paillasse !",pd,"https://commons.wikimedia.org/wiki/File:Laugh,_Clown,_Laugh_(1928).webm",Non retenu : licence ou format non confirmé,0
-La Tentatrice,pd,https://commons.wikimedia.org/wiki/File:The_Temptress_(1926).webm,Non retenu : licence ou format non confirmé,0
-Les Dix Commandements,pd,https://commons.wikimedia.org/wiki/File:The_Ten_Commandments_(1923).webm,Non retenu : licence ou format non confirmé,0
-On a Wing and a Prayer,cc-by-3.0,https://commons.wikimedia.org/wiki/File:On_A_Wing_And_A_Prayer_Official_Trailer_-_Prime_Video.webm,Non retenu : durée ou pistes non confirmées,0
-Dynamite,pd,https://commons.wikimedia.org/wiki/File:Dynamite_(version_A).webm,Non retenu : licence ou format non confirmé,0
+Charlot est content de lui,,,Non testé : HTTPError,0
+"Ris donc, Paillasse !",,,Non testé : HTTPError,0
+La Tentatrice,,,Non testé : HTTPError,0
+Les Dix Commandements,,,Non testé : HTTPError,0
+On a Wing and a Prayer,,,Non testé : HTTPError,0
+Dynamite,,,Non testé : HTTPError,0
 200,,,Non testé : HTTPError,0
 The Dumb Girl of Portici,,,Non testé : HTTPError,0
 Shotgun Wedding,,,Non testé : HTTPError,0
@@ -133,17 +141,14 @@ Le Dictateur,,,Non testé : HTTPError,0
 Les Fiancées en folie,,,Non testé : HTTPError,0
 L'Inconnu,,,Non testé : HTTPError,0
 L'Inconnu,,,Non testé : HTTPError,0
-The Journeys of Apollo,,,Non testé : HTTPError,0
-L'Étrange Aventure du vagabond poète,,,Non testé : HTTPError,0
-Le Voleur de Bagdad,,,Non testé : HTTPError,0
-La Féerie du jazz,,,Non testé : HTTPError,0
+Le Combattant,,,Non testé : HTTPError,0
+Le Retour de Topper,,,Non testé : HTTPError,0
 Petite Princesse,,,Non testé : HTTPError,0
 Petite Princesse,,,Non testé : HTTPError,0
 L'Homme de l'Utah,,,Non testé : HTTPError,0
 Jeanne d'Arc,,,Non testé : HTTPError,0
 Le Banni,,,Non testé : HTTPError,0
 Pour l'amour du ciel,,,Non testé : HTTPError,0
-Le Pont de la rivière Kwaï,,,Non testé : HTTPError,0
 Exodus,,,Non testé : HTTPError,0
 Terreur dans la ville,,,Non testé : HTTPError,0
 Tout ce que le ciel permet,,,Non testé : HTTPError,0
@@ -154,8 +159,3 @@ Dementia 13,,,Non testé : HTTPError,0
 Orange mécanique,,,Non testé : HTTPError,0
 Les Envahisseurs de la planète rouge,,,Non testé : HTTPError,0
 Citizenfour,,,Non testé : HTTPError,0
-Désirs,,,Non testé : HTTPError,0
-L'Homme de la rue,,,Non testé : HTTPError,0
-La Gamine,,,Non testé : HTTPError,0
-Alibi,,,Non testé : HTTPError,0
-La Première Légion,,,Non testé : HTTPError,0
